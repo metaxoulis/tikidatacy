@@ -1,0 +1,1284 @@
+{
+ "name": "Deutsche Bundesliga 2026/27",
+ "source": "football-data.co.uk (https://www.football-data.co.uk/mmz4281/2627/D1.csv), results only; club names mapped to OpenFootball names",
+ "retrieved": "2026-12-12",
+ "unmapped_clubs": [],
+ "left_out_disputed": [
+  "2026-11-07 Paderborn Ein Frankfurt",
+  "2026-11-07 Mainz Bayern Munich"
+ ],
+ "matches": [
+  {
+   "date": "2026-08-28",
+   "time": "19:30",
+   "team1": "FC Bayern München",
+   "team2": "VfB Stuttgart",
+   "score": {
+    "ft": [
+     5,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-08-29",
+   "time": "14:30",
+   "team1": "SV 07 Elversberg",
+   "team2": "Bayer 04 Leverkusen",
+   "score": {
+    "ft": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-08-29",
+   "time": "14:30",
+   "team1": "1. FC Köln",
+   "team2": "TSG 1899 Hoffenheim",
+   "score": {
+    "ft": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-08-29",
+   "time": "14:30",
+   "team1": "1. FSV Mainz 05",
+   "team2": "SC Paderborn 07",
+   "score": {
+    "ft": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-08-29",
+   "time": "14:30",
+   "team1": "RB Leipzig",
+   "team2": "Borussia Mönchengladbach",
+   "score": {
+    "ft": [
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-08-29",
+   "time": "14:30",
+   "team1": "1. FC Union Berlin",
+   "team2": "Eintracht Frankfurt",
+   "score": {
+    "ft": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "date": "2026-08-29",
+   "time": "17:30",
+   "team1": "Borussia Dortmund",
+   "team2": "Hamburger SV",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-08-30",
+   "time": "14:30",
+   "team1": "SC Freiburg",
+   "team2": "SV Werder Bremen",
+   "score": {
+    "ft": [
+     4,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-08-30",
+   "time": "16:30",
+   "team1": "FC Augsburg",
+   "team2": "FC Schalke 04",
+   "score": {
+    "ft": [
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-09-04",
+   "time": "19:30",
+   "team1": "VfB Stuttgart",
+   "team2": "1. FC Köln",
+   "score": {
+    "ft": [
+     4,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-09-05",
+   "time": "14:30",
+   "team1": "TSG 1899 Hoffenheim",
+   "team2": "Borussia Dortmund",
+   "score": {
+    "ft": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "date": "2026-09-05",
+   "time": "14:30",
+   "team1": "Bayer 04 Leverkusen",
+   "team2": "1. FC Union Berlin",
+   "score": {
+    "ft": [
+     4,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-09-05",
+   "time": "14:30",
+   "team1": "Borussia Mönchengladbach",
+   "team2": "SV 07 Elversberg",
+   "score": {
+    "ft": [
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "date": "2026-09-05",
+   "time": "14:30",
+   "team1": "SC Paderborn 07",
+   "team2": "SC Freiburg",
+   "score": {
+    "ft": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-09-05",
+   "time": "14:30",
+   "team1": "SV Werder Bremen",
+   "team2": "RB Leipzig",
+   "score": {
+    "ft": [
+     3,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-09-05",
+   "time": "17:30",
+   "team1": "FC Schalke 04",
+   "team2": "FC Bayern München",
+   "score": {
+    "ft": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-09-06",
+   "time": "14:30",
+   "team1": "Hamburger SV",
+   "team2": "1. FSV Mainz 05",
+   "score": {
+    "ft": [
+     0,
+     5
+    ]
+   }
+  },
+  {
+   "date": "2026-09-06",
+   "time": "16:30",
+   "team1": "Eintracht Frankfurt",
+   "team2": "FC Augsburg",
+   "score": {
+    "ft": [
+     1,
+     4
+    ]
+   }
+  },
+  {
+   "date": "2026-09-11",
+   "time": "19:30",
+   "team1": "1. FC Union Berlin",
+   "team2": "FC Schalke 04",
+   "score": {
+    "ft": [
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "date": "2026-09-12",
+   "time": "14:30",
+   "team1": "FC Augsburg",
+   "team2": "Bayer 04 Leverkusen",
+   "score": {
+    "ft": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-09-12",
+   "time": "14:30",
+   "team1": "Borussia Dortmund",
+   "team2": "SC Paderborn 07",
+   "score": {
+    "ft": [
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-09-12",
+   "time": "14:30",
+   "team1": "SC Freiburg",
+   "team2": "Borussia Mönchengladbach",
+   "score": {
+    "ft": [
+     5,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-09-12",
+   "time": "14:30",
+   "team1": "TSG 1899 Hoffenheim",
+   "team2": "VfB Stuttgart",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-09-12",
+   "time": "14:30",
+   "team1": "1. FSV Mainz 05",
+   "team2": "Eintracht Frankfurt",
+   "score": {
+    "ft": [
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "date": "2026-09-12",
+   "time": "17:30",
+   "team1": "1. FC Köln",
+   "team2": "SV Werder Bremen",
+   "score": {
+    "ft": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-09-13",
+   "time": "14:30",
+   "team1": "RB Leipzig",
+   "team2": "Hamburger SV",
+   "score": {
+    "ft": [
+     5,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-09-13",
+   "time": "16:30",
+   "team1": "SV 07 Elversberg",
+   "team2": "FC Bayern München",
+   "score": {
+    "ft": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-09-18",
+   "time": "19:30",
+   "team1": "FC Bayern München",
+   "team2": "1. FC Union Berlin",
+   "score": {
+    "ft": [
+     7,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-09-19",
+   "time": "14:30",
+   "team1": "Eintracht Frankfurt",
+   "team2": "SC Freiburg",
+   "score": {
+    "ft": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-09-19",
+   "time": "14:30",
+   "team1": "Hamburger SV",
+   "team2": "1. FC Köln",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-09-19",
+   "time": "14:30",
+   "team1": "Borussia Mönchengladbach",
+   "team2": "1. FSV Mainz 05",
+   "score": {
+    "ft": [
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "date": "2026-09-19",
+   "time": "14:30",
+   "team1": "SV Werder Bremen",
+   "team2": "FC Augsburg",
+   "score": {
+    "ft": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-09-19",
+   "time": "17:30",
+   "team1": "VfB Stuttgart",
+   "team2": "Borussia Dortmund",
+   "score": {
+    "ft": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-09-20",
+   "time": "14:30",
+   "team1": "Bayer 04 Leverkusen",
+   "team2": "RB Leipzig",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-09-20",
+   "time": "16:30",
+   "team1": "FC Schalke 04",
+   "team2": "SV 07 Elversberg",
+   "score": {
+    "ft": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-09-20",
+   "time": "18:30",
+   "team1": "SC Paderborn 07",
+   "team2": "TSG 1899 Hoffenheim",
+   "score": {
+    "ft": [
+     3,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-10-09",
+   "time": "19:30",
+   "team1": "Borussia Dortmund",
+   "team2": "SV Werder Bremen",
+   "score": {
+    "ft": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-10-10",
+   "time": "14:30",
+   "team1": "FC Augsburg",
+   "team2": "FC Bayern München",
+   "score": {
+    "ft": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-10-10",
+   "time": "14:30",
+   "team1": "TSG 1899 Hoffenheim",
+   "team2": "Hamburger SV",
+   "score": {
+    "ft": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "date": "2026-10-10",
+   "time": "14:30",
+   "team1": "1. FSV Mainz 05",
+   "team2": "Bayer 04 Leverkusen",
+   "score": {
+    "ft": [
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "date": "2026-10-10",
+   "time": "14:30",
+   "team1": "SC Paderborn 07",
+   "team2": "VfB Stuttgart",
+   "score": {
+    "ft": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-10-10",
+   "time": "14:30",
+   "team1": "1. FC Union Berlin",
+   "team2": "SV 07 Elversberg",
+   "score": {
+    "ft": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-10-10",
+   "time": "17:30",
+   "team1": "RB Leipzig",
+   "team2": "Eintracht Frankfurt",
+   "score": {
+    "ft": [
+     6,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-10-11",
+   "time": "14:30",
+   "team1": "1. FC Köln",
+   "team2": "Borussia Mönchengladbach",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-10-11",
+   "time": "16:30",
+   "team1": "SC Freiburg",
+   "team2": "FC Schalke 04",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-10-16",
+   "time": "19:30",
+   "team1": "Eintracht Frankfurt",
+   "team2": "1. FC Köln",
+   "score": {
+    "ft": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "time": "14:30",
+   "team1": "SV 07 Elversberg",
+   "team2": "FC Augsburg",
+   "score": {
+    "ft": [
+     4,
+     3
+    ]
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "time": "14:30",
+   "team1": "Hamburger SV",
+   "team2": "VfB Stuttgart",
+   "score": {
+    "ft": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "time": "14:30",
+   "team1": "FC Schalke 04",
+   "team2": "1. FSV Mainz 05",
+   "score": {
+    "ft": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "time": "14:30",
+   "team1": "1. FC Union Berlin",
+   "team2": "Borussia Dortmund",
+   "score": {
+    "ft": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "time": "14:30",
+   "team1": "SV Werder Bremen",
+   "team2": "SC Paderborn 07",
+   "score": {
+    "ft": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "time": "17:30",
+   "team1": "FC Bayern München",
+   "team2": "RB Leipzig",
+   "score": {
+    "ft": [
+     6,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-10-18",
+   "time": "14:30",
+   "team1": "Bayer 04 Leverkusen",
+   "team2": "SC Freiburg",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-10-18",
+   "time": "16:30",
+   "team1": "Borussia Mönchengladbach",
+   "team2": "TSG 1899 Hoffenheim",
+   "score": {
+    "ft": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-10-23",
+   "time": "19:30",
+   "team1": "VfB Stuttgart",
+   "team2": "Borussia Mönchengladbach",
+   "score": {
+    "ft": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "time": "14:30",
+   "team1": "FC Augsburg",
+   "team2": "1. FC Union Berlin",
+   "score": {
+    "ft": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "time": "14:30",
+   "team1": "1. FC Köln",
+   "team2": "FC Schalke 04",
+   "score": {
+    "ft": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "time": "14:30",
+   "team1": "1. FSV Mainz 05",
+   "team2": "SV Werder Bremen",
+   "score": {
+    "ft": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "time": "14:30",
+   "team1": "SC Paderborn 07",
+   "team2": "Hamburger SV",
+   "score": {
+    "ft": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "time": "14:30",
+   "team1": "RB Leipzig",
+   "team2": "SV 07 Elversberg",
+   "score": {
+    "ft": [
+     4,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "time": "17:30",
+   "team1": "Borussia Dortmund",
+   "team2": "Eintracht Frankfurt",
+   "score": {
+    "ft": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-10-25",
+   "time": "14:30",
+   "team1": "TSG 1899 Hoffenheim",
+   "team2": "Bayer 04 Leverkusen",
+   "score": {
+    "ft": [
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-10-25",
+   "time": "16:30",
+   "team1": "SC Freiburg",
+   "team2": "FC Bayern München",
+   "score": {
+    "ft": [
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "time": "19:30",
+   "team1": "SV 07 Elversberg",
+   "team2": "1. FSV Mainz 05",
+   "score": {
+    "ft": [
+     4,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "time": "14:30",
+   "team1": "FC Augsburg",
+   "team2": "SC Freiburg",
+   "score": {
+    "ft": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "time": "14:30",
+   "team1": "Bayer 04 Leverkusen",
+   "team2": "VfB Stuttgart",
+   "score": {
+    "ft": [
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "time": "14:30",
+   "team1": "Borussia Mönchengladbach",
+   "team2": "SC Paderborn 07",
+   "score": {
+    "ft": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "time": "14:30",
+   "team1": "FC Schalke 04",
+   "team2": "RB Leipzig",
+   "score": {
+    "ft": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "time": "14:30",
+   "team1": "SV Werder Bremen",
+   "team2": "TSG 1899 Hoffenheim",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "time": "17:30",
+   "team1": "FC Bayern München",
+   "team2": "Borussia Dortmund",
+   "score": {
+    "ft": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "time": "14:30",
+   "team1": "1. FC Union Berlin",
+   "team2": "1. FC Köln",
+   "score": {
+    "ft": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "time": "16:30",
+   "team1": "Eintracht Frankfurt",
+   "team2": "Hamburger SV",
+   "score": {
+    "ft": [
+     3,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "time": "19:30",
+   "team1": "Hamburger SV",
+   "team2": "Borussia Mönchengladbach",
+   "score": {
+    "ft": [
+     3,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-11-07",
+   "time": "14:30",
+   "team1": "Borussia Dortmund",
+   "team2": "SV 07 Elversberg",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-11-07",
+   "time": "14:30",
+   "team1": "RB Leipzig",
+   "team2": "FC Augsburg",
+   "score": {
+    "ft": [
+     5,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-11-07",
+   "time": "17:30",
+   "team1": "VfB Stuttgart",
+   "team2": "SV Werder Bremen",
+   "score": {
+    "ft": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-11-08",
+   "time": "14:30",
+   "team1": "1. FC Köln",
+   "team2": "Bayer 04 Leverkusen",
+   "score": {
+    "ft": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-11-08",
+   "time": "16:30",
+   "team1": "SC Freiburg",
+   "team2": "1. FC Union Berlin",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-11-08",
+   "time": "18:30",
+   "team1": "TSG 1899 Hoffenheim",
+   "team2": "FC Schalke 04",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "time": "19:30",
+   "team1": "FC Bayern München",
+   "team2": "1. FC Köln",
+   "score": {
+    "ft": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "time": "14:30",
+   "team1": "Eintracht Frankfurt",
+   "team2": "TSG 1899 Hoffenheim",
+   "score": {
+    "ft": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "time": "14:30",
+   "team1": "SV 07 Elversberg",
+   "team2": "SC Freiburg",
+   "score": {
+    "ft": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "time": "14:30",
+   "team1": "Bayer 04 Leverkusen",
+   "team2": "SC Paderborn 07",
+   "score": {
+    "ft": [
+     4,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "time": "14:30",
+   "team1": "Borussia Mönchengladbach",
+   "team2": "Borussia Dortmund",
+   "score": {
+    "ft": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "time": "14:30",
+   "team1": "1. FC Union Berlin",
+   "team2": "RB Leipzig",
+   "score": {
+    "ft": [
+     1,
+     5
+    ]
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "time": "17:30",
+   "team1": "FC Schalke 04",
+   "team2": "VfB Stuttgart",
+   "score": {
+    "ft": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "time": "14:30",
+   "team1": "FC Augsburg",
+   "team2": "1. FSV Mainz 05",
+   "score": {
+    "ft": [
+     3,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "time": "16:30",
+   "team1": "SV Werder Bremen",
+   "team2": "Hamburger SV",
+   "score": {
+    "ft": [
+     4,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "time": "19:30",
+   "team1": "SV Werder Bremen",
+   "team2": "Borussia Mönchengladbach",
+   "score": {
+    "ft": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "time": "14:30",
+   "team1": "1. FC Köln",
+   "team2": "SV 07 Elversberg",
+   "score": {
+    "ft": [
+     5,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "time": "14:30",
+   "team1": "Hamburger SV",
+   "team2": "FC Bayern München",
+   "score": {
+    "ft": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "time": "14:30",
+   "team1": "1. FSV Mainz 05",
+   "team2": "1. FC Union Berlin",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "time": "14:30",
+   "team1": "SC Paderborn 07",
+   "team2": "FC Schalke 04",
+   "score": {
+    "ft": [
+     8,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "time": "17:30",
+   "team1": "VfB Stuttgart",
+   "team2": "Eintracht Frankfurt",
+   "score": {
+    "ft": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "time": "14:30",
+   "team1": "SC Freiburg",
+   "team2": "RB Leipzig",
+   "score": {
+    "ft": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "time": "16:30",
+   "team1": "TSG 1899 Hoffenheim",
+   "team2": "FC Augsburg",
+   "score": {
+    "ft": [
+     0,
+     4
+    ]
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "time": "18:30",
+   "team1": "Borussia Dortmund",
+   "team2": "Bayer 04 Leverkusen",
+   "score": {
+    "ft": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "time": "19:30",
+   "team1": "FC Bayern München",
+   "team2": "SC Paderborn 07",
+   "score": {
+    "ft": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "14:30",
+   "team1": "FC Augsburg",
+   "team2": "1. FC Köln",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "14:30",
+   "team1": "SC Freiburg",
+   "team2": "TSG 1899 Hoffenheim",
+   "score": {
+    "ft": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "14:30",
+   "team1": "Bayer 04 Leverkusen",
+   "team2": "Borussia Mönchengladbach",
+   "score": {
+    "ft": [
+     3,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "14:30",
+   "team1": "RB Leipzig",
+   "team2": "1. FSV Mainz 05",
+   "score": {
+    "ft": [
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "14:30",
+   "team1": "1. FC Union Berlin",
+   "team2": "Hamburger SV",
+   "score": {
+    "ft": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "17:30",
+   "team1": "Eintracht Frankfurt",
+   "team2": "SV Werder Bremen",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "time": "14:30",
+   "team1": "FC Schalke 04",
+   "team2": "Borussia Dortmund",
+   "score": {
+    "ft": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "time": "16:30",
+   "team1": "SV 07 Elversberg",
+   "team2": "VfB Stuttgart",
+   "score": {
+    "ft": [
+     5,
+     2
+    ]
+   }
+  }
+ ]
+}

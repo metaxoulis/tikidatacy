@@ -5,7 +5,7 @@ import json
 from collections import defaultdict
 from datetime import date, datetime, timezone, timedelta
 from pathlib import Path
-from .sources import DATASETS, Match, dataset_integrity, download_dataset
+from .sources import DATASETS, SUPPLEMENT_ONLY, Match, dataset_integrity, download_dataset, load_supplement, merge_supplement
 from .model import PARAMETERS, LAG_DAYS, evaluate, clip
 from .advanced import evaluate_dc, RHO_RIDGE
 from math import exp
@@ -174,9 +174,19 @@ def main() -> int:
     games=[]; sources=[]
     for season,league in DATASETS:
         matches,info=download_dataset(season,league)
+        extra,extra_info=load_supplement(season,league)
+        if extra_info:
+            matches,stats=merge_supplement(matches,extra)
+            extra_info.update(stats); sources.append(extra_info)
+            print(f"  supplemental {season}/{league}: {stats['filled']} scores filled, {stats['added']} added")
         games.extend(matches)
         sources.append(info)
-        print(f"{season}/{league}: {len(matches)} games ({info['finished']} scored)")
+        print(f"{season}/{league}: {len(matches)} games ({sum(m.finished for m in matches)} scored)")
+    for season,league in SUPPLEMENT_ONLY:
+        extra,extra_info=load_supplement(season,league)
+        if extra_info:
+            games.extend(extra); sources.append(extra_info)
+            print(f"supplemental only {season}/{league}: {len(extra)} results")
     report=train(games,asof=a.asof,manifest=sources)
     write_reports(report,a.output)
     print(f"Candidate: {report['candidate_status']}; {len(report['blockers'])} release blockers")
