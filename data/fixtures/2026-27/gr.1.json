@@ -1,0 +1,590 @@
+{
+ "name": "Super League Greece 2026/27 — remaining fixtures",
+ "source": "OpenFootball europe greece/2026-27_gr1.txt (CC0), names mapped to football.json; fixtures only, no scores",
+ "matches": [
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "timezone": "UTC",
+   "team1": "Kalamata",
+   "team2": "Panetolikos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "timezone": "UTC",
+   "team1": "Levadiakos",
+   "team2": "Asteras Tripolis"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "timezone": "UTC",
+   "team1": "Iraklis",
+   "team2": "Aris Saloniki"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "timezone": "UTC",
+   "team1": "Atromitos",
+   "team2": "Olympiakos Piraeus"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "timezone": "UTC",
+   "team1": "AEK Athen",
+   "team2": "Volos NFC"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-13",
+   "time": "17:30",
+   "timezone": "UTC",
+   "team1": "PAOK Saloniki",
+   "team2": "Panathinaikos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-14",
+   "time": "17:00",
+   "timezone": "UTC",
+   "team1": "AE Kifisias",
+   "team2": "OFI Heraklion"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "timezone": "UTC",
+   "team1": "Volos NFC",
+   "team2": "Levadiakos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-19",
+   "time": "17:30",
+   "timezone": "UTC",
+   "team1": "Asteras Tripolis",
+   "team2": "PAOK Saloniki"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "timezone": "UTC",
+   "team1": "AE Kifisias",
+   "team2": "Atromitos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-20",
+   "team1": "Aris Saloniki",
+   "team2": "AEK Athen"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "timezone": "UTC",
+   "team1": "Olympiakos Piraeus",
+   "team2": "Panetolikos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "timezone": "UTC",
+   "team1": "Panathinaikos",
+   "team2": "Iraklis"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-20",
+   "time": "17:30",
+   "timezone": "UTC",
+   "team1": "OFI Heraklion",
+   "team2": "Kalamata"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-09",
+   "time": "15:00",
+   "timezone": "UTC",
+   "team1": "Levadiakos",
+   "team2": "OFI Heraklion"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-09",
+   "time": "17:00",
+   "timezone": "UTC",
+   "team1": "AEK Athen",
+   "team2": "Atromitos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-09",
+   "time": "17:30",
+   "timezone": "UTC",
+   "team1": "Kalamata",
+   "team2": "Olympiakos Piraeus"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-09",
+   "time": "18:00",
+   "timezone": "UTC",
+   "team1": "Iraklis",
+   "team2": "Volos NFC"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-10",
+   "team1": "Panetolikos",
+   "team2": "AE Kifisias"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-10",
+   "time": "15:00",
+   "timezone": "UTC",
+   "team1": "Asteras Tripolis",
+   "team2": "Panathinaikos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-10",
+   "time": "17:30",
+   "timezone": "UTC",
+   "team1": "Aris Saloniki",
+   "team2": "PAOK Saloniki"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-16",
+   "team1": "OFI Heraklion",
+   "team2": "Panathinaikos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-16",
+   "team1": "AEK Athen",
+   "team2": "Kalamata"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-16",
+   "team1": "Volos NFC",
+   "team2": "Aris Saloniki"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-16",
+   "team1": "PAOK Saloniki",
+   "team2": "Olympiakos Piraeus"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-16",
+   "team1": "Atromitos",
+   "team2": "Panetolikos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-16",
+   "team1": "AE Kifisias",
+   "team2": "Asteras Tripolis"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-16",
+   "team1": "Levadiakos",
+   "team2": "Iraklis"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-23",
+   "team1": "Volos NFC",
+   "team2": "OFI Heraklion"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-23",
+   "team1": "Panathinaikos",
+   "team2": "Atromitos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-23",
+   "team1": "Kalamata",
+   "team2": "Asteras Tripolis"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-23",
+   "team1": "Panetolikos",
+   "team2": "AEK Athen"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-23",
+   "team1": "Aris Saloniki",
+   "team2": "AE Kifisias"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-23",
+   "team1": "Olympiakos Piraeus",
+   "team2": "Levadiakos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-23",
+   "team1": "Iraklis",
+   "team2": "PAOK Saloniki"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-30",
+   "team1": "Panathinaikos",
+   "team2": "Olympiakos Piraeus"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-30",
+   "team1": "Iraklis",
+   "team2": "Asteras Tripolis"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-30",
+   "team1": "Atromitos",
+   "team2": "Aris Saloniki"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-30",
+   "team1": "Levadiakos",
+   "team2": "Kalamata"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-30",
+   "team1": "AE Kifisias",
+   "team2": "Volos NFC"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-30",
+   "team1": "PAOK Saloniki",
+   "team2": "Panetolikos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-01-30",
+   "team1": "OFI Heraklion",
+   "team2": "AEK Athen"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-06",
+   "team1": "Panetolikos",
+   "team2": "Levadiakos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-06",
+   "team1": "Aris Saloniki",
+   "team2": "Panathinaikos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-06",
+   "team1": "Volos NFC",
+   "team2": "Atromitos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-06",
+   "team1": "Iraklis",
+   "team2": "OFI Heraklion"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-06",
+   "team1": "Olympiakos Piraeus",
+   "team2": "Asteras Tripolis"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-06",
+   "team1": "AEK Athen",
+   "team2": "AE Kifisias"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-06",
+   "team1": "Kalamata",
+   "team2": "PAOK Saloniki"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-13",
+   "team1": "Olympiakos Piraeus",
+   "team2": "Volos NFC"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-13",
+   "team1": "OFI Heraklion",
+   "team2": "Aris Saloniki"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-13",
+   "team1": "Atromitos",
+   "team2": "Iraklis"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-13",
+   "team1": "Levadiakos",
+   "team2": "AE Kifisias"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-13",
+   "team1": "Panathinaikos",
+   "team2": "Kalamata"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-13",
+   "team1": "PAOK Saloniki",
+   "team2": "AEK Athen"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-13",
+   "team1": "Asteras Tripolis",
+   "team2": "Panetolikos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-20",
+   "team1": "Atromitos",
+   "team2": "OFI Heraklion"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-20",
+   "team1": "Panetolikos",
+   "team2": "Panathinaikos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-20",
+   "team1": "Aris Saloniki",
+   "team2": "Levadiakos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-20",
+   "team1": "Volos NFC",
+   "team2": "Kalamata"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-20",
+   "team1": "AE Kifisias",
+   "team2": "PAOK Saloniki"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-20",
+   "team1": "AEK Athen",
+   "team2": "Asteras Tripolis"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-20",
+   "team1": "Iraklis",
+   "team2": "Olympiakos Piraeus"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-27",
+   "team1": "Panetolikos",
+   "team2": "Iraklis"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-27",
+   "team1": "Panathinaikos",
+   "team2": "Volos NFC"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-27",
+   "team1": "Olympiakos Piraeus",
+   "team2": "Aris Saloniki"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-27",
+   "team1": "Kalamata",
+   "team2": "AE Kifisias"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-27",
+   "team1": "Levadiakos",
+   "team2": "AEK Athen"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-27",
+   "team1": "Asteras Tripolis",
+   "team2": "OFI Heraklion"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-02-27",
+   "team1": "PAOK Saloniki",
+   "team2": "Atromitos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-06",
+   "team1": "OFI Heraklion",
+   "team2": "Panetolikos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-06",
+   "team1": "Iraklis",
+   "team2": "Kalamata"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-06",
+   "team1": "AE Kifisias",
+   "team2": "Panathinaikos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-06",
+   "team1": "Aris Saloniki",
+   "team2": "Asteras Tripolis"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-06",
+   "team1": "Atromitos",
+   "team2": "Levadiakos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-06",
+   "team1": "Volos NFC",
+   "team2": "PAOK Saloniki"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-06",
+   "team1": "AEK Athen",
+   "team2": "Olympiakos Piraeus"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-13",
+   "team1": "PAOK Saloniki",
+   "team2": "OFI Heraklion"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-13",
+   "team1": "Olympiakos Piraeus",
+   "team2": "AE Kifisias"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-13",
+   "team1": "Kalamata",
+   "team2": "Atromitos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-13",
+   "team1": "Iraklis",
+   "team2": "AEK Athen"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-13",
+   "team1": "Asteras Tripolis",
+   "team2": "Volos NFC"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-13",
+   "team1": "Panathinaikos",
+   "team2": "Levadiakos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-13",
+   "team1": "Panetolikos",
+   "team2": "Aris Saloniki"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-20",
+   "team1": "Levadiakos",
+   "team2": "PAOK Saloniki"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-20",
+   "team1": "Volos NFC",
+   "team2": "Panetolikos"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-20",
+   "team1": "AE Kifisias",
+   "team2": "Iraklis"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-20",
+   "team1": "Atromitos",
+   "team2": "Asteras Tripolis"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-20",
+   "team1": "OFI Heraklion",
+   "team2": "Olympiakos Piraeus"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-20",
+   "team1": "Aris Saloniki",
+   "team2": "Kalamata"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2027-03-20",
+   "team1": "AEK Athen",
+   "team2": "Panathinaikos"
+  }
+ ]
+}

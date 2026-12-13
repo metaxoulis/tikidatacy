@@ -1,9 +1,11 @@
 name: Tiki-Data Learning Engine — QA retraining
 on:
   push:
-    branches: ['feature/learning-engine-v1', 'research/**']
+    branches: ['main', 'feature/learning-engine-v1', 'research/**']
     paths:
       - 'learning_engine/**'
+      - 'data/fixtures/**'
+      - 'data/supplemental/**'
       - 'tests/test_*.py'
       - '.github/workflows/learning-engine.yml'
   pull_request:
@@ -12,10 +14,15 @@ on:
       - 'tests/test_*.py'
       - '.github/workflows/learning-engine.yml'
   schedule:
+    # Twice a day, so fixtures added or moved get a forecast well before kick-off.
     - cron: '20 6 * * *'
+    - cron: '20 16 * * *'
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: learning-engine-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   train-and-audit:
     runs-on: ubuntu-latest
@@ -27,8 +34,8 @@ jobs:
           python-version: '3.12'
       - name: Unit tests — leakage and sanity gates
         run: python -m unittest discover -s tests -p 'test_*.py' -v
-      - name: Fetch CC0 sources and retrain QA candidate
-        run: python -m learning_engine.pipeline --output learning-engine-output
+      - name: Fetch CC0 sources, retrain and forecast upcoming fixtures (pre-match only)
+        run: python -m learning_engine.pipeline --output learning-engine-output --predictions data/predictions
       - name: Print aggregate QA evaluation to job log
         if: success()
         run: cat learning-engine-output/REPORT.md
@@ -40,3 +47,29 @@ jobs:
           path: learning-engine-output/
           if-no-files-found: warn
           retention-days: 30
+
+  # Publishes the pre-match forecasts to the repo so the site can read them and so every forecast is
+  # time-stamped in Git before kick-off (the independent log the promotion gate counts).
+  publish-forecasts:
+    needs: train-and-audit
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Retrain and write forecasts
+        run: python -m learning_engine.pipeline --output learning-engine-output --predictions data/predictions
+      - name: Commit forecasts
+        run: |
+          git config user.name 'tiki-data-learning-engine'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add data/predictions
+          if git diff --cached --quiet; then echo 'No change in forecasts'; exit 0; fi
+          git commit -m "Pre-match forecasts $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

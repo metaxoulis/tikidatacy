@@ -1,0 +1,1466 @@
+{
+ "name": "epl 2026/27 remaining fixtures",
+ "source": "OpenFootball football.json (CC0) with dates corrected from football-data.co.uk fixtures; fixtures only, no scores",
+ "matches": [
+  {
+   "round": "2026-27",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "timezone": "UTC",
+   "team1": "Ipswich Town FC",
+   "team2": "Newcastle United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "timezone": "UTC",
+   "team1": "Liverpool FC",
+   "team2": "Leeds United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "timezone": "UTC",
+   "team1": "Fulham FC",
+   "team2": "Brentford FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "timezone": "UTC",
+   "team1": "Manchester City FC",
+   "team2": "Chelsea FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "timezone": "UTC",
+   "team1": "Sunderland AFC",
+   "team2": "Nottingham Forest FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "timezone": "UTC",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Everton FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "timezone": "UTC",
+   "team1": "Arsenal FC",
+   "team2": "AFC Bournemouth"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-13",
+   "time": "16:30",
+   "timezone": "UTC",
+   "team1": "Coventry City FC",
+   "team2": "Aston Villa FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "timezone": "UTC",
+   "team1": "Crystal Palace FC",
+   "team2": "Manchester United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-14",
+   "time": "20:00",
+   "timezone": "UTC",
+   "team1": "Hull City AFC",
+   "team2": "Tottenham Hotspur FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-19",
+   "team1": "Leeds United FC",
+   "team2": "Fulham FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-19",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Ipswich Town FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-19",
+   "team1": "Nottingham Forest FC",
+   "team2": "Everton FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-19",
+   "team1": "Brentford FC",
+   "team2": "Newcastle United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-19",
+   "team1": "Manchester City FC",
+   "team2": "Hull City AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-19",
+   "team1": "Sunderland AFC",
+   "team2": "Crystal Palace FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-19",
+   "team1": "AFC Bournemouth",
+   "team2": "Coventry City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-19",
+   "team1": "Arsenal FC",
+   "team2": "Manchester United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-19",
+   "team1": "Liverpool FC",
+   "team2": "Tottenham Hotspur FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-19",
+   "team1": "Chelsea FC",
+   "team2": "Aston Villa FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-26",
+   "team1": "Aston Villa FC",
+   "team2": "Leeds United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-26",
+   "team1": "Everton FC",
+   "team2": "Sunderland AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-26",
+   "team1": "Fulham FC",
+   "team2": "Brighton & Hove Albion FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-26",
+   "team1": "Tottenham Hotspur FC",
+   "team2": "AFC Bournemouth"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-26",
+   "team1": "Ipswich Town FC",
+   "team2": "Brentford FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-26",
+   "team1": "Hull City AFC",
+   "team2": "Liverpool FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-26",
+   "team1": "Newcastle United FC",
+   "team2": "Manchester City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-27",
+   "team1": "Coventry City FC",
+   "team2": "Chelsea FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-27",
+   "team1": "Manchester United FC",
+   "team2": "Nottingham Forest FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-27",
+   "team1": "Crystal Palace FC",
+   "team2": "Arsenal FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-29",
+   "team1": "Hull City AFC",
+   "team2": "Leeds United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-29",
+   "team1": "Tottenham Hotspur FC",
+   "team2": "Brighton & Hove Albion FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-29",
+   "team1": "Everton FC",
+   "team2": "Manchester City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-30",
+   "team1": "Fulham FC",
+   "team2": "Arsenal FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-30",
+   "team1": "Coventry City FC",
+   "team2": "Brentford FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-30",
+   "team1": "Newcastle United FC",
+   "team2": "Nottingham Forest FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-30",
+   "team1": "Manchester United FC",
+   "team2": "Sunderland AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-30",
+   "team1": "Crystal Palace FC",
+   "team2": "AFC Bournemouth"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-30",
+   "team1": "Aston Villa FC",
+   "team2": "Liverpool FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-30",
+   "team1": "Ipswich Town FC",
+   "team2": "Chelsea FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-01",
+   "team1": "Leeds United FC",
+   "team2": "Everton FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Manchester United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Brentford FC",
+   "team2": "Crystal Palace FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Arsenal FC",
+   "team2": "Ipswich Town FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Sunderland AFC",
+   "team2": "Hull City AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Liverpool FC",
+   "team2": "Coventry City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Nottingham Forest FC",
+   "team2": "Fulham FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "AFC Bournemouth",
+   "team2": "Aston Villa FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Chelsea FC",
+   "team2": "Newcastle United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Manchester City FC",
+   "team2": "Tottenham Hotspur FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-05",
+   "team1": "Arsenal FC",
+   "team2": "Brentford FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-05",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "AFC Bournemouth"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-05",
+   "team1": "Nottingham Forest FC",
+   "team2": "Hull City AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-05",
+   "team1": "Everton FC",
+   "team2": "Aston Villa FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-05",
+   "team1": "Sunderland AFC",
+   "team2": "Liverpool FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-06",
+   "team1": "Fulham FC",
+   "team2": "Tottenham Hotspur FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-06",
+   "team1": "Crystal Palace FC",
+   "team2": "Chelsea FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-06",
+   "team1": "Ipswich Town FC",
+   "team2": "Coventry City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-06",
+   "team1": "Leeds United FC",
+   "team2": "Manchester City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-07",
+   "team1": "Manchester United FC",
+   "team2": "Newcastle United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "AFC Bournemouth",
+   "team2": "Ipswich Town FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Manchester City FC",
+   "team2": "Nottingham Forest FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Chelsea FC",
+   "team2": "Sunderland AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Brentford FC",
+   "team2": "Brighton & Hove Albion FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Aston Villa FC",
+   "team2": "Manchester United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Tottenham Hotspur FC",
+   "team2": "Leeds United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Coventry City FC",
+   "team2": "Everton FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Liverpool FC",
+   "team2": "Crystal Palace FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Hull City AFC",
+   "team2": "Arsenal FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Newcastle United FC",
+   "team2": "Fulham FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Ipswich Town FC",
+   "team2": "Hull City AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Everton FC",
+   "team2": "Brentford FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Sunderland AFC",
+   "team2": "Coventry City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Nottingham Forest FC",
+   "team2": "AFC Bournemouth"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Arsenal FC",
+   "team2": "Newcastle United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Leeds United FC",
+   "team2": "Chelsea FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Fulham FC",
+   "team2": "Aston Villa FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Manchester United FC",
+   "team2": "Liverpool FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Manchester City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Crystal Palace FC",
+   "team2": "Tottenham Hotspur FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Tottenham Hotspur FC",
+   "team2": "Sunderland AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Brentford FC",
+   "team2": "Manchester United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Newcastle United FC",
+   "team2": "Brighton & Hove Albion FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Hull City AFC",
+   "team2": "Crystal Palace FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Coventry City FC",
+   "team2": "Leeds United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "AFC Bournemouth",
+   "team2": "Fulham FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Chelsea FC",
+   "team2": "Nottingham Forest FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Liverpool FC",
+   "team2": "Everton FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Manchester City FC",
+   "team2": "Arsenal FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Aston Villa FC",
+   "team2": "Ipswich Town FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Arsenal FC",
+   "team2": "Liverpool FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Hull City AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Sunderland AFC",
+   "team2": "Aston Villa FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Crystal Palace FC",
+   "team2": "Coventry City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Ipswich Town FC",
+   "team2": "Tottenham Hotspur FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Everton FC",
+   "team2": "Newcastle United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Fulham FC",
+   "team2": "Manchester City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Leeds United FC",
+   "team2": "AFC Bournemouth"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Manchester United FC",
+   "team2": "Chelsea FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Nottingham Forest FC",
+   "team2": "Brentford FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-10",
+   "team1": "Everton FC",
+   "team2": "Leeds United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-10",
+   "team1": "Coventry City FC",
+   "team2": "Liverpool FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-10",
+   "team1": "Hull City AFC",
+   "team2": "Sunderland AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-10",
+   "team1": "Aston Villa FC",
+   "team2": "AFC Bournemouth"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-10",
+   "team1": "Crystal Palace FC",
+   "team2": "Brentford FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-10",
+   "team1": "Newcastle United FC",
+   "team2": "Chelsea FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-10",
+   "team1": "Fulham FC",
+   "team2": "Nottingham Forest FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-10",
+   "team1": "Tottenham Hotspur FC",
+   "team2": "Manchester City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-10",
+   "team1": "Manchester United FC",
+   "team2": "Brighton & Hove Albion FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-10",
+   "team1": "Ipswich Town FC",
+   "team2": "Arsenal FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Manchester City FC",
+   "team2": "Newcastle United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "AFC Bournemouth",
+   "team2": "Crystal Palace FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Brentford FC",
+   "team2": "Coventry City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Chelsea FC",
+   "team2": "Ipswich Town FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Liverpool FC",
+   "team2": "Hull City AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Arsenal FC",
+   "team2": "Fulham FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Nottingham Forest FC",
+   "team2": "Manchester United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Tottenham Hotspur FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Sunderland AFC",
+   "team2": "Everton FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Leeds United FC",
+   "team2": "Aston Villa FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Crystal Palace FC",
+   "team2": "Sunderland AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Manchester United FC",
+   "team2": "Arsenal FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Ipswich Town FC",
+   "team2": "Brighton & Hove Albion FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Coventry City FC",
+   "team2": "AFC Bournemouth"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Everton FC",
+   "team2": "Nottingham Forest FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Fulham FC",
+   "team2": "Leeds United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Aston Villa FC",
+   "team2": "Chelsea FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Tottenham Hotspur FC",
+   "team2": "Liverpool FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Newcastle United FC",
+   "team2": "Brentford FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Hull City AFC",
+   "team2": "Manchester City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-03",
+   "team1": "Nottingham Forest FC",
+   "team2": "Newcastle United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-03",
+   "team1": "AFC Bournemouth",
+   "team2": "Tottenham Hotspur FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-03",
+   "team1": "Manchester City FC",
+   "team2": "Everton FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-03",
+   "team1": "Arsenal FC",
+   "team2": "Crystal Palace FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-03",
+   "team1": "Leeds United FC",
+   "team2": "Hull City AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-03",
+   "team1": "Sunderland AFC",
+   "team2": "Manchester United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-03",
+   "team1": "Liverpool FC",
+   "team2": "Aston Villa FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-03",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Fulham FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-03",
+   "team1": "Brentford FC",
+   "team2": "Ipswich Town FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-03",
+   "team1": "Chelsea FC",
+   "team2": "Coventry City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Leeds United FC",
+   "team2": "Brighton & Hove Albion FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Tottenham Hotspur FC",
+   "team2": "Nottingham Forest FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Crystal Palace FC",
+   "team2": "Fulham FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Liverpool FC",
+   "team2": "Ipswich Town FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Coventry City FC",
+   "team2": "Manchester City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "AFC Bournemouth",
+   "team2": "Newcastle United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Chelsea FC",
+   "team2": "Arsenal FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Aston Villa FC",
+   "team2": "Hull City AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Manchester United FC",
+   "team2": "Everton FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Sunderland AFC",
+   "team2": "Brentford FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Brentford FC",
+   "team2": "AFC Bournemouth"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Coventry City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Manchester City FC",
+   "team2": "Manchester United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Ipswich Town FC",
+   "team2": "Crystal Palace FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Arsenal FC",
+   "team2": "Sunderland AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Fulham FC",
+   "team2": "Liverpool FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Hull City AFC",
+   "team2": "Chelsea FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Nottingham Forest FC",
+   "team2": "Aston Villa FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Everton FC",
+   "team2": "Tottenham Hotspur FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Newcastle United FC",
+   "team2": "Leeds United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Sunderland AFC",
+   "team2": "Ipswich Town FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Leeds United FC",
+   "team2": "Nottingham Forest FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Manchester United FC",
+   "team2": "Hull City AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Chelsea FC",
+   "team2": "Fulham FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Liverpool FC",
+   "team2": "Newcastle United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Coventry City FC",
+   "team2": "Arsenal FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "AFC Bournemouth",
+   "team2": "Manchester City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Crystal Palace FC",
+   "team2": "Everton FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Tottenham Hotspur FC",
+   "team2": "Brentford FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Aston Villa FC",
+   "team2": "Brighton & Hove Albion FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Chelsea FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Fulham FC",
+   "team2": "Sunderland AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Brentford FC",
+   "team2": "Leeds United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Nottingham Forest FC",
+   "team2": "Liverpool FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Hull City AFC",
+   "team2": "Coventry City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Arsenal FC",
+   "team2": "Aston Villa FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Ipswich Town FC",
+   "team2": "Manchester United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Manchester City FC",
+   "team2": "Crystal Palace FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Newcastle United FC",
+   "team2": "Tottenham Hotspur FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Everton FC",
+   "team2": "AFC Bournemouth"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Chelsea FC",
+   "team2": "Manchester City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "AFC Bournemouth",
+   "team2": "Arsenal FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Tottenham Hotspur FC",
+   "team2": "Hull City AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Manchester United FC",
+   "team2": "Crystal Palace FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Everton FC",
+   "team2": "Brighton & Hove Albion FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Nottingham Forest FC",
+   "team2": "Sunderland AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Newcastle United FC",
+   "team2": "Ipswich Town FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Aston Villa FC",
+   "team2": "Coventry City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Brentford FC",
+   "team2": "Fulham FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Leeds United FC",
+   "team2": "Liverpool FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Sunderland AFC",
+   "team2": "Newcastle United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Nottingham Forest FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Coventry City FC",
+   "team2": "Manchester United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Hull City AFC",
+   "team2": "AFC Bournemouth"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Manchester City FC",
+   "team2": "Brentford FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Fulham FC",
+   "team2": "Everton FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Liverpool FC",
+   "team2": "Chelsea FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Arsenal FC",
+   "team2": "Tottenham Hotspur FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Crystal Palace FC",
+   "team2": "Aston Villa FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Ipswich Town FC",
+   "team2": "Leeds United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Manchester City FC",
+   "team2": "Liverpool FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Leeds United FC",
+   "team2": "Arsenal FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Fulham FC",
+   "team2": "Ipswich Town FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Nottingham Forest FC",
+   "team2": "Crystal Palace FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Brentford FC",
+   "team2": "Aston Villa FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Newcastle United FC",
+   "team2": "Coventry City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Sunderland AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Tottenham Hotspur FC",
+   "team2": "Chelsea FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Everton FC",
+   "team2": "Hull City AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "AFC Bournemouth",
+   "team2": "Manchester United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-15",
+   "team1": "Hull City AFC",
+   "team2": "Fulham FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-15",
+   "team1": "Manchester United FC",
+   "team2": "Leeds United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-15",
+   "team1": "Crystal Palace FC",
+   "team2": "Brighton & Hove Albion FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-15",
+   "team1": "Aston Villa FC",
+   "team2": "Newcastle United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-15",
+   "team1": "Chelsea FC",
+   "team2": "Everton FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-15",
+   "team1": "Coventry City FC",
+   "team2": "Tottenham Hotspur FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-15",
+   "team1": "Sunderland AFC",
+   "team2": "AFC Bournemouth"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-15",
+   "team1": "Liverpool FC",
+   "team2": "Brentford FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-15",
+   "team1": "Ipswich Town FC",
+   "team2": "Manchester City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-15",
+   "team1": "Arsenal FC",
+   "team2": "Nottingham Forest FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-23",
+   "team1": "Brentford FC",
+   "team2": "Hull City AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-23",
+   "team1": "Newcastle United FC",
+   "team2": "Crystal Palace FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-23",
+   "team1": "Tottenham Hotspur FC",
+   "team2": "Manchester United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-23",
+   "team1": "Leeds United FC",
+   "team2": "Sunderland AFC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-23",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Liverpool FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-23",
+   "team1": "Nottingham Forest FC",
+   "team2": "Ipswich Town FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-23",
+   "team1": "AFC Bournemouth",
+   "team2": "Chelsea FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-23",
+   "team1": "Fulham FC",
+   "team2": "Coventry City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-23",
+   "team1": "Everton FC",
+   "team2": "Arsenal FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-23",
+   "team1": "Manchester City FC",
+   "team2": "Aston Villa FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Ipswich Town FC",
+   "team2": "Everton FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Arsenal FC",
+   "team2": "Brighton & Hove Albion FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Liverpool FC",
+   "team2": "AFC Bournemouth"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Coventry City FC",
+   "team2": "Nottingham Forest FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Aston Villa FC",
+   "team2": "Tottenham Hotspur FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Hull City AFC",
+   "team2": "Newcastle United FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Manchester United FC",
+   "team2": "Fulham FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Sunderland AFC",
+   "team2": "Manchester City FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Chelsea FC",
+   "team2": "Brentford FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Crystal Palace FC",
+   "team2": "Leeds United FC"
+  }
+ ]
+}

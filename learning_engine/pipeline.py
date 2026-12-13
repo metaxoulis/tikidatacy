@@ -9,6 +9,7 @@ from .sources import DATASETS, SUPPLEMENT_ONLY, Match, dataset_integrity, downlo
 from .model import PARAMETERS, LAG_DAYS, evaluate, clip
 from .advanced import evaluate_dc, RHO_RIDGE
 from math import exp
+from .forecast import load_fixtures, upcoming, forecast, write_predictions, prospective_record, PREDICTION_DIR
 
 VERSION = 'learning-engine-v1.0.0'
 CURRENT_SEASON = '2026-27'
@@ -170,6 +171,7 @@ def main() -> int:
     parser=argparse.ArgumentParser(description='Tiki-Data offline learning engine: retrain candidate, report metrics, NEVER deploy.')
     parser.add_argument('--output',type=Path,default=Path('learning-engine-output'))
     parser.add_argument('--asof',type=date.fromisoformat,default=datetime.now(timezone.utc).date())
+    parser.add_argument('--predictions',type=Path,default=None,help='also write pre-match forecasts for upcoming fixtures here (e.g. data/predictions)')
     a=parser.parse_args()
     games=[]; sources=[]
     for season,league in DATASETS:
@@ -187,8 +189,20 @@ def main() -> int:
         if extra_info:
             games.extend(extra); sources.append(extra_info)
             print(f"supplemental only {season}/{league}: {len(extra)} results")
-    report=train(games,asof=a.asof,manifest=sources)
+    record=prospective_record(games,a.predictions or PREDICTION_DIR)
+    print(f"Logged pre-match forecasts scored so far: {record['evaluated']} (correct {record['correct']})")
+    report=train(games,asof=a.asof,manifest=sources,prospective_verified=record['evaluated'])
+    report['prospective_record']=record
     write_reports(report,a.output)
+    if a.predictions:
+        sel=report['selection'] or {'prior':6.0,'decay_days':180.0}
+        fixtures=upcoming(games,load_fixtures(CURRENT_SEASON),a.asof)
+        out=forecast(games,fixtures,asof=a.asof,prior=sel['prior'],decay=sel['decay_days'])
+        out['candidate_status']=report['candidate_status']
+        out['holdout_2026_27']=report['holdout_2026_27']
+        out['prospective_record']=record
+        write_predictions(out,a.predictions)
+        print(f"Pre-match forecasts: {out['count']} upcoming fixtures ({len(out['skipped_insufficient_history'])} skipped, too little history)")
     print(f"Candidate: {report['candidate_status']}; {len(report['blockers'])} release blockers")
     for reason in report['blockers']:
         print(' BLOCK:',reason)

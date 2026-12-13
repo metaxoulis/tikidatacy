@@ -32,3 +32,19 @@ Important safeguards: strict three-calendar-day result cutoff, minimum 80 prior 
 **The public production predictions continue to use their existing independent API.** This new algorithm is a QA-only research candidate; it does not replace the API or change betting recommendations. GitHub Actions produces candidate and audit artifacts, never automatically deploys a model.
 
 Data source is currently problematic: on 2026-10-16 the existing Cloudflare D1 `tiki_data_lab` contained 5,674 rows, 4,031 finished scores and latest scored fixture 2026-09-20. More advanced mathematics cannot compensate for missing results. Update and independently verify the source snapshots before discussing production use.
+
+## Pre-match forecasts (2026-12-13)
+
+Each run on `main` (06:20 and 16:20 UTC, and on pushes that change the engine or its data) also forecasts every
+unplayed fixture in the next 21 days with the selected time-decayed Poisson parameters, and commits them to
+`data/predictions/latest.json` plus a dated copy in `data/predictions/archive/`. Forecasts are **pre-match only**:
+1X2, Over 2.5, BTTS and expected goals, never updated during a match.
+
+- Fixture dates come from `data/fixtures/2026-27/*.json` (OpenFootball names, dates corrected from football-data.co.uk),
+  because OpenFootball's own 2026-27 dates have gone stale. A league with no fixture file falls back to OpenFootball.
+- A fixture is skipped, not guessed, when its league has under 80 prior results or a team has under five venue games.
+  Cyprus has no history source in the engine yet, so it gets no forecasts.
+- The Git history of `archive/` is the independent pre-match log: a forecast counts only if it was written on an
+  earlier date than its fixture. Once scored, those count towards the 100-prediction promotion gate.
+- The Dixon-Coles candidate stays research-only; the published forecasts use the independent Poisson model, which beat
+  the base-rate baseline on the 2026-27 holdout (Brier 0.589 vs 0.643, top-pick 53.4% vs 45.5%, N=616; retrospective).
