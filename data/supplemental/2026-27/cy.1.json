@@ -1211,6 +1211,45 @@
      0
     ]
    }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "14:00",
+   "timezone": "UTC",
+   "team1": "Anorthosis Famagusta FC",
+   "team2": "AEL Limassol",
+   "score": {
+    "ft": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "17:00",
+   "timezone": "UTC",
+   "team1": "Apollon Limassol FC",
+   "team2": "Aris Limassol",
+   "score": {
+    "ft": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "17:00",
+   "timezone": "UTC",
+   "team1": "Nea Salamis",
+   "team2": "Olympiakos Nicosia FC",
+   "score": {
+    "ft": [
+     3,
+     1
+    ]
+   }
   }
  ]
 }
