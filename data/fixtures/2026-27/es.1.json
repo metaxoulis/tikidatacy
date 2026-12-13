@@ -83,8 +83,8 @@
   {
    "round": "2026-27",
    "date": "2026-12-20",
-   "team1": "Getafe CF",
-   "team2": "Levante UD"
+   "team1": "CA Osasuna",
+   "team2": "Villarreal CF"
   },
   {
    "round": "2026-27",
@@ -95,20 +95,14 @@
   {
    "round": "2026-27",
    "date": "2026-12-20",
-   "team1": "Valencia CF",
-   "team2": "RCD Espanyol de Barcelona"
-  },
-  {
-   "round": "2026-27",
-   "date": "2026-12-20",
-   "team1": "CA Osasuna",
-   "team2": "Villarreal CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2026-12-20",
    "team1": "FC Barcelona",
    "team2": "Real Sociedad de Fútbol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-20",
+   "team1": "Getafe CF",
+   "team2": "Levante UD"
   },
   {
    "round": "2026-27",
@@ -119,14 +113,14 @@
   {
    "round": "2026-27",
    "date": "2026-12-20",
-   "team1": "Rayo Vallecano de Madrid",
-   "team2": "Málaga CF"
+   "team1": "RC Deportivo La Coruña",
+   "team2": "Real Madrid CF"
   },
   {
    "round": "2026-27",
    "date": "2026-12-20",
-   "team1": "RC Deportivo La Coruña",
-   "team2": "Real Madrid CF"
+   "team1": "Rayo Vallecano de Madrid",
+   "team2": "Málaga CF"
   },
   {
    "round": "2026-27",
@@ -136,9 +130,57 @@
   },
   {
    "round": "2026-27",
+   "date": "2026-12-20",
+   "team1": "Valencia CF",
+   "team2": "RCD Espanyol de Barcelona"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Levante UD",
+   "team2": "Valencia CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Málaga CF",
+   "team2": "Elche CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "RC Celta de Vigo",
+   "team2": "RC Deportivo La Coruña"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "RCD Espanyol de Barcelona",
+   "team2": "FC Barcelona"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Rayo Vallecano de Madrid",
+   "team2": "Club Atlético de Madrid"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Real Betis Balompié",
+   "team2": "Deportivo Alavés"
+  },
+  {
+   "round": "2026-27",
    "date": "2027-01-03",
    "team1": "Real Madrid CF",
    "team2": "Getafe CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Real Racing Club de Santander",
+   "team2": "Athletic Club"
   },
   {
    "round": "2026-27",
@@ -149,50 +191,8 @@
   {
    "round": "2026-27",
    "date": "2027-01-03",
-   "team1": "Levante UD",
-   "team2": "Valencia CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "Real Racing Club de Santander",
-   "team2": "Athletic Club"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "Málaga CF",
-   "team2": "Elche CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "Real Betis Balompié",
-   "team2": "Deportivo Alavés"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "RC Celta de Vigo",
-   "team2": "RC Deportivo La Coruña"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "RCD Espanyol de Barcelona",
-   "team2": "FC Barcelona"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
    "team1": "Villarreal CF",
    "team2": "Sevilla FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "Rayo Vallecano de Madrid",
-   "team2": "Club Atlético de Madrid"
   },
   {
    "round": "2026-27",
@@ -203,26 +203,8 @@
   {
    "round": "2026-27",
    "date": "2027-01-10",
-   "team1": "Elche CF",
-   "team2": "Getafe CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-10",
-   "team1": "Real Madrid CF",
-   "team2": "Levante UD"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-10",
    "team1": "CA Osasuna",
    "team2": "FC Barcelona"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-10",
-   "team1": "RC Deportivo La Coruña",
-   "team2": "Rayo Vallecano de Madrid"
   },
   {
    "round": "2026-27",
@@ -239,8 +221,14 @@
   {
    "round": "2026-27",
    "date": "2027-01-10",
-   "team1": "Sevilla FC",
-   "team2": "RC Celta de Vigo"
+   "team1": "Elche CF",
+   "team2": "Getafe CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-10",
+   "team1": "RC Deportivo La Coruña",
+   "team2": "Rayo Vallecano de Madrid"
   },
   {
    "round": "2026-27",
@@ -251,14 +239,26 @@
   {
    "round": "2026-27",
    "date": "2027-01-10",
+   "team1": "Real Madrid CF",
+   "team2": "Levante UD"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-10",
+   "team1": "Sevilla FC",
+   "team2": "RC Celta de Vigo"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-10",
    "team1": "Valencia CF",
    "team2": "Málaga CF"
   },
   {
    "round": "2026-27",
    "date": "2027-01-17",
-   "team1": "Málaga CF",
-   "team2": "Real Madrid CF"
+   "team1": "Club Atlético de Madrid",
+   "team2": "Real Sociedad de Fútbol"
   },
   {
    "round": "2026-27",
@@ -269,14 +269,8 @@
   {
    "round": "2026-27",
    "date": "2027-01-17",
-   "team1": "Villarreal CF",
-   "team2": "Deportivo Alavés"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-17",
-   "team1": "Real Racing Club de Santander",
-   "team2": "CA Osasuna"
+   "team1": "Getafe CF",
+   "team2": "Athletic Club"
   },
   {
    "round": "2026-27",
@@ -287,14 +281,14 @@
   {
    "round": "2026-27",
    "date": "2027-01-17",
-   "team1": "RC Celta de Vigo",
-   "team2": "Valencia CF"
+   "team1": "Málaga CF",
+   "team2": "Real Madrid CF"
   },
   {
    "round": "2026-27",
    "date": "2027-01-17",
-   "team1": "Getafe CF",
-   "team2": "Athletic Club"
+   "team1": "RC Celta de Vigo",
+   "team2": "Valencia CF"
   },
   {
    "round": "2026-27",
@@ -311,26 +305,26 @@
   {
    "round": "2026-27",
    "date": "2027-01-17",
-   "team1": "Club Atlético de Madrid",
-   "team2": "Real Sociedad de Fútbol"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-24",
-   "team1": "Real Madrid CF",
-   "team2": "Real Betis Balompié"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-24",
-   "team1": "Getafe CF",
+   "team1": "Real Racing Club de Santander",
    "team2": "CA Osasuna"
   },
   {
    "round": "2026-27",
+   "date": "2027-01-17",
+   "team1": "Villarreal CF",
+   "team2": "Deportivo Alavés"
+  },
+  {
+   "round": "2026-27",
    "date": "2027-01-24",
-   "team1": "Valencia CF",
-   "team2": "Sevilla FC"
+   "team1": "Athletic Club",
+   "team2": "Levante UD"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-24",
+   "team1": "Deportivo Alavés",
+   "team2": "FC Barcelona"
   },
   {
    "round": "2026-27",
@@ -341,8 +335,32 @@
   {
    "round": "2026-27",
    "date": "2027-01-24",
-   "team1": "Deportivo Alavés",
-   "team2": "FC Barcelona"
+   "team1": "Getafe CF",
+   "team2": "CA Osasuna"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-24",
+   "team1": "RC Deportivo La Coruña",
+   "team2": "Club Atlético de Madrid"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-24",
+   "team1": "RCD Espanyol de Barcelona",
+   "team2": "Villarreal CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-24",
+   "team1": "Real Madrid CF",
+   "team2": "Real Betis Balompié"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-24",
+   "team1": "Real Racing Club de Santander",
+   "team2": "RC Celta de Vigo"
   },
   {
    "round": "2026-27",
@@ -353,74 +371,8 @@
   {
    "round": "2026-27",
    "date": "2027-01-24",
-   "team1": "Real Racing Club de Santander",
-   "team2": "RC Celta de Vigo"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-24",
-   "team1": "Athletic Club",
-   "team2": "Levante UD"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-24",
-   "team1": "RCD Espanyol de Barcelona",
-   "team2": "Villarreal CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-24",
-   "team1": "RC Deportivo La Coruña",
-   "team2": "Club Atlético de Madrid"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-31",
-   "team1": "Real Betis Balompié",
-   "team2": "Elche CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-31",
-   "team1": "Rayo Vallecano de Madrid",
-   "team2": "Real Madrid CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-31",
-   "team1": "Club Atlético de Madrid",
-   "team2": "RCD Espanyol de Barcelona"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-31",
-   "team1": "RC Celta de Vigo",
-   "team2": "Getafe CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-31",
-   "team1": "Villarreal CF",
-   "team2": "Real Racing Club de Santander"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-31",
-   "team1": "Levante UD",
-   "team2": "Real Sociedad de Fútbol"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-31",
-   "team1": "FC Barcelona",
-   "team2": "Valencia CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-31",
-   "team1": "Sevilla FC",
-   "team2": "Athletic Club"
+   "team1": "Valencia CF",
+   "team2": "Sevilla FC"
   },
   {
    "round": "2026-27",
@@ -431,8 +383,56 @@
   {
    "round": "2026-27",
    "date": "2027-01-31",
+   "team1": "Club Atlético de Madrid",
+   "team2": "RCD Espanyol de Barcelona"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-31",
+   "team1": "FC Barcelona",
+   "team2": "Valencia CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-31",
+   "team1": "Levante UD",
+   "team2": "Real Sociedad de Fútbol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-31",
    "team1": "Málaga CF",
    "team2": "Deportivo Alavés"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-31",
+   "team1": "RC Celta de Vigo",
+   "team2": "Getafe CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-31",
+   "team1": "Rayo Vallecano de Madrid",
+   "team2": "Real Madrid CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-31",
+   "team1": "Real Betis Balompié",
+   "team2": "Elche CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-31",
+   "team1": "Sevilla FC",
+   "team2": "Athletic Club"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-31",
+   "team1": "Villarreal CF",
+   "team2": "Real Racing Club de Santander"
   },
   {
    "round": "2026-27",
@@ -449,20 +449,8 @@
   {
    "round": "2026-27",
    "date": "2027-02-07",
-   "team1": "Real Betis Balompié",
-   "team2": "Sevilla FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-02-07",
    "team1": "Elche CF",
    "team2": "Levante UD"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-02-07",
-   "team1": "RCD Espanyol de Barcelona",
-   "team2": "Rayo Vallecano de Madrid"
   },
   {
    "round": "2026-27",
@@ -479,14 +467,20 @@
   {
    "round": "2026-27",
    "date": "2027-02-07",
-   "team1": "Valencia CF",
-   "team2": "Real Racing Club de Santander"
+   "team1": "RCD Espanyol de Barcelona",
+   "team2": "Rayo Vallecano de Madrid"
   },
   {
    "round": "2026-27",
-   "date": "2027-02-14",
-   "team1": "Sevilla FC",
-   "team2": "RCD Espanyol de Barcelona"
+   "date": "2027-02-07",
+   "team1": "Real Betis Balompié",
+   "team2": "Sevilla FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-07",
+   "team1": "Valencia CF",
+   "team2": "Real Racing Club de Santander"
   },
   {
    "round": "2026-27",
@@ -497,32 +491,8 @@
   {
    "round": "2026-27",
    "date": "2027-02-14",
-   "team1": "RC Celta de Vigo",
-   "team2": "Rayo Vallecano de Madrid"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-02-14",
-   "team1": "Villarreal CF",
-   "team2": "FC Barcelona"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-02-14",
-   "team1": "Real Sociedad de Fútbol",
-   "team2": "Real Betis Balompié"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-02-14",
    "team1": "Elche CF",
    "team2": "RC Deportivo La Coruña"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-02-14",
-   "team1": "Valencia CF",
-   "team2": "Deportivo Alavés"
   },
   {
    "round": "2026-27",
@@ -533,8 +503,8 @@
   {
    "round": "2026-27",
    "date": "2027-02-14",
-   "team1": "Real Racing Club de Santander",
-   "team2": "Getafe CF"
+   "team1": "RC Celta de Vigo",
+   "team2": "Rayo Vallecano de Madrid"
   },
   {
    "round": "2026-27",
@@ -544,27 +514,33 @@
   },
   {
    "round": "2026-27",
-   "date": "2027-02-21",
-   "team1": "Deportivo Alavés",
-   "team2": "Real Racing Club de Santander"
+   "date": "2027-02-14",
+   "team1": "Real Racing Club de Santander",
+   "team2": "Getafe CF"
   },
   {
    "round": "2026-27",
-   "date": "2027-02-21",
-   "team1": "Málaga CF",
+   "date": "2027-02-14",
+   "team1": "Real Sociedad de Fútbol",
    "team2": "Real Betis Balompié"
   },
   {
    "round": "2026-27",
-   "date": "2027-02-21",
-   "team1": "Villarreal CF",
-   "team2": "Valencia CF"
+   "date": "2027-02-14",
+   "team1": "Sevilla FC",
+   "team2": "RCD Espanyol de Barcelona"
   },
   {
    "round": "2026-27",
-   "date": "2027-02-21",
-   "team1": "FC Barcelona",
-   "team2": "Levante UD"
+   "date": "2027-02-14",
+   "team1": "Valencia CF",
+   "team2": "Deportivo Alavés"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-14",
+   "team1": "Villarreal CF",
+   "team2": "FC Barcelona"
   },
   {
    "round": "2026-27",
@@ -575,20 +551,26 @@
   {
    "round": "2026-27",
    "date": "2027-02-21",
-   "team1": "RCD Espanyol de Barcelona",
-   "team2": "CA Osasuna"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-02-21",
-   "team1": "Sevilla FC",
-   "team2": "Real Madrid CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-02-21",
    "team1": "Club Atlético de Madrid",
    "team2": "Elche CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-21",
+   "team1": "Deportivo Alavés",
+   "team2": "Real Racing Club de Santander"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-21",
+   "team1": "FC Barcelona",
+   "team2": "Levante UD"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-21",
+   "team1": "Málaga CF",
+   "team2": "Real Betis Balompié"
   },
   {
    "round": "2026-27",
@@ -599,14 +581,44 @@
   {
    "round": "2026-27",
    "date": "2027-02-21",
+   "team1": "RCD Espanyol de Barcelona",
+   "team2": "CA Osasuna"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-21",
    "team1": "Rayo Vallecano de Madrid",
    "team2": "Getafe CF"
   },
   {
    "round": "2026-27",
+   "date": "2027-02-21",
+   "team1": "Sevilla FC",
+   "team2": "Real Madrid CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-21",
+   "team1": "Villarreal CF",
+   "team2": "Valencia CF"
+  },
+  {
+   "round": "2026-27",
    "date": "2027-02-28",
-   "team1": "RC Celta de Vigo",
-   "team2": "RCD Espanyol de Barcelona"
+   "team1": "Athletic Club",
+   "team2": "FC Barcelona"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-28",
+   "team1": "CA Osasuna",
+   "team2": "Sevilla FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-28",
+   "team1": "Getafe CF",
+   "team2": "Deportivo Alavés"
   },
   {
    "round": "2026-27",
@@ -623,32 +635,8 @@
   {
    "round": "2026-27",
    "date": "2027-02-28",
-   "team1": "CA Osasuna",
-   "team2": "Sevilla FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-02-28",
-   "team1": "Real Madrid CF",
-   "team2": "Valencia CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-02-28",
-   "team1": "Getafe CF",
-   "team2": "Deportivo Alavés"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-02-28",
-   "team1": "Athletic Club",
-   "team2": "FC Barcelona"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-02-28",
-   "team1": "Real Racing Club de Santander",
-   "team2": "Rayo Vallecano de Madrid"
+   "team1": "RC Celta de Vigo",
+   "team2": "RCD Espanyol de Barcelona"
   },
   {
    "round": "2026-27",
@@ -659,38 +647,20 @@
   {
    "round": "2026-27",
    "date": "2027-02-28",
+   "team1": "Real Madrid CF",
+   "team2": "Valencia CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-28",
+   "team1": "Real Racing Club de Santander",
+   "team2": "Rayo Vallecano de Madrid"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-28",
    "team1": "Real Sociedad de Fútbol",
    "team2": "Elche CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-03-07",
-   "team1": "FC Barcelona",
-   "team2": "Real Betis Balompié"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-03-07",
-   "team1": "Elche CF",
-   "team2": "Málaga CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-03-07",
-   "team1": "Deportivo Alavés",
-   "team2": "Athletic Club"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-03-07",
-   "team1": "Rayo Vallecano de Madrid",
-   "team2": "CA Osasuna"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-03-07",
-   "team1": "Sevilla FC",
-   "team2": "Real Sociedad de Fútbol"
   },
   {
    "round": "2026-27",
@@ -701,14 +671,20 @@
   {
    "round": "2026-27",
    "date": "2027-03-07",
-   "team1": "Villarreal CF",
-   "team2": "Real Madrid CF"
+   "team1": "Deportivo Alavés",
+   "team2": "Athletic Club"
   },
   {
    "round": "2026-27",
    "date": "2027-03-07",
-   "team1": "Valencia CF",
-   "team2": "Levante UD"
+   "team1": "Elche CF",
+   "team2": "Málaga CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-07",
+   "team1": "FC Barcelona",
+   "team2": "Real Betis Balompié"
   },
   {
    "round": "2026-27",
@@ -724,21 +700,27 @@
   },
   {
    "round": "2026-27",
-   "date": "2027-03-14",
-   "team1": "CA Osasuna",
-   "team2": "RC Celta de Vigo"
+   "date": "2027-03-07",
+   "team1": "Rayo Vallecano de Madrid",
+   "team2": "CA Osasuna"
   },
   {
    "round": "2026-27",
-   "date": "2027-03-14",
-   "team1": "Elche CF",
-   "team2": "Villarreal CF"
+   "date": "2027-03-07",
+   "team1": "Sevilla FC",
+   "team2": "Real Sociedad de Fútbol"
   },
   {
    "round": "2026-27",
-   "date": "2027-03-14",
-   "team1": "Deportivo Alavés",
-   "team2": "Sevilla FC"
+   "date": "2027-03-07",
+   "team1": "Valencia CF",
+   "team2": "Levante UD"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-07",
+   "team1": "Villarreal CF",
+   "team2": "Real Madrid CF"
   },
   {
    "round": "2026-27",
@@ -749,26 +731,20 @@
   {
    "round": "2026-27",
    "date": "2027-03-14",
-   "team1": "Real Betis Balompié",
-   "team2": "Levante UD"
+   "team1": "CA Osasuna",
+   "team2": "RC Celta de Vigo"
   },
   {
    "round": "2026-27",
    "date": "2027-03-14",
-   "team1": "Real Racing Club de Santander",
-   "team2": "Club Atlético de Madrid"
+   "team1": "Deportivo Alavés",
+   "team2": "Sevilla FC"
   },
   {
    "round": "2026-27",
    "date": "2027-03-14",
-   "team1": "Málaga CF",
-   "team2": "Rayo Vallecano de Madrid"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-03-14",
-   "team1": "Getafe CF",
-   "team2": "Real Sociedad de Fútbol"
+   "team1": "Elche CF",
+   "team2": "Villarreal CF"
   },
   {
    "round": "2026-27",
@@ -779,20 +755,38 @@
   {
    "round": "2026-27",
    "date": "2027-03-14",
+   "team1": "Getafe CF",
+   "team2": "Real Sociedad de Fútbol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-14",
+   "team1": "Málaga CF",
+   "team2": "Rayo Vallecano de Madrid"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-14",
+   "team1": "Real Betis Balompié",
+   "team2": "Levante UD"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-14",
    "team1": "Real Madrid CF",
    "team2": "RCD Espanyol de Barcelona"
   },
   {
    "round": "2026-27",
-   "date": "2027-03-21",
-   "team1": "Villarreal CF",
-   "team2": "Málaga CF"
+   "date": "2027-03-14",
+   "team1": "Real Racing Club de Santander",
+   "team2": "Club Atlético de Madrid"
   },
   {
    "round": "2026-27",
    "date": "2027-03-21",
-   "team1": "Sevilla FC",
-   "team2": "Elche CF"
+   "team1": "Club Atlético de Madrid",
+   "team2": "Getafe CF"
   },
   {
    "round": "2026-27",
@@ -809,20 +803,14 @@
   {
    "round": "2026-27",
    "date": "2027-03-21",
-   "team1": "Rayo Vallecano de Madrid",
-   "team2": "FC Barcelona"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-03-21",
-   "team1": "Real Sociedad de Fútbol",
-   "team2": "Deportivo Alavés"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-03-21",
    "team1": "RCD Espanyol de Barcelona",
    "team2": "Athletic Club"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-21",
+   "team1": "Rayo Vallecano de Madrid",
+   "team2": "FC Barcelona"
   },
   {
    "round": "2026-27",
@@ -833,32 +821,26 @@
   {
    "round": "2026-27",
    "date": "2027-03-21",
+   "team1": "Real Sociedad de Fútbol",
+   "team2": "Deportivo Alavés"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-21",
+   "team1": "Sevilla FC",
+   "team2": "Elche CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-21",
    "team1": "Valencia CF",
    "team2": "RC Deportivo La Coruña"
   },
   {
    "round": "2026-27",
    "date": "2027-03-21",
-   "team1": "Club Atlético de Madrid",
-   "team2": "Getafe CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-04",
-   "team1": "Levante UD",
-   "team2": "Rayo Vallecano de Madrid"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-04",
-   "team1": "FC Barcelona",
-   "team2": "Sevilla FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-04",
-   "team1": "Málaga CF",
-   "team2": "CA Osasuna"
+   "team1": "Villarreal CF",
+   "team2": "Málaga CF"
   },
   {
    "round": "2026-27",
@@ -869,26 +851,14 @@
   {
    "round": "2026-27",
    "date": "2027-04-04",
-   "team1": "RC Deportivo La Coruña",
-   "team2": "Villarreal CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-04",
-   "team1": "Real Sociedad de Fútbol",
-   "team2": "Valencia CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-04",
    "team1": "Elche CF",
    "team2": "Deportivo Alavés"
   },
   {
    "round": "2026-27",
    "date": "2027-04-04",
-   "team1": "Real Madrid CF",
-   "team2": "Club Atlético de Madrid"
+   "team1": "FC Barcelona",
+   "team2": "Sevilla FC"
   },
   {
    "round": "2026-27",
@@ -899,56 +869,38 @@
   {
    "round": "2026-27",
    "date": "2027-04-04",
+   "team1": "Levante UD",
+   "team2": "Rayo Vallecano de Madrid"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-04",
+   "team1": "Málaga CF",
+   "team2": "CA Osasuna"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-04",
+   "team1": "RC Deportivo La Coruña",
+   "team2": "Villarreal CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-04",
    "team1": "Real Betis Balompié",
    "team2": "RC Celta de Vigo"
   },
   {
    "round": "2026-27",
-   "date": "2027-04-11",
-   "team1": "Rayo Vallecano de Madrid",
-   "team2": "Real Sociedad de Fútbol"
+   "date": "2027-04-04",
+   "team1": "Real Madrid CF",
+   "team2": "Club Atlético de Madrid"
   },
   {
    "round": "2026-27",
-   "date": "2027-04-11",
-   "team1": "RCD Espanyol de Barcelona",
-   "team2": "Málaga CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-11",
-   "team1": "Villarreal CF",
-   "team2": "Athletic Club"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-11",
-   "team1": "Deportivo Alavés",
-   "team2": "Real Betis Balompié"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-11",
-   "team1": "Valencia CF",
-   "team2": "Getafe CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-11",
-   "team1": "Sevilla FC",
-   "team2": "RC Deportivo La Coruña"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-11",
-   "team1": "RC Celta de Vigo",
-   "team2": "Elche CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-11",
-   "team1": "Real Racing Club de Santander",
-   "team2": "FC Barcelona"
+   "date": "2027-04-04",
+   "team1": "Real Sociedad de Fútbol",
+   "team2": "Valencia CF"
   },
   {
    "round": "2026-27",
@@ -964,45 +916,57 @@
   },
   {
    "round": "2026-27",
+   "date": "2027-04-11",
+   "team1": "Deportivo Alavés",
+   "team2": "Real Betis Balompié"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-11",
+   "team1": "RC Celta de Vigo",
+   "team2": "Elche CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-11",
+   "team1": "RCD Espanyol de Barcelona",
+   "team2": "Málaga CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-11",
+   "team1": "Rayo Vallecano de Madrid",
+   "team2": "Real Sociedad de Fútbol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-11",
+   "team1": "Real Racing Club de Santander",
+   "team2": "FC Barcelona"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-11",
+   "team1": "Sevilla FC",
+   "team2": "RC Deportivo La Coruña"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-11",
+   "team1": "Valencia CF",
+   "team2": "Getafe CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-11",
+   "team1": "Villarreal CF",
+   "team2": "Athletic Club"
+  },
+  {
+   "round": "2026-27",
    "date": "2027-04-18",
    "team1": "Club Atlético de Madrid",
    "team2": "Sevilla FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-18",
-   "team1": "FC Barcelona",
-   "team2": "RCD Espanyol de Barcelona"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-18",
-   "team1": "Levante UD",
-   "team2": "Villarreal CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-18",
-   "team1": "Real Sociedad de Fútbol",
-   "team2": "Real Racing Club de Santander"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-18",
-   "team1": "Málaga CF",
-   "team2": "Valencia CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-18",
-   "team1": "RC Deportivo La Coruña",
-   "team2": "RC Celta de Vigo"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-04-18",
-   "team1": "Elche CF",
-   "team2": "CA Osasuna"
   },
   {
    "round": "2026-27",
@@ -1013,8 +977,14 @@
   {
    "round": "2026-27",
    "date": "2027-04-18",
-   "team1": "Real Betis Balompié",
-   "team2": "Athletic Club"
+   "team1": "Elche CF",
+   "team2": "CA Osasuna"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-18",
+   "team1": "FC Barcelona",
+   "team2": "RCD Espanyol de Barcelona"
   },
   {
    "round": "2026-27",
@@ -1024,33 +994,33 @@
   },
   {
    "round": "2026-27",
-   "date": "2027-04-21",
-   "team1": "Getafe CF",
-   "team2": "Real Betis Balompié"
+   "date": "2027-04-18",
+   "team1": "Levante UD",
+   "team2": "Villarreal CF"
   },
   {
    "round": "2026-27",
-   "date": "2027-04-21",
-   "team1": "Valencia CF",
-   "team2": "Rayo Vallecano de Madrid"
+   "date": "2027-04-18",
+   "team1": "Málaga CF",
+   "team2": "Valencia CF"
   },
   {
    "round": "2026-27",
-   "date": "2027-04-21",
-   "team1": "RC Celta de Vigo",
-   "team2": "FC Barcelona"
+   "date": "2027-04-18",
+   "team1": "RC Deportivo La Coruña",
+   "team2": "RC Celta de Vigo"
   },
   {
    "round": "2026-27",
-   "date": "2027-04-21",
-   "team1": "CA Osasuna",
-   "team2": "Deportivo Alavés"
+   "date": "2027-04-18",
+   "team1": "Real Betis Balompié",
+   "team2": "Athletic Club"
   },
   {
    "round": "2026-27",
-   "date": "2027-04-21",
-   "team1": "Real Madrid CF",
-   "team2": "Elche CF"
+   "date": "2027-04-18",
+   "team1": "Real Sociedad de Fútbol",
+   "team2": "Real Racing Club de Santander"
   },
   {
    "round": "2026-27",
@@ -1061,14 +1031,38 @@
   {
    "round": "2026-27",
    "date": "2027-04-21",
-   "team1": "Real Racing Club de Santander",
-   "team2": "Málaga CF"
+   "team1": "CA Osasuna",
+   "team2": "Deportivo Alavés"
   },
   {
    "round": "2026-27",
    "date": "2027-04-21",
-   "team1": "Villarreal CF",
-   "team2": "Club Atlético de Madrid"
+   "team1": "Getafe CF",
+   "team2": "Real Betis Balompié"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-21",
+   "team1": "RC Celta de Vigo",
+   "team2": "FC Barcelona"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-21",
+   "team1": "RCD Espanyol de Barcelona",
+   "team2": "Real Sociedad de Fútbol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-21",
+   "team1": "Real Madrid CF",
+   "team2": "Elche CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-21",
+   "team1": "Real Racing Club de Santander",
+   "team2": "Málaga CF"
   },
   {
    "round": "2026-27",
@@ -1079,50 +1073,20 @@
   {
    "round": "2026-27",
    "date": "2027-04-21",
-   "team1": "RCD Espanyol de Barcelona",
-   "team2": "Real Sociedad de Fútbol"
+   "team1": "Valencia CF",
+   "team2": "Rayo Vallecano de Madrid"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-21",
+   "team1": "Villarreal CF",
+   "team2": "Club Atlético de Madrid"
   },
   {
    "round": "2026-27",
    "date": "2027-05-02",
-   "team1": "RC Deportivo La Coruña",
-   "team2": "Real Racing Club de Santander"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-02",
-   "team1": "RC Celta de Vigo",
-   "team2": "Sevilla FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-02",
-   "team1": "Real Sociedad de Fútbol",
-   "team2": "Athletic Club"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-02",
-   "team1": "FC Barcelona",
-   "team2": "CA Osasuna"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-02",
-   "team1": "Rayo Vallecano de Madrid",
-   "team2": "Villarreal CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-02",
-   "team1": "Málaga CF",
-   "team2": "Getafe CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-02",
-   "team1": "Real Betis Balompié",
-   "team2": "Valencia CF"
+   "team1": "Club Atlético de Madrid",
+   "team2": "Deportivo Alavés"
   },
   {
    "round": "2026-27",
@@ -1133,20 +1097,56 @@
   {
    "round": "2026-27",
    "date": "2027-05-02",
+   "team1": "FC Barcelona",
+   "team2": "CA Osasuna"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-02",
    "team1": "Levante UD",
    "team2": "Real Madrid CF"
   },
   {
    "round": "2026-27",
    "date": "2027-05-02",
-   "team1": "Club Atlético de Madrid",
-   "team2": "Deportivo Alavés"
+   "team1": "Málaga CF",
+   "team2": "Getafe CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-02",
+   "team1": "RC Celta de Vigo",
+   "team2": "Sevilla FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-02",
+   "team1": "RC Deportivo La Coruña",
+   "team2": "Real Racing Club de Santander"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-02",
+   "team1": "Rayo Vallecano de Madrid",
+   "team2": "Villarreal CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-02",
+   "team1": "Real Betis Balompié",
+   "team2": "Valencia CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-02",
+   "team1": "Real Sociedad de Fútbol",
+   "team2": "Athletic Club"
   },
   {
    "round": "2026-27",
    "date": "2027-05-09",
-   "team1": "Valencia CF",
-   "team2": "Club Atlético de Madrid"
+   "team1": "Athletic Club",
+   "team2": "Málaga CF"
   },
   {
    "round": "2026-27",
@@ -1163,14 +1163,8 @@
   {
    "round": "2026-27",
    "date": "2027-05-09",
-   "team1": "Athletic Club",
-   "team2": "Málaga CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-09",
-   "team1": "Real Racing Club de Santander",
-   "team2": "Sevilla FC"
+   "team1": "Getafe CF",
+   "team2": "Elche CF"
   },
   {
    "round": "2026-27",
@@ -1193,8 +1187,14 @@
   {
    "round": "2026-27",
    "date": "2027-05-09",
-   "team1": "Getafe CF",
-   "team2": "Elche CF"
+   "team1": "Real Racing Club de Santander",
+   "team2": "Sevilla FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-09",
+   "team1": "Valencia CF",
+   "team2": "Club Atlético de Madrid"
   },
   {
    "round": "2026-27",
@@ -1205,26 +1205,26 @@
   {
    "round": "2026-27",
    "date": "2027-05-16",
+   "team1": "CA Osasuna",
+   "team2": "Real Betis Balompié"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-16",
    "team1": "Club Atlético de Madrid",
    "team2": "Rayo Vallecano de Madrid"
   },
   {
    "round": "2026-27",
    "date": "2027-05-16",
-   "team1": "Sevilla FC",
-   "team2": "Villarreal CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-16",
-   "team1": "Real Sociedad de Fútbol",
-   "team2": "FC Barcelona"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-16",
    "team1": "Elche CF",
    "team2": "Athletic Club"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-16",
+   "team1": "Levante UD",
+   "team2": "Getafe CF"
   },
   {
    "round": "2026-27",
@@ -1241,12 +1241,6 @@
   {
    "round": "2026-27",
    "date": "2027-05-16",
-   "team1": "Levante UD",
-   "team2": "Getafe CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-16",
    "team1": "RCD Espanyol de Barcelona",
    "team2": "Valencia CF"
   },
@@ -1259,8 +1253,14 @@
   {
    "round": "2026-27",
    "date": "2027-05-16",
-   "team1": "CA Osasuna",
-   "team2": "Real Betis Balompié"
+   "team1": "Real Sociedad de Fútbol",
+   "team2": "FC Barcelona"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-16",
+   "team1": "Sevilla FC",
+   "team2": "Villarreal CF"
   },
   {
    "round": "2026-27",
@@ -1277,20 +1277,14 @@
   {
    "round": "2026-27",
    "date": "2027-05-23",
-   "team1": "Sevilla FC",
-   "team2": "Getafe CF"
+   "team1": "FC Barcelona",
+   "team2": "Málaga CF"
   },
   {
    "round": "2026-27",
    "date": "2027-05-23",
-   "team1": "Villarreal CF",
-   "team2": "CA Osasuna"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-23",
-   "team1": "Real Racing Club de Santander",
-   "team2": "Levante UD"
+   "team1": "RC Celta de Vigo",
+   "team2": "Real Sociedad de Fútbol"
   },
   {
    "round": "2026-27",
@@ -1307,8 +1301,14 @@
   {
    "round": "2026-27",
    "date": "2027-05-23",
-   "team1": "FC Barcelona",
-   "team2": "Málaga CF"
+   "team1": "Real Racing Club de Santander",
+   "team2": "Levante UD"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-23",
+   "team1": "Sevilla FC",
+   "team2": "Getafe CF"
   },
   {
    "round": "2026-27",
@@ -1319,44 +1319,8 @@
   {
    "round": "2026-27",
    "date": "2027-05-23",
-   "team1": "RC Celta de Vigo",
-   "team2": "Real Sociedad de Fútbol"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-30",
-   "team1": "Levante UD",
-   "team2": "RC Celta de Vigo"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-30",
-   "team1": "Real Madrid CF",
-   "team2": "RC Deportivo La Coruña"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-30",
-   "team1": "Real Betis Balompié",
-   "team2": "Club Atlético de Madrid"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-30",
-   "team1": "Real Sociedad de Fútbol",
-   "team2": "Villarreal CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-30",
-   "team1": "Málaga CF",
-   "team2": "Sevilla FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-05-30",
-   "team1": "Elche CF",
-   "team2": "Real Racing Club de Santander"
+   "team1": "Villarreal CF",
+   "team2": "CA Osasuna"
   },
   {
    "round": "2026-27",
@@ -1367,8 +1331,14 @@
   {
    "round": "2026-27",
    "date": "2027-05-30",
-   "team1": "RCD Espanyol de Barcelona",
-   "team2": "Deportivo Alavés"
+   "team1": "CA Osasuna",
+   "team2": "Valencia CF"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Elche CF",
+   "team2": "Real Racing Club de Santander"
   },
   {
    "round": "2026-27",
@@ -1379,8 +1349,38 @@
   {
    "round": "2026-27",
    "date": "2027-05-30",
-   "team1": "CA Osasuna",
-   "team2": "Valencia CF"
+   "team1": "Levante UD",
+   "team2": "RC Celta de Vigo"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Málaga CF",
+   "team2": "Sevilla FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "RCD Espanyol de Barcelona",
+   "team2": "Deportivo Alavés"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Real Betis Balompié",
+   "team2": "Club Atlético de Madrid"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Real Madrid CF",
+   "team2": "RC Deportivo La Coruña"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-30",
+   "team1": "Real Sociedad de Fútbol",
+   "team2": "Villarreal CF"
   }
  ]
 }

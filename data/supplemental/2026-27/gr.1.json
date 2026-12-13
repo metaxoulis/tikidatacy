@@ -1,7 +1,7 @@
 {
  "name": "Greek Super League 2026/27",
  "source": "football-data.co.uk (https://www.football-data.co.uk/mmz4281/2627/G1.csv), results only; club names mapped to OpenFootball names",
- "retrieved": "2026-12-12",
+ "retrieved": "2026-12-13",
  "unmapped_clubs": [
   "Iraklis",
   "Kalamata"
@@ -10,7 +10,6 @@
  "matches": [
   {
    "date": "2026-08-22",
-   "time": "18:00",
    "team1": "AEK Athen",
    "team2": "Iraklis",
    "score": {
@@ -18,11 +17,11 @@
      4,
      0
     ]
-   }
+   },
+   "time": "18:00"
   },
   {
    "date": "2026-08-22",
-   "time": "18:00",
    "team1": "Kalamata",
    "team2": "Aris Saloniki",
    "score": {
@@ -30,11 +29,11 @@
      2,
      3
     ]
-   }
+   },
+   "time": "18:00"
   },
   {
    "date": "2026-08-22",
-   "time": "19:30",
    "team1": "Olympiakos Piraeus",
    "team2": "Atromitos",
    "score": {
@@ -42,11 +41,11 @@
      1,
      0
     ]
-   }
+   },
+   "time": "19:30"
   },
   {
    "date": "2026-08-23",
-   "time": "17:30",
    "team1": "OFI Heraklion",
    "team2": "Volos NFC",
    "score": {
@@ -54,11 +53,11 @@
      2,
      0
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-08-23",
-   "time": "19:00",
    "team1": "PAOK Saloniki",
    "team2": "Levadiakos",
    "score": {
@@ -66,11 +65,11 @@
      4,
      0
     ]
-   }
+   },
+   "time": "19:00"
   },
   {
    "date": "2026-08-23",
-   "time": "19:30",
    "team1": "Panetolikos",
    "team2": "Asteras Tripolis",
    "score": {
@@ -78,11 +77,11 @@
      3,
      1
     ]
-   }
+   },
+   "time": "19:30"
   },
   {
    "date": "2026-08-29",
-   "time": "17:30",
    "team1": "Volos NFC",
    "team2": "Iraklis",
    "score": {
@@ -90,11 +89,11 @@
      1,
      1
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-08-29",
-   "time": "19:30",
    "team1": "Panetolikos",
    "team2": "Kalamata",
    "score": {
@@ -102,11 +101,11 @@
      2,
      0
     ]
-   }
+   },
+   "time": "19:30"
   },
   {
    "date": "2026-08-30",
-   "time": "17:30",
    "team1": "Aris Saloniki",
    "team2": "OFI Heraklion",
    "score": {
@@ -114,11 +113,11 @@
      2,
      1
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-08-30",
-   "time": "18:15",
    "team1": "Atromitos",
    "team2": "PAOK Saloniki",
    "score": {
@@ -126,23 +125,11 @@
      1,
      2
     ]
-   }
+   },
+   "time": "18:15"
   },
   {
    "date": "2026-08-30",
-   "time": "19:00",
-   "team1": "Asteras Tripolis",
-   "team2": "Olympiakos Piraeus",
-   "score": {
-    "ft": [
-     0,
-     1
-    ]
-   }
-  },
-  {
-   "date": "2026-08-30",
-   "time": "19:00",
    "team1": "AE Kifisias",
    "team2": "AEK Athen",
    "score": {
@@ -150,11 +137,23 @@
      1,
      1
     ]
-   }
+   },
+   "time": "19:00"
+  },
+  {
+   "date": "2026-08-30",
+   "team1": "Asteras Tripolis",
+   "team2": "Olympiakos Piraeus",
+   "score": {
+    "ft": [
+     0,
+     1
+    ]
+   },
+   "time": "19:00"
   },
   {
    "date": "2026-08-31",
-   "time": "17:30",
    "team1": "Levadiakos",
    "team2": "Panathinaikos",
    "score": {
@@ -162,11 +161,11 @@
      0,
      2
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-09-05",
-   "time": "17:00",
    "team1": "Volos NFC",
    "team2": "Olympiakos Piraeus",
    "score": {
@@ -174,11 +173,11 @@
      1,
      1
     ]
-   }
+   },
+   "time": "17:00"
   },
   {
    "date": "2026-09-05",
-   "time": "19:00",
    "team1": "AEK Athen",
    "team2": "Aris Saloniki",
    "score": {
@@ -186,11 +185,11 @@
      5,
      0
     ]
-   }
+   },
+   "time": "19:00"
   },
   {
    "date": "2026-09-06",
-   "time": "17:00",
    "team1": "Atromitos",
    "team2": "Kalamata",
    "score": {
@@ -198,11 +197,11 @@
      1,
      1
     ]
-   }
+   },
+   "time": "17:00"
   },
   {
    "date": "2026-09-06",
-   "time": "17:30",
    "team1": "OFI Heraklion",
    "team2": "AE Kifisias",
    "score": {
@@ -210,11 +209,11 @@
      2,
      0
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-09-06",
-   "time": "18:00",
    "team1": "Levadiakos",
    "team2": "Panetolikos",
    "score": {
@@ -222,11 +221,11 @@
      0,
      2
     ]
-   }
+   },
+   "time": "18:00"
   },
   {
    "date": "2026-09-06",
-   "time": "19:30",
    "team1": "Panathinaikos",
    "team2": "PAOK Saloniki",
    "score": {
@@ -234,11 +233,11 @@
      3,
      1
     ]
-   }
+   },
+   "time": "19:30"
   },
   {
    "date": "2026-09-07",
-   "time": "16:00",
    "team1": "Asteras Tripolis",
    "team2": "Iraklis",
    "score": {
@@ -246,11 +245,11 @@
      0,
      2
     ]
-   }
+   },
+   "time": "16:00"
   },
   {
    "date": "2026-09-10",
-   "time": "19:15",
    "team1": "Panathinaikos",
    "team2": "AE Kifisias",
    "score": {
@@ -258,11 +257,11 @@
      3,
      1
     ]
-   }
+   },
+   "time": "19:15"
   },
   {
    "date": "2026-09-12",
-   "time": "17:00",
    "team1": "Olympiakos Piraeus",
    "team2": "OFI Heraklion",
    "score": {
@@ -270,11 +269,11 @@
      0,
      1
     ]
-   }
+   },
+   "time": "17:00"
   },
   {
    "date": "2026-09-12",
-   "time": "19:00",
    "team1": "Iraklis",
    "team2": "Atromitos",
    "score": {
@@ -282,11 +281,11 @@
      1,
      1
     ]
-   }
+   },
+   "time": "19:00"
   },
   {
    "date": "2026-09-13",
-   "time": "16:00",
    "team1": "Kalamata",
    "team2": "Volos NFC",
    "score": {
@@ -294,11 +293,11 @@
      3,
      1
     ]
-   }
+   },
+   "time": "16:00"
   },
   {
    "date": "2026-09-13",
-   "time": "17:00",
    "team1": "Asteras Tripolis",
    "team2": "AEK Athen",
    "score": {
@@ -306,11 +305,11 @@
      1,
      1
     ]
-   }
+   },
+   "time": "17:00"
   },
   {
    "date": "2026-09-13",
-   "time": "19:00",
    "team1": "AE Kifisias",
    "team2": "Levadiakos",
    "score": {
@@ -318,11 +317,11 @@
      0,
      0
     ]
-   }
+   },
+   "time": "19:00"
   },
   {
    "date": "2026-09-13",
-   "time": "19:00",
    "team1": "PAOK Saloniki",
    "team2": "Aris Saloniki",
    "score": {
@@ -330,11 +329,11 @@
      2,
      0
     ]
-   }
+   },
+   "time": "19:00"
   },
   {
    "date": "2026-09-13",
-   "time": "19:30",
    "team1": "Panathinaikos",
    "team2": "Panetolikos",
    "score": {
@@ -342,11 +341,11 @@
      3,
      0
     ]
-   }
+   },
+   "time": "19:30"
   },
   {
    "date": "2026-09-19",
-   "time": "17:00",
    "team1": "Atromitos",
    "team2": "AE Kifisias",
    "score": {
@@ -354,11 +353,11 @@
      1,
      2
     ]
-   }
+   },
+   "time": "17:00"
   },
   {
    "date": "2026-09-19",
-   "time": "17:30",
    "team1": "Aris Saloniki",
    "team2": "Iraklis",
    "score": {
@@ -366,11 +365,11 @@
      0,
      0
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-09-20",
-   "time": "15:00",
    "team1": "Levadiakos",
    "team2": "Olympiakos Piraeus",
    "score": {
@@ -378,11 +377,11 @@
      0,
      1
     ]
-   }
+   },
+   "time": "15:00"
   },
   {
    "date": "2026-09-20",
-   "time": "16:00",
    "team1": "Volos NFC",
    "team2": "AEK Athen",
    "score": {
@@ -390,11 +389,11 @@
      1,
      2
     ]
-   }
+   },
+   "time": "16:00"
   },
   {
    "date": "2026-09-20",
-   "time": "17:00",
    "team1": "OFI Heraklion",
    "team2": "Asteras Tripolis",
    "score": {
@@ -402,11 +401,11 @@
      2,
      2
     ]
-   }
+   },
+   "time": "17:00"
   },
   {
    "date": "2026-09-20",
-   "time": "17:30",
    "team1": "Kalamata",
    "team2": "Panathinaikos",
    "score": {
@@ -414,11 +413,11 @@
      0,
      1
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-09-20",
-   "time": "19:00",
    "team1": "Panetolikos",
    "team2": "PAOK Saloniki",
    "score": {
@@ -426,11 +425,11 @@
      1,
      3
     ]
-   }
+   },
+   "time": "19:00"
   },
   {
    "date": "2026-10-10",
-   "time": "17:30",
    "team1": "AEK Athen",
    "team2": "OFI Heraklion",
    "score": {
@@ -438,11 +437,11 @@
      3,
      0
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-10-10",
-   "time": "17:30",
    "team1": "Asteras Tripolis",
    "team2": "Atromitos",
    "score": {
@@ -450,23 +449,11 @@
      2,
      1
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-10-11",
-   "time": "15:00",
-   "team1": "Iraklis",
-   "team2": "Levadiakos",
-   "score": {
-    "ft": [
-     2,
-     0
-    ]
-   }
-  },
-  {
-   "date": "2026-10-11",
-   "time": "15:00",
    "team1": "AE Kifisias",
    "team2": "Panetolikos",
    "score": {
@@ -474,11 +461,23 @@
      2,
      0
     ]
-   }
+   },
+   "time": "15:00"
   },
   {
    "date": "2026-10-11",
-   "time": "17:00",
+   "team1": "Iraklis",
+   "team2": "Levadiakos",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   },
+   "time": "15:00"
+  },
+  {
+   "date": "2026-10-11",
    "team1": "Aris Saloniki",
    "team2": "Volos NFC",
    "score": {
@@ -486,11 +485,11 @@
      3,
      2
     ]
-   }
+   },
+   "time": "17:00"
   },
   {
    "date": "2026-10-11",
-   "time": "19:00",
    "team1": "Olympiakos Piraeus",
    "team2": "Panathinaikos",
    "score": {
@@ -498,11 +497,11 @@
      1,
      0
     ]
-   }
+   },
+   "time": "19:00"
   },
   {
    "date": "2026-10-12",
-   "time": "16:00",
    "team1": "PAOK Saloniki",
    "team2": "Kalamata",
    "score": {
@@ -510,11 +509,11 @@
      1,
      3
     ]
-   }
+   },
+   "time": "16:00"
   },
   {
    "date": "2026-10-17",
-   "time": "15:00",
    "team1": "Levadiakos",
    "team2": "Volos NFC",
    "score": {
@@ -522,11 +521,11 @@
      0,
      0
     ]
-   }
+   },
+   "time": "15:00"
   },
   {
    "date": "2026-10-18",
-   "time": "14:00",
    "team1": "Kalamata",
    "team2": "OFI Heraklion",
    "score": {
@@ -534,11 +533,11 @@
      4,
      3
     ]
-   }
+   },
+   "time": "14:00"
   },
   {
    "date": "2026-10-18",
-   "time": "15:00",
    "team1": "Panetolikos",
    "team2": "Olympiakos Piraeus",
    "score": {
@@ -546,11 +545,11 @@
      0,
      2
     ]
-   }
+   },
+   "time": "15:00"
   },
   {
    "date": "2026-10-18",
-   "time": "15:30",
    "team1": "Panathinaikos",
    "team2": "Asteras Tripolis",
    "score": {
@@ -558,11 +557,11 @@
      5,
      1
     ]
-   }
+   },
+   "time": "15:30"
   },
   {
    "date": "2026-10-18",
-   "time": "18:00",
    "team1": "AE Kifisias",
    "team2": "Aris Saloniki",
    "score": {
@@ -570,11 +569,11 @@
      1,
      2
     ]
-   }
+   },
+   "time": "18:00"
   },
   {
    "date": "2026-10-18",
-   "time": "19:00",
    "team1": "PAOK Saloniki",
    "team2": "Iraklis",
    "score": {
@@ -582,11 +581,11 @@
      2,
      1
     ]
-   }
+   },
+   "time": "19:00"
   },
   {
    "date": "2026-10-24",
-   "time": "17:00",
    "team1": "Iraklis",
    "team2": "AE Kifisias",
    "score": {
@@ -594,11 +593,11 @@
      2,
      3
     ]
-   }
+   },
+   "time": "17:00"
   },
   {
    "date": "2026-10-24",
-   "time": "17:30",
    "team1": "Asteras Tripolis",
    "team2": "Levadiakos",
    "score": {
@@ -606,11 +605,11 @@
      0,
      0
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-10-24",
-   "time": "18:00",
    "team1": "AEK Athen",
    "team2": "Panetolikos",
    "score": {
@@ -618,11 +617,11 @@
      5,
      0
     ]
-   }
+   },
+   "time": "18:00"
   },
   {
    "date": "2026-10-25",
-   "time": "14:00",
    "team1": "Olympiakos Piraeus",
    "team2": "Kalamata",
    "score": {
@@ -630,11 +629,11 @@
      5,
      0
     ]
-   }
+   },
+   "time": "14:00"
   },
   {
    "date": "2026-10-25",
-   "time": "16:00",
    "team1": "Volos NFC",
    "team2": "Panathinaikos",
    "score": {
@@ -642,11 +641,11 @@
      0,
      1
     ]
-   }
+   },
+   "time": "16:00"
   },
   {
    "date": "2026-10-25",
-   "time": "17:30",
    "team1": "Aris Saloniki",
    "team2": "Atromitos",
    "score": {
@@ -654,11 +653,11 @@
      3,
      1
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-10-25",
-   "time": "18:00",
    "team1": "OFI Heraklion",
    "team2": "PAOK Saloniki",
    "score": {
@@ -666,11 +665,11 @@
      2,
      1
     ]
-   }
+   },
+   "time": "18:00"
   },
   {
    "date": "2026-10-31",
-   "time": "17:00",
    "team1": "AE Kifisias",
    "team2": "Olympiakos Piraeus",
    "score": {
@@ -678,11 +677,11 @@
      2,
      3
     ]
-   }
+   },
+   "time": "17:00"
   },
   {
    "date": "2026-11-01",
-   "time": "15:00",
    "team1": "Levadiakos",
    "team2": "Aris Saloniki",
    "score": {
@@ -690,11 +689,11 @@
      3,
      0
     ]
-   }
+   },
+   "time": "15:00"
   },
   {
    "date": "2026-11-01",
-   "time": "16:00",
    "team1": "Panetolikos",
    "team2": "OFI Heraklion",
    "score": {
@@ -702,11 +701,11 @@
      0,
      1
     ]
-   }
+   },
+   "time": "16:00"
   },
   {
    "date": "2026-11-01",
-   "time": "17:00",
    "team1": "PAOK Saloniki",
    "team2": "Asteras Tripolis",
    "score": {
@@ -714,11 +713,11 @@
      2,
      1
     ]
-   }
+   },
+   "time": "17:00"
   },
   {
    "date": "2026-11-01",
-   "time": "17:30",
    "team1": "Panathinaikos",
    "team2": "AEK Athen",
    "score": {
@@ -726,11 +725,11 @@
      2,
      0
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-11-02",
-   "time": "16:00",
    "team1": "Atromitos",
    "team2": "Volos NFC",
    "score": {
@@ -738,11 +737,11 @@
      3,
      0
     ]
-   }
+   },
+   "time": "16:00"
   },
   {
    "date": "2026-11-02",
-   "time": "17:30",
    "team1": "Kalamata",
    "team2": "Iraklis",
    "score": {
@@ -750,11 +749,11 @@
      1,
      1
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-11-07",
-   "time": "15:00",
    "team1": "Volos NFC",
    "team2": "AE Kifisias",
    "score": {
@@ -762,11 +761,11 @@
      1,
      3
     ]
-   }
+   },
+   "time": "15:00"
   },
   {
    "date": "2026-11-07",
-   "time": "17:30",
    "team1": "Aris Saloniki",
    "team2": "Panetolikos",
    "score": {
@@ -774,11 +773,11 @@
      3,
      0
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-11-08",
-   "time": "15:00",
    "team1": "AEK Athen",
    "team2": "Levadiakos",
    "score": {
@@ -786,11 +785,11 @@
      2,
      1
     ]
-   }
+   },
+   "time": "15:00"
   },
   {
    "date": "2026-11-08",
-   "time": "15:00",
    "team1": "Asteras Tripolis",
    "team2": "Kalamata",
    "score": {
@@ -798,11 +797,11 @@
      1,
      1
     ]
-   }
+   },
+   "time": "15:00"
   },
   {
    "date": "2026-11-08",
-   "time": "15:30",
    "team1": "Iraklis",
    "team2": "Panathinaikos",
    "score": {
@@ -810,11 +809,11 @@
      1,
      2
     ]
-   }
+   },
+   "time": "15:30"
   },
   {
    "date": "2026-11-08",
-   "time": "16:30",
    "team1": "OFI Heraklion",
    "team2": "Atromitos",
    "score": {
@@ -822,11 +821,11 @@
      0,
      0
     ]
-   }
+   },
+   "time": "16:30"
   },
   {
    "date": "2026-11-08",
-   "time": "19:00",
    "team1": "Olympiakos Piraeus",
    "team2": "PAOK Saloniki",
    "score": {
@@ -834,11 +833,11 @@
      1,
      1
     ]
-   }
+   },
+   "time": "19:00"
   },
   {
    "date": "2026-11-21",
-   "time": "17:30",
    "team1": "Kalamata",
    "team2": "AEK Athen",
    "score": {
@@ -846,11 +845,11 @@
      0,
      1
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-11-22",
-   "time": "14:00",
    "team1": "Levadiakos",
    "team2": "Atromitos",
    "score": {
@@ -858,11 +857,11 @@
      1,
      1
     ]
-   }
+   },
+   "time": "14:00"
   },
   {
    "date": "2026-11-22",
-   "time": "15:00",
    "team1": "Panetolikos",
    "team2": "Volos NFC",
    "score": {
@@ -870,11 +869,11 @@
      1,
      0
     ]
-   }
+   },
+   "time": "15:00"
   },
   {
    "date": "2026-11-22",
-   "time": "15:30",
    "team1": "Panathinaikos",
    "team2": "OFI Heraklion",
    "score": {
@@ -882,11 +881,11 @@
      2,
      0
     ]
-   }
+   },
+   "time": "15:30"
   },
   {
    "date": "2026-11-22",
-   "time": "17:00",
    "team1": "Olympiakos Piraeus",
    "team2": "Iraklis",
    "score": {
@@ -894,11 +893,11 @@
      6,
      2
     ]
-   }
+   },
+   "time": "17:00"
   },
   {
    "date": "2026-11-22",
-   "time": "17:30",
    "team1": "PAOK Saloniki",
    "team2": "AE Kifisias",
    "score": {
@@ -906,11 +905,11 @@
      4,
      0
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-11-23",
-   "time": "15:00",
    "team1": "Asteras Tripolis",
    "team2": "Aris Saloniki",
    "score": {
@@ -918,11 +917,11 @@
      0,
      1
     ]
-   }
+   },
+   "time": "15:00"
   },
   {
    "date": "2026-11-28",
-   "time": "15:00",
    "team1": "Iraklis",
    "team2": "Panetolikos",
    "score": {
@@ -930,11 +929,11 @@
      3,
      0
     ]
-   }
+   },
+   "time": "15:00"
   },
   {
    "date": "2026-11-28",
-   "time": "15:00",
    "team1": "Volos NFC",
    "team2": "Asteras Tripolis",
    "score": {
@@ -942,11 +941,11 @@
      0,
      0
     ]
-   }
+   },
+   "time": "15:00"
   },
   {
    "date": "2026-11-28",
-   "time": "18:00",
    "team1": "AE Kifisias",
    "team2": "Kalamata",
    "score": {
@@ -954,11 +953,11 @@
      2,
      2
     ]
-   }
+   },
+   "time": "18:00"
   },
   {
    "date": "2026-11-29",
-   "time": "15:00",
    "team1": "Atromitos",
    "team2": "Panathinaikos",
    "score": {
@@ -966,11 +965,11 @@
      0,
      4
     ]
-   }
+   },
+   "time": "15:00"
   },
   {
    "date": "2026-11-29",
-   "time": "15:30",
    "team1": "OFI Heraklion",
    "team2": "Levadiakos",
    "score": {
@@ -978,11 +977,11 @@
      1,
      0
     ]
-   }
+   },
+   "time": "15:30"
   },
   {
    "date": "2026-11-29",
-   "time": "17:00",
    "team1": "Aris Saloniki",
    "team2": "Olympiakos Piraeus",
    "score": {
@@ -990,11 +989,11 @@
      0,
      2
     ]
-   }
+   },
+   "time": "17:00"
   },
   {
    "date": "2026-11-29",
-   "time": "19:00",
    "team1": "AEK Athen",
    "team2": "PAOK Saloniki",
    "score": {
@@ -1002,11 +1001,11 @@
      3,
      2
     ]
-   }
+   },
+   "time": "19:00"
   },
   {
    "date": "2026-12-06",
-   "time": "13:00",
    "team1": "Kalamata",
    "team2": "Levadiakos",
    "score": {
@@ -1014,11 +1013,11 @@
      3,
      1
     ]
-   }
+   },
+   "time": "13:00"
   },
   {
    "date": "2026-12-06",
-   "time": "14:00",
    "team1": "Asteras Tripolis",
    "team2": "AE Kifisias",
    "score": {
@@ -1026,11 +1025,11 @@
      1,
      4
     ]
-   }
+   },
+   "time": "14:00"
   },
   {
    "date": "2026-12-06",
-   "time": "15:30",
    "team1": "Panathinaikos",
    "team2": "Aris Saloniki",
    "score": {
@@ -1038,11 +1037,11 @@
      2,
      0
     ]
-   }
+   },
+   "time": "15:30"
   },
   {
    "date": "2026-12-06",
-   "time": "16:00",
    "team1": "OFI Heraklion",
    "team2": "Iraklis",
    "score": {
@@ -1050,11 +1049,11 @@
      2,
      0
     ]
-   }
+   },
+   "time": "16:00"
   },
   {
    "date": "2026-12-06",
-   "time": "17:30",
    "team1": "PAOK Saloniki",
    "team2": "Volos NFC",
    "score": {
@@ -1062,11 +1061,11 @@
      2,
      0
     ]
-   }
+   },
+   "time": "17:30"
   },
   {
    "date": "2026-12-07",
-   "time": "17:00",
    "team1": "Panetolikos",
    "team2": "Atromitos",
    "score": {
@@ -1074,7 +1073,8 @@
      2,
      1
     ]
-   }
+   },
+   "time": "17:00"
   }
  ]
 }

@@ -14,7 +14,7 @@ from .sources import Match, parse_dataset
 FIXTURE_DIR = Path(__file__).resolve().parent.parent / 'data' / 'fixtures'
 PREDICTION_DIR = Path(__file__).resolve().parent.parent / 'data' / 'predictions'
 HORIZON_DAYS = 21
-LEAGUE_CODES = {'en.1': 'epl', 'es.1': 'laliga', 'it.1': 'seriea', 'de.1': 'bundesliga', 'fr.1': 'ligue1', 'gr.1': 'greece'}
+LEAGUE_CODES = {'en.1': 'epl', 'es.1': 'laliga', 'it.1': 'seriea', 'de.1': 'bundesliga', 'fr.1': 'ligue1', 'gr.1': 'greece', 'cy.1': 'cyprus'}
 
 
 def load_fixtures(season: str, base: Path = FIXTURE_DIR) -> list[Match]:

@@ -34,8 +34,8 @@ jobs:
           python-version: '3.12'
       - name: Unit tests — leakage and sanity gates
         run: python -m unittest discover -s tests -p 'test_*.py' -v
-      - name: Fetch CC0 sources, retrain and forecast upcoming fixtures (pre-match only)
-        run: python -m learning_engine.pipeline --output learning-engine-output --predictions data/predictions
+      - name: Refresh results and fixtures, retrain and forecast upcoming fixtures (pre-match only)
+        run: python -m learning_engine.pipeline --refresh --output learning-engine-output --predictions data/predictions
       - name: Print aggregate QA evaluation to job log
         if: success()
         run: cat learning-engine-output/REPORT.md
@@ -62,14 +62,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Retrain and write forecasts
-        run: python -m learning_engine.pipeline --output learning-engine-output --predictions data/predictions
-      - name: Commit forecasts
+      - name: Refresh results and fixtures, retrain and write forecasts
+        run: python -m learning_engine.pipeline --refresh --output learning-engine-output --predictions data/predictions
+      - name: Commit new results, fixtures and forecasts
         run: |
           git config user.name 'tiki-data-learning-engine'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add data/predictions
+          git add data/predictions data/supplemental data/fixtures
           if git diff --cached --quiet; then echo 'No change in forecasts'; exit 0; fi
-          git commit -m "Pre-match forecasts $(date -u +%Y-%m-%dT%H:%MZ)"
+          git commit -m "Results, fixtures and pre-match forecasts $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
           exit 1
