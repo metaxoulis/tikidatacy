@@ -1,0 +1,1150 @@
+{
+ "name": "ligue1 2026/27 remaining fixtures",
+ "source": "OpenFootball football.json (CC0) with dates corrected from football-data.co.uk fixtures; fixtures only, no scores",
+ "matches": [
+  {
+   "round": "2026-27",
+   "date": "2026-12-12",
+   "time": "16:15",
+   "timezone": "UTC",
+   "team1": "Paris Saint-Germain FC",
+   "team2": "Paris FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-12",
+   "time": "19:45",
+   "timezone": "UTC",
+   "team1": "OGC Nice",
+   "team2": "Racing Club de Lens"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-12",
+   "time": "19:45",
+   "timezone": "UTC",
+   "team1": "Angers SCO",
+   "team2": "RC Strasbourg Alsace"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-12",
+   "time": "19:45",
+   "timezone": "UTC",
+   "team1": "Stade Brestois 29",
+   "team2": "ES Troyes AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-12",
+   "time": "19:45",
+   "timezone": "UTC",
+   "team1": "Le Havre AC",
+   "team2": "Le Mans FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "timezone": "UTC",
+   "team1": "FC Lorient",
+   "team2": "Lille OSC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-13",
+   "time": "16:15",
+   "timezone": "UTC",
+   "team1": "Stade Rennais FC 1901",
+   "team2": "AS Monaco FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-13",
+   "time": "19:45",
+   "timezone": "UTC",
+   "team1": "Olympique Lyonnais",
+   "team2": "Olympique de Marseille"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Le Mans FC",
+   "team2": "Olympique Lyonnais"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Stade Brestois 29",
+   "team2": "Olympique de Marseille"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "ES Troyes AC",
+   "team2": "Stade Rennais FC 1901"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Toulouse FC",
+   "team2": "Angers SCO"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "AS Monaco FC",
+   "team2": "OGC Nice"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Paris FC",
+   "team2": "Le Havre AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "FC Lorient",
+   "team2": "AJ Auxerre"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Lille OSC",
+   "team2": "RC Strasbourg Alsace"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Racing Club de Lens",
+   "team2": "Paris Saint-Germain FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Olympique de Marseille",
+   "team2": "Lille OSC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Olympique Lyonnais",
+   "team2": "FC Lorient"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Paris FC",
+   "team2": "Toulouse FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Stade Rennais FC 1901",
+   "team2": "Racing Club de Lens"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "OGC Nice",
+   "team2": "Le Havre AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "AJ Auxerre",
+   "team2": "ES Troyes AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "RC Strasbourg Alsace",
+   "team2": "Le Mans FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "AS Monaco FC",
+   "team2": "Stade Brestois 29"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Angers SCO",
+   "team2": "Paris Saint-Germain FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Le Havre AC",
+   "team2": "Stade Rennais FC 1901"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "RC Strasbourg Alsace",
+   "team2": "Olympique Lyonnais"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Lille OSC",
+   "team2": "Paris FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Racing Club de Lens",
+   "team2": "Stade Brestois 29"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Paris Saint-Germain FC",
+   "team2": "AJ Auxerre"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "ES Troyes AC",
+   "team2": "AS Monaco FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "FC Lorient",
+   "team2": "Olympique de Marseille"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Le Mans FC",
+   "team2": "Angers SCO"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Toulouse FC",
+   "team2": "OGC Nice"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Paris FC",
+   "team2": "AJ Auxerre"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Olympique Lyonnais",
+   "team2": "Lille OSC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Stade Rennais FC 1901",
+   "team2": "FC Lorient"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Le Mans FC",
+   "team2": "OGC Nice"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Olympique de Marseille",
+   "team2": "ES Troyes AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Angers SCO",
+   "team2": "Le Havre AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Stade Brestois 29",
+   "team2": "RC Strasbourg Alsace"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "AS Monaco FC",
+   "team2": "Paris Saint-Germain FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Toulouse FC",
+   "team2": "Racing Club de Lens"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "ES Troyes AC",
+   "team2": "Lille OSC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Racing Club de Lens",
+   "team2": "Angers SCO"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Le Havre AC",
+   "team2": "Toulouse FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "FC Lorient",
+   "team2": "Le Mans FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "OGC Nice",
+   "team2": "Stade Brestois 29"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Stade Rennais FC 1901",
+   "team2": "Olympique Lyonnais"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "RC Strasbourg Alsace",
+   "team2": "Paris FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "AJ Auxerre",
+   "team2": "AS Monaco FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-07",
+   "team1": "Paris Saint-Germain FC",
+   "team2": "Olympique de Marseille"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "Stade Brestois 29",
+   "team2": "Stade Rennais FC 1901"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "Paris FC",
+   "team2": "ES Troyes AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "Le Mans FC",
+   "team2": "Paris Saint-Germain FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "FC Lorient",
+   "team2": "Le Havre AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "AJ Auxerre",
+   "team2": "RC Strasbourg Alsace"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "Toulouse FC",
+   "team2": "AS Monaco FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "Olympique de Marseille",
+   "team2": "Angers SCO"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "Lille OSC",
+   "team2": "OGC Nice"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "Olympique Lyonnais",
+   "team2": "Racing Club de Lens"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Angers SCO",
+   "team2": "Paris FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Stade Rennais FC 1901",
+   "team2": "Toulouse FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Paris Saint-Germain FC",
+   "team2": "Stade Brestois 29"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "RC Strasbourg Alsace",
+   "team2": "Olympique de Marseille"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "OGC Nice",
+   "team2": "AJ Auxerre"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Le Havre AC",
+   "team2": "Olympique Lyonnais"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "AS Monaco FC",
+   "team2": "Le Mans FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Lille OSC",
+   "team2": "FC Lorient"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Racing Club de Lens",
+   "team2": "ES Troyes AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "RC Strasbourg Alsace",
+   "team2": "Le Havre AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "AJ Auxerre",
+   "team2": "Lille OSC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "ES Troyes AC",
+   "team2": "OGC Nice"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Stade Brestois 29",
+   "team2": "AS Monaco FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "FC Lorient",
+   "team2": "Angers SCO"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Olympique de Marseille",
+   "team2": "Stade Rennais FC 1901"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Olympique Lyonnais",
+   "team2": "Toulouse FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Le Mans FC",
+   "team2": "Paris FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-28",
+   "team1": "Paris Saint-Germain FC",
+   "team2": "Racing Club de Lens"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "Le Havre AC",
+   "team2": "OGC Nice"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "Paris Saint-Germain FC",
+   "team2": "Stade Rennais FC 1901"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "Racing Club de Lens",
+   "team2": "RC Strasbourg Alsace"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "Toulouse FC",
+   "team2": "Le Mans FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "ES Troyes AC",
+   "team2": "FC Lorient"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "Angers SCO",
+   "team2": "AJ Auxerre"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "AS Monaco FC",
+   "team2": "Olympique Lyonnais"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "Paris FC",
+   "team2": "Stade Brestois 29"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "Lille OSC",
+   "team2": "Olympique de Marseille"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "OGC Nice",
+   "team2": "Toulouse FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Paris FC",
+   "team2": "FC Lorient"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "RC Strasbourg Alsace",
+   "team2": "Angers SCO"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Le Mans FC",
+   "team2": "Stade Rennais FC 1901"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Stade Brestois 29",
+   "team2": "Lille OSC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Le Havre AC",
+   "team2": "Racing Club de Lens"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Olympique de Marseille",
+   "team2": "AS Monaco FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "AJ Auxerre",
+   "team2": "Paris Saint-Germain FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-13",
+   "team1": "Olympique Lyonnais",
+   "team2": "ES Troyes AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Angers SCO",
+   "team2": "Le Mans FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Toulouse FC",
+   "team2": "Stade Brestois 29"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "ES Troyes AC",
+   "team2": "AJ Auxerre"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Stade Rennais FC 1901",
+   "team2": "Paris FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "AS Monaco FC",
+   "team2": "Le Havre AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Paris Saint-Germain FC",
+   "team2": "RC Strasbourg Alsace"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "Racing Club de Lens",
+   "team2": "Lille OSC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-20",
+   "team1": "FC Lorient",
+   "team2": "OGC Nice"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-21",
+   "team1": "Olympique de Marseille",
+   "team2": "Olympique Lyonnais"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-03",
+   "team1": "Le Havre AC",
+   "team2": "ES Troyes AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-03",
+   "team1": "Angers SCO",
+   "team2": "AS Monaco FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-03",
+   "team1": "Le Mans FC",
+   "team2": "Olympique de Marseille"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-03",
+   "team1": "AJ Auxerre",
+   "team2": "Racing Club de Lens"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-03",
+   "team1": "Lille OSC",
+   "team2": "Stade Rennais FC 1901"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-03",
+   "team1": "Stade Brestois 29",
+   "team2": "FC Lorient"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-03",
+   "team1": "RC Strasbourg Alsace",
+   "team2": "Toulouse FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-03",
+   "team1": "Paris FC",
+   "team2": "Paris Saint-Germain FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-03",
+   "team1": "OGC Nice",
+   "team2": "Olympique Lyonnais"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "FC Lorient",
+   "team2": "Racing Club de Lens"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Olympique de Marseille",
+   "team2": "Stade Brestois 29"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "AS Monaco FC",
+   "team2": "Stade Rennais FC 1901"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "ES Troyes AC",
+   "team2": "Angers SCO"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Paris Saint-Germain FC",
+   "team2": "Le Havre AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Olympique Lyonnais",
+   "team2": "RC Strasbourg Alsace"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Le Mans FC",
+   "team2": "AJ Auxerre"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "Lille OSC",
+   "team2": "Toulouse FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-10",
+   "team1": "OGC Nice",
+   "team2": "Paris FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "AJ Auxerre",
+   "team2": "FC Lorient"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Stade Brestois 29",
+   "team2": "Le Mans FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "AS Monaco FC",
+   "team2": "RC Strasbourg Alsace"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Angers SCO",
+   "team2": "Olympique Lyonnais"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Racing Club de Lens",
+   "team2": "OGC Nice"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Stade Rennais FC 1901",
+   "team2": "ES Troyes AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Le Havre AC",
+   "team2": "Olympique de Marseille"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Paris Saint-Germain FC",
+   "team2": "Lille OSC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-17",
+   "team1": "Toulouse FC",
+   "team2": "Paris FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Paris FC",
+   "team2": "Racing Club de Lens"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Olympique de Marseille",
+   "team2": "AJ Auxerre"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Lille OSC",
+   "team2": "AS Monaco FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "FC Lorient",
+   "team2": "Paris Saint-Germain FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "ES Troyes AC",
+   "team2": "Toulouse FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "OGC Nice",
+   "team2": "Angers SCO"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Olympique Lyonnais",
+   "team2": "Stade Brestois 29"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "Le Mans FC",
+   "team2": "Le Havre AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-04-24",
+   "team1": "RC Strasbourg Alsace",
+   "team2": "Stade Rennais FC 1901"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "RC Strasbourg Alsace",
+   "team2": "Lille OSC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "AS Monaco FC",
+   "team2": "FC Lorient"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "ES Troyes AC",
+   "team2": "Stade Brestois 29"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Racing Club de Lens",
+   "team2": "Le Mans FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Paris Saint-Germain FC",
+   "team2": "Angers SCO"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Le Havre AC",
+   "team2": "Paris FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "AJ Auxerre",
+   "team2": "Olympique Lyonnais"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Stade Rennais FC 1901",
+   "team2": "OGC Nice"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-01",
+   "team1": "Toulouse FC",
+   "team2": "Olympique de Marseille"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Paris FC",
+   "team2": "Lille OSC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "FC Lorient",
+   "team2": "RC Strasbourg Alsace"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Stade Brestois 29",
+   "team2": "AJ Auxerre"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Le Mans FC",
+   "team2": "ES Troyes AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Stade Rennais FC 1901",
+   "team2": "Le Havre AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Racing Club de Lens",
+   "team2": "AS Monaco FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "Angers SCO",
+   "team2": "Toulouse FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-08",
+   "team1": "OGC Nice",
+   "team2": "Olympique de Marseille"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-09",
+   "team1": "Olympique Lyonnais",
+   "team2": "Paris Saint-Germain FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-16",
+   "team1": "AS Monaco FC",
+   "team2": "Paris FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-16",
+   "team1": "Olympique Lyonnais",
+   "team2": "Le Mans FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-16",
+   "team1": "Paris Saint-Germain FC",
+   "team2": "OGC Nice"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-16",
+   "team1": "Toulouse FC",
+   "team2": "FC Lorient"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-16",
+   "team1": "Stade Brestois 29",
+   "team2": "Le Havre AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-16",
+   "team1": "Olympique de Marseille",
+   "team2": "Racing Club de Lens"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-16",
+   "team1": "Lille OSC",
+   "team2": "Angers SCO"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-16",
+   "team1": "AJ Auxerre",
+   "team2": "Stade Rennais FC 1901"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-16",
+   "team1": "RC Strasbourg Alsace",
+   "team2": "ES Troyes AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-22",
+   "team1": "OGC Nice",
+   "team2": "AS Monaco FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-22",
+   "team1": "Angers SCO",
+   "team2": "Stade Brestois 29"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-22",
+   "team1": "FC Lorient",
+   "team2": "Olympique Lyonnais"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-22",
+   "team1": "ES Troyes AC",
+   "team2": "Paris Saint-Germain FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-22",
+   "team1": "Le Mans FC",
+   "team2": "RC Strasbourg Alsace"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-22",
+   "team1": "Toulouse FC",
+   "team2": "AJ Auxerre"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-22",
+   "team1": "Le Havre AC",
+   "team2": "Lille OSC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-22",
+   "team1": "Paris FC",
+   "team2": "Olympique de Marseille"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-22",
+   "team1": "Racing Club de Lens",
+   "team2": "Stade Rennais FC 1901"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-29",
+   "team1": "AS Monaco FC",
+   "team2": "ES Troyes AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-29",
+   "team1": "Paris Saint-Germain FC",
+   "team2": "Toulouse FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-29",
+   "team1": "Lille OSC",
+   "team2": "Le Mans FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-29",
+   "team1": "Stade Brestois 29",
+   "team2": "Racing Club de Lens"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-29",
+   "team1": "Olympique de Marseille",
+   "team2": "FC Lorient"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-29",
+   "team1": "Stade Rennais FC 1901",
+   "team2": "Angers SCO"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-29",
+   "team1": "Olympique Lyonnais",
+   "team2": "Paris FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-29",
+   "team1": "AJ Auxerre",
+   "team2": "Le Havre AC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-05-29",
+   "team1": "RC Strasbourg Alsace",
+   "team2": "OGC Nice"
+  }
+ ]
+}
