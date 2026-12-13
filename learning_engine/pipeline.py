@@ -9,6 +9,7 @@ from .sources import DATASETS, SUPPLEMENT_ONLY, Match, dataset_integrity, downlo
 from .model import PARAMETERS, LAG_DAYS, evaluate, clip
 from .advanced import evaluate_dc, RHO_RIDGE
 from math import exp
+from .refresh import refresh
 from .forecast import load_fixtures, upcoming, forecast, write_predictions, prospective_record, PREDICTION_DIR
 
 VERSION = 'learning-engine-v1.0.0'
@@ -172,7 +173,11 @@ def main() -> int:
     parser.add_argument('--output',type=Path,default=Path('learning-engine-output'))
     parser.add_argument('--asof',type=date.fromisoformat,default=datetime.now(timezone.utc).date())
     parser.add_argument('--predictions',type=Path,default=None,help='also write pre-match forecasts for upcoming fixtures here (e.g. data/predictions)')
+    parser.add_argument('--refresh',action='store_true',help='first download new results and fixtures into data/ (football-data.co.uk, penzcentrum.hu)')
     a=parser.parse_args()
+    if a.refresh:
+        for line in refresh(a.asof):
+            print('refresh:',line)
     games=[]; sources=[]
     for season,league in DATASETS:
         matches,info=download_dataset(season,league)

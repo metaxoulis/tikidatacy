@@ -108,7 +108,9 @@ def dataset_integrity(all_matches: list[Match]) -> None:
 # OpenFootball lacks; they never overwrite a recorded score.
 SUPPLEMENT_DIR = Path(__file__).resolve().parent.parent / 'data' / 'supplemental'
 # Seasons with supplemental results but no OpenFootball file yet.
-SUPPLEMENT_ONLY = (('2026-27', 'gr.1'),)
+SUPPLEMENT_ONLY = (('2026-27', 'gr.1'),
+                   # Cyprus First Division: penzcentrum.hu results (OpenFootball has no recent Cypriot seasons)
+                   ('2024-25', 'cy.1'), ('2025-26', 'cy.1'), ('2026-27', 'cy.1'))
 
 
 def load_supplement(season: str, league: str, base: Path = SUPPLEMENT_DIR) -> tuple[list[Match], dict | None]:

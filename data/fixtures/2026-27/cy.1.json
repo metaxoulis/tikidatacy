@@ -1,0 +1,540 @@
+{
+ "name": "Cyprus First Division 2026/27 — remaining fixtures",
+ "source": "https://www.penzcentrum.hu/sporteredmenyek/cypriot-first-division/2026-2027 (dates only)",
+ "matches": [
+  {
+   "round": "2026-27",
+   "date": "2026-12-13",
+   "team1": "Anorthosis Famagusta FC",
+   "team2": "AEL Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-13",
+   "team1": "Apollon Limassol FC",
+   "team2": "Aris Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-13",
+   "team1": "Nea Salamis",
+   "team2": "Olympiakos Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-14",
+   "team1": "Pafos FC",
+   "team2": "Karmiotissa Polemidion"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-15",
+   "team1": "Omonia Aradippou",
+   "team2": "Omonia Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-19",
+   "team1": "Anorthosis Famagusta FC",
+   "team2": "Apollon Limassol FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-19",
+   "team1": "Karmiotissa Polemidion",
+   "team2": "PAC Omonia 29M"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-20",
+   "team1": "AEK Larnaca",
+   "team2": "Nea Salamis"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-20",
+   "team1": "AEL Limassol",
+   "team2": "APOEL Nicosia"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-20",
+   "team1": "Omonia Nicosia FC",
+   "team2": "Aris Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-21",
+   "team1": "Krasava ENY Ypsonas FC",
+   "team2": "Omonia Aradippou"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-21",
+   "team1": "Olympiakos Nicosia FC",
+   "team2": "Pafos FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "APOEL Nicosia",
+   "team2": "Anorthosis Famagusta FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Nea Salamis",
+   "team2": "AEL Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Pafos FC",
+   "team2": "AEK Larnaca"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Apollon Limassol FC",
+   "team2": "Omonia Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Omonia Aradippou",
+   "team2": "Karmiotissa Polemidion"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "PAC Omonia 29M",
+   "team2": "Olympiakos Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-04",
+   "team1": "Aris Limassol",
+   "team2": "Krasava ENY Ypsonas FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-09",
+   "team1": "AEK Larnaca",
+   "team2": "PAC Omonia 29M"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-09",
+   "team1": "AEL Limassol",
+   "team2": "Pafos FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-09",
+   "team1": "APOEL Nicosia",
+   "team2": "Apollon Limassol FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-09",
+   "team1": "Anorthosis Famagusta FC",
+   "team2": "Nea Salamis"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-09",
+   "team1": "Karmiotissa Polemidion",
+   "team2": "Aris Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-09",
+   "team1": "Krasava ENY Ypsonas FC",
+   "team2": "Omonia Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-09",
+   "team1": "Olympiakos Nicosia FC",
+   "team2": "Omonia Aradippou"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-12",
+   "team1": "Apollon Limassol FC",
+   "team2": "Krasava ENY Ypsonas FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-12",
+   "team1": "Aris Limassol",
+   "team2": "Olympiakos Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-12",
+   "team1": "Nea Salamis",
+   "team2": "APOEL Nicosia"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-12",
+   "team1": "Omonia Aradippou",
+   "team2": "AEK Larnaca"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-12",
+   "team1": "Omonia Nicosia FC",
+   "team2": "Karmiotissa Polemidion"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-12",
+   "team1": "PAC Omonia 29M",
+   "team2": "AEL Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-12",
+   "team1": "Pafos FC",
+   "team2": "Anorthosis Famagusta FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "AEK Larnaca",
+   "team2": "Aris Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "AEL Limassol",
+   "team2": "Omonia Aradippou"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "APOEL Nicosia",
+   "team2": "Pafos FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Anorthosis Famagusta FC",
+   "team2": "PAC Omonia 29M"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Karmiotissa Polemidion",
+   "team2": "Krasava ENY Ypsonas FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Nea Salamis",
+   "team2": "Apollon Limassol FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-16",
+   "team1": "Olympiakos Nicosia FC",
+   "team2": "Omonia Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Apollon Limassol FC",
+   "team2": "Karmiotissa Polemidion"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Aris Limassol",
+   "team2": "AEL Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Krasava ENY Ypsonas FC",
+   "team2": "Olympiakos Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Omonia Aradippou",
+   "team2": "Anorthosis Famagusta FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Omonia Nicosia FC",
+   "team2": "AEK Larnaca"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "PAC Omonia 29M",
+   "team2": "APOEL Nicosia"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-23",
+   "team1": "Pafos FC",
+   "team2": "Nea Salamis"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "AEK Larnaca",
+   "team2": "Krasava ENY Ypsonas FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "AEL Limassol",
+   "team2": "Omonia Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "APOEL Nicosia",
+   "team2": "Omonia Aradippou"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Anorthosis Famagusta FC",
+   "team2": "Aris Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Nea Salamis",
+   "team2": "PAC Omonia 29M"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Olympiakos Nicosia FC",
+   "team2": "Karmiotissa Polemidion"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-30",
+   "team1": "Pafos FC",
+   "team2": "Apollon Limassol FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Apollon Limassol FC",
+   "team2": "Olympiakos Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Aris Limassol",
+   "team2": "APOEL Nicosia"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Karmiotissa Polemidion",
+   "team2": "AEK Larnaca"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Krasava ENY Ypsonas FC",
+   "team2": "AEL Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Omonia Aradippou",
+   "team2": "Nea Salamis"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "Omonia Nicosia FC",
+   "team2": "Anorthosis Famagusta FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-06",
+   "team1": "PAC Omonia 29M",
+   "team2": "Pafos FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "AEK Larnaca",
+   "team2": "Olympiakos Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "AEL Limassol",
+   "team2": "Karmiotissa Polemidion"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "APOEL Nicosia",
+   "team2": "Omonia Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "Anorthosis Famagusta FC",
+   "team2": "Krasava ENY Ypsonas FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "Nea Salamis",
+   "team2": "Aris Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "PAC Omonia 29M",
+   "team2": "Apollon Limassol FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-13",
+   "team1": "Pafos FC",
+   "team2": "Omonia Aradippou"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Apollon Limassol FC",
+   "team2": "AEK Larnaca"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Aris Limassol",
+   "team2": "Pafos FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Karmiotissa Polemidion",
+   "team2": "Anorthosis Famagusta FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Krasava ENY Ypsonas FC",
+   "team2": "APOEL Nicosia"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Olympiakos Nicosia FC",
+   "team2": "AEL Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Omonia Aradippou",
+   "team2": "PAC Omonia 29M"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-20",
+   "team1": "Omonia Nicosia FC",
+   "team2": "Nea Salamis"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "AEL Limassol",
+   "team2": "AEK Larnaca"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "APOEL Nicosia",
+   "team2": "Karmiotissa Polemidion"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Anorthosis Famagusta FC",
+   "team2": "Olympiakos Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Nea Salamis",
+   "team2": "Krasava ENY Ypsonas FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Omonia Aradippou",
+   "team2": "Apollon Limassol FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "PAC Omonia 29M",
+   "team2": "Aris Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-02-27",
+   "team1": "Pafos FC",
+   "team2": "Omonia Nicosia FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "AEK Larnaca",
+   "team2": "Anorthosis Famagusta FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "Apollon Limassol FC",
+   "team2": "AEL Limassol"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "Aris Limassol",
+   "team2": "Omonia Aradippou"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "Karmiotissa Polemidion",
+   "team2": "Nea Salamis"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "Krasava ENY Ypsonas FC",
+   "team2": "Pafos FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "Olympiakos Nicosia FC",
+   "team2": "APOEL Nicosia"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-03-06",
+   "team1": "Omonia Nicosia FC",
+   "team2": "PAC Omonia 29M"
+  }
+ ]
+}

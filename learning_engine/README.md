@@ -48,3 +48,16 @@ unplayed fixture in the next 21 days with the selected time-decayed Poisson para
   earlier date than its fixture. Once scored, those count towards the 100-prediction promotion gate.
 - The Dixon-Coles candidate stays research-only; the published forecasts use the independent Poisson model, which beat
   the base-rate baseline on the 2026-27 holdout (Brier 0.589 vs 0.643, top-pick 53.4% vs 45.5%, N=616; retrospective).
+
+## Automatic data refresh and Cyprus (2026-12-13)
+
+`python -m learning_engine.pipeline --refresh ...` first runs `learning_engine/refresh.py`, and the scheduled job on
+`main` commits whatever it changed:
+
+- **Results**, top five leagues and Greece: football-data.co.uk 2026-27 CSVs → `data/supplemental/2026-27/*.json`, club
+  names mapped with `data/names/football-data.json` (built from matches both sources record with the same date and score).
+- **Fixture dates**: football-data.co.uk `fixtures.csv` (the coming week, UK time → UTC) updates `data/fixtures/2026-27/*.json`.
+- **Cyprus First Division** (`cy.1`): penzcentrum.hu results for 2024-25, 2025-26 and 2026-27 (Budapest time → UTC) and the
+  2026-27 matches still to play. OpenFootball has no recent Cypriot seasons. The 28 Cypriot results in the site's public
+  prediction log all agree with this source.
+- A failed or short download leaves the existing file untouched (a results file never shrinks by more than 10%).
