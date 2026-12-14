@@ -37,14 +37,13 @@
 ## How it works
 
 ```mermaid
-flowchart LR
-  A[Results and fixtures<br>OpenFootball · football-data.co.uk<br>penzcentrum.hu · ESPN] --> B[Learning engine<br>GitHub Actions, 06:20 and 16:20 UTC]
-  B --> C[Unit tests<br>leakage and sanity gates]
-  C --> D[Retrain and check<br>validation 2025/26 · holdout 2026/27]
-  D --> E[data/predictions/latest.json<br>+ dated archive]
-  E --> F[tiki-data.com]
-  F --> G[Forecast logged before kick-off]
-  G --> H[Final score → hit or miss<br>in the transparency report]
+flowchart TD
+  A["Results and fixtures"] --> B["Unit tests"]
+  B --> C["Retrain and check"]
+  C --> D["latest.json + archive"]
+  D --> E["tiki-data.com"]
+  E --> F["Logged before kick-off"]
+  F --> G["Hit or miss in the transparency report"]
 ```
 
 1. **Refresh.** Each run downloads new results and fixture dates and commits them under `data/`.
