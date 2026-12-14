@@ -61,3 +61,19 @@ unplayed fixture in the next 21 days with the selected time-decayed Poisson para
   2026-27 matches still to play. OpenFootball has no recent Cypriot seasons. The 28 Cypriot results in the site's public
   prediction log all agree with this source.
 - A failed or short download leaves the existing file untouched (a results file never shrinks by more than 10%).
+
+## Sharper team strength and European cups with a league coefficient (2026-12-14)
+
+- **Leagues:** a team's attack and defence now come from all of its games (home and away), as ratios to the
+  league's venue averages, instead of only its same-venue games. The 2025/26 validation picks prior 4 and a 300-day
+  decay from a wider grid. On the untouched 2026/27 holdout (N≈700): Brier 0.590 → 0.567, top pick 53.4% → 56.4%.
+  The probabilities stay calibrated: confidence rises only as far as the results support it.
+- **UEFA Champions, Europa and Conference League** (`learning_engine/europe.py`): one Poisson rating model over 18
+  domestic leagues plus the three cups (ESPN results since July 2024 in `data/europe/results.json`, Cyprus from the
+  penzcentrum.hu supplements). Each club's strength is its league's coefficient plus its own strength inside the
+  league. The coefficient is learned only from cross-league cup games, so the champion of a weak league is still
+  rated below a good club of a strong league. Cup games, chosen on 2025/26 and checked on 2026/27:
+  validation N=468, Brier 0.569 (base rate 0.618), top pick 57.1% (49.2%); holdout N=250, Brier 0.552 (0.632),
+  top pick 58.0% (46.4%). Without the league coefficient the same model scored Brier 0.587 on validation.
+- Cup forecasts go into `latest.json` with league `ucl`, `uel` or `uecl` and a `league_factor` field; the fitted
+  coefficients are under `europe.league_coefficients`.

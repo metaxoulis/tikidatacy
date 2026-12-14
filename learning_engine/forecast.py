@@ -14,7 +14,7 @@ from .sources import Match, parse_dataset
 FIXTURE_DIR = Path(__file__).resolve().parent.parent / 'data' / 'fixtures'
 PREDICTION_DIR = Path(__file__).resolve().parent.parent / 'data' / 'predictions'
 HORIZON_DAYS = 21
-LEAGUE_CODES = {'en.1': 'epl', 'es.1': 'laliga', 'it.1': 'seriea', 'de.1': 'bundesliga', 'fr.1': 'ligue1', 'gr.1': 'greece', 'cy.1': 'cyprus'}
+LEAGUE_CODES = {'en.1': 'epl', 'es.1': 'laliga', 'it.1': 'seriea', 'de.1': 'bundesliga', 'fr.1': 'ligue1', 'gr.1': 'greece', 'cy.1': 'cyprus'}  # cups: europe.CUPS
 
 
 def load_fixtures(season: str, base: Path = FIXTURE_DIR) -> list[Match]:
@@ -60,7 +60,7 @@ def forecast(games: list[Match], fixtures: list[Match], *, asof: date, prior: fl
                      'over25': round(p['over25'], 4), 'btts': round(p['btts'], 4),
                      'xg_home': round(r['xg']['home'], 3), 'xg_away': round(r['xg']['away'], 3),
                      'samples': r['history']})
-    return {'model': 'Tiki-Data learning engine — time-decayed Poisson with empirical-Bayes shrinkage',
+    return {'model': 'Tiki-Data learning engine — time-decayed Poisson with empirical-Bayes shrinkage (leagues); Poisson ratings with a league coefficient (European cups)',
             'generated_for': asof.isoformat(), 'horizon_days': HORIZON_DAYS,
             'parameters': {'prior': prior, 'decay_days': decay},
             'kind': 'pre-match only; not updated during matches',

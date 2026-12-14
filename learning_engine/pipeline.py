@@ -11,6 +11,7 @@ from .advanced import evaluate_dc, RHO_RIDGE
 from math import exp
 from .refresh import refresh
 from .forecast import load_fixtures, upcoming, forecast, write_predictions, prospective_record, PREDICTION_DIR
+from . import europe
 
 VERSION = 'learning-engine-v1.0.0'
 CURRENT_SEASON = '2026-27'
@@ -164,6 +165,11 @@ def write_reports(result:dict,output:Path) -> None:
     if result['holdout_2026_27']:
         h=result['holdout_2026_27']
         lines += ['',f"## Holdout 2026/27: N={h['model']['n']}, model Brier={h['model']['brier']}, baseline={h['baseline']['brier']}"]
+    if result.get('europe'):
+        e=result['europe']
+        for label,key in (('validation 2025/26','validation_2025_26'),('holdout 2026/27','holdout_2026_27')):
+            mm,bb=e[key]['model'],e[key]['baseline']
+            lines+=['',f"## European cups, league-coefficient model — {label}: N={mm['n']}, Brier={mm['brier']} (base rate {bb['brier']}), top pick={mm['accuracy']} (base rate {bb['accuracy']})"]
     lines += ['', 'Do not promote automatically. No Cloudflare production credentials or deployments are used.']
     (output/'REPORT.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
 
@@ -178,6 +184,11 @@ def main() -> int:
     if a.refresh:
         for line in refresh(a.asof):
             print('refresh:',line)
+        try:
+            for line in europe.refresh_europe(a.asof):
+                print('refresh:',line)
+        except Exception as exc:  # ESPN down: keep the stored results, forecast from them
+            print('refresh: europe failed:',exc)
     games=[]; sources=[]
     for season,league in DATASETS:
         matches,info=download_dataset(season,league)
@@ -198,11 +209,27 @@ def main() -> int:
     print(f"Logged pre-match forecasts scored so far: {record['evaluated']} (correct {record['correct']})")
     report=train(games,asof=a.asof,manifest=sources,prospective_verified=record['evaluated'])
     report['prospective_record']=record
+    # European cups: league-coefficient model, checked on 2025-26 (validation) and 2026-27 (holdout) cup games
+    cyprus=[m for m in games if m.league=='cy.1']
+    eu_store=europe.load()
+    eu_done,_=europe.games(eu_store,cyprus)
+    eu_val=europe.evaluate(eu_done,date(2025,7,1),date(2026,7,1))
+    eu_hold=europe.evaluate(eu_done,date(2026,7,1),date(2027,7,1))
+    report['europe']={'model':'Poisson ratings over 18 domestic leagues and UEFA cups with a league coefficient',
+                      'parameters':{'decay_days':europe.DECAY_DAYS,'team_ridge':europe.TEAM_RIDGE,'league_ridge':europe.LEAGUE_RIDGE},
+                      'validation_2025_26':{'model':eu_val[0],'baseline':eu_val[1]},
+                      'holdout_2026_27':{'model':eu_hold[0],'baseline':eu_hold[1]}}
+    print(f"Europe cups: validation {eu_val[0]} vs base rate {eu_val[1]}; holdout {eu_hold[0]} vs base rate {eu_hold[1]}")
     write_reports(report,a.output)
     if a.predictions:
         sel=report['selection'] or {'prior':6.0,'decay_days':180.0}
         fixtures=upcoming(games,load_fixtures(CURRENT_SEASON),a.asof)
         out=forecast(games,fixtures,asof=a.asof,prior=sel['prior'],decay=sel['decay_days'])
+        eu_rows,eu_skipped,eu_table=europe.forecast(eu_store,cyprus,a.asof)
+        out['predictions']+=eu_rows
+        out['skipped_insufficient_history']+=eu_skipped
+        out['count']=len(out['predictions'])
+        out['europe']=report['europe']|{'league_coefficients':eu_table}
         out['candidate_status']=report['candidate_status']
         out['holdout_2026_27']=report['holdout_2026_27']
         out['prospective_record']=record

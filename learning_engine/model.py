@@ -5,7 +5,9 @@ from datetime import timedelta
 from math import exp, isfinite, log
 from .sources import Match
 
-PARAMETERS = ((6.0, 180.0), (12.0, 300.0), (20.0, 400.0))
+# (prior, decay_days) candidates; 2025-26 validation picks one. Since 2026-12-14 team strength uses all of a
+# team's games (not only same-venue ones): on the 2026-27 holdout that moved Brier 0.590 -> 0.568, top pick 53.4% -> 56.4%.
+PARAMETERS = ((6.0, 180.0), (4.0, 300.0), (6.0, 300.0), (4.0, 400.0))
 LAG_DAYS = 3
 
 
@@ -55,15 +57,20 @@ def predict(history: list[Match], target: Match, prior: float = 6.0, decay_days:
     wtotal = sum(weight(m) for m in past)
     league_home = clip(sum(weight(m)*m.home_goals for m in past)/wtotal, .5, 2.7)
     league_away = clip(sum(weight(m)*m.away_goals for m in past)/wtotal, .5, 2.7)
-    def team_rate(rows, scored, conceded, general_scored, general_conceded):
-        mass = sum(weight(m) for m in rows)
-        g = (sum(weight(m)*getattr(m, scored) for m in rows) + prior*general_scored)/(mass+prior)
-        c = (sum(weight(m)*getattr(m, conceded) for m in rows) + prior*general_conceded)/(mass+prior)
-        return g, c
-    h_sc, h_con = team_rate(home, 'home_goals', 'away_goals', league_home, league_away)
-    a_sc, a_con = team_rate(away, 'away_goals', 'home_goals', league_away, league_home)
-    h_goal = clip(h_sc*a_con/league_home, .35, 3.5)
-    a_goal = clip(a_sc*h_con/league_away, .35, 3.5)
+    def strength(team):
+        # Attack and defence as ratios to the league's venue averages, from ALL of the team's games,
+        # shrunk towards 1 (league average) by `prior` goals of pseudo-evidence.
+        gf = ga = exp_for = exp_ag = 0.
+        for m in past:
+            if m.home == team:
+                w = weight(m); gf += w*m.home_goals; ga += w*m.away_goals; exp_for += w*league_home; exp_ag += w*league_away
+            elif m.away == team:
+                w = weight(m); gf += w*m.away_goals; ga += w*m.home_goals; exp_for += w*league_away; exp_ag += w*league_home
+        return (gf + prior)/(exp_for + prior), (ga + prior)/(exp_ag + prior)
+    h_att, h_def = strength(target.home)
+    a_att, a_def = strength(target.away)
+    h_goal = clip(league_home*h_att*a_def, .35, 3.5)
+    a_goal = clip(league_away*a_att*h_def, .35, 3.5)
     p = score_probabilities(h_goal, a_goal)
     if any(not isfinite(z) or z < 0 or z > 1 for z in p.values()) or abs(sum(p[z] for z in ('home','draw','away'))-1)>1e-9:
         raise ArithmeticError('Invalid prediction probabilities')
