@@ -1,7 +1,7 @@
 import json
 import tempfile
 import unittest
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 from learning_engine.sources import Match, load_supplement, merge_supplement
@@ -44,7 +44,9 @@ class SupplementTests(unittest.TestCase):
             season, league = f.parent.name, f.stem
             rows, _ = load_supplement(season, league, f.parent.parent)
             self.assertTrue(rows, f)
-            self.assertTrue(all(r.day <= date(2026, 12, 12) for r in rows), f)
+            # The files are refreshed twice a day, so the bound is today (UTC), not a fixed date.
+            today = datetime.now(timezone.utc).date()
+            self.assertTrue(all(r.day <= today for r in rows), f)
 
 
 if __name__ == '__main__':
