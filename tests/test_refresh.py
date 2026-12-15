@@ -3,6 +3,7 @@ import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
+from unittest.mock import patch
 
 from learning_engine.refresh import apply_fd_fixtures, fd_results, parse_cyprus, safe_to_replace, utc, UK, BUDAPEST
 
@@ -31,7 +32,8 @@ class FootballDataTests(unittest.TestCase):
         rows = [{'Date': '07/11/2026', 'HomeTeam': 'Mainz', 'AwayTeam': 'Bayern Munich', 'FTHG': '1', 'FTAG': '2'},
                 {'Date': '08/11/2026', 'HomeTeam': 'Dortmund', 'AwayTeam': 'Mainz', 'FTHG': '3', 'FTAG': '0', 'Time': '17:30'},
                 {'Date': '09/11/2026', 'HomeTeam': 'Dortmund', 'AwayTeam': 'Promoted', 'FTHG': '', 'FTAG': ''}]
-        out, unmapped = fd_results('D1', rows, {'Dortmund': 'Borussia Dortmund', 'Mainz': '1. FSV Mainz 05'})
+        with patch('learning_engine.refresh.DISPUTED', {'D1': {('2026-11-07', 'Mainz', 'Bayern Munich')}}):
+            out, unmapped = fd_results('D1', rows, {'Dortmund': 'Borussia Dortmund', 'Mainz': '1. FSV Mainz 05'})
         self.assertEqual(out, [{'date': '2026-11-08', 'team1': 'Borussia Dortmund', 'team2': '1. FSV Mainz 05', 'score': {'ft': [3, 0]}, 'time': '17:30'}])
         self.assertEqual(unmapped, [])
 

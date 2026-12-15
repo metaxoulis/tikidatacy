@@ -20,7 +20,7 @@
    "date": "2024-08-24",
    "time": "16:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "AEL Limassol",
    "score": {
     "ft": [
@@ -73,7 +73,7 @@
    "time": "17:00",
    "timezone": "UTC",
    "team1": "Aris Limassol",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      1,
@@ -202,7 +202,7 @@
    "date": "2024-09-15",
    "time": "15:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "Enosis Neon Paralimniou",
    "score": {
     "ft": [
@@ -281,7 +281,7 @@
    "time": "16:20",
    "timezone": "UTC",
    "team1": "Karmiotissa Polemidion",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      1,
@@ -436,7 +436,7 @@
    "date": "2024-09-29",
    "time": "16:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "APOEL Nicosia",
    "score": {
     "ft": [
@@ -475,7 +475,7 @@
    "date": "2024-10-05",
    "time": "15:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "Omonia Aradippou",
    "score": {
     "ft": [
@@ -619,7 +619,7 @@
    "time": "16:00",
    "timezone": "UTC",
    "team1": "Apollon Limassol FC",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      2,
@@ -709,7 +709,7 @@
    "date": "2024-10-28",
    "time": "17:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "Pafos FC",
    "score": {
     "ft": [
@@ -749,7 +749,7 @@
    "time": "17:00",
    "timezone": "UTC",
    "team1": "Omonia Nicosia FC",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      1,
@@ -826,7 +826,7 @@
    "date": "2024-11-08",
    "time": "17:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "Ethnikos Achnas FC",
    "score": {
     "ft": [
@@ -931,7 +931,7 @@
    "time": "16:00",
    "timezone": "UTC",
    "team1": "Nea Salamis",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      0,
@@ -1060,7 +1060,7 @@
    "date": "2024-12-01",
    "time": "17:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "AEK Larnaca",
    "score": {
     "ft": [
@@ -1139,7 +1139,7 @@
    "time": "17:00",
    "timezone": "UTC",
    "team1": "Anorthosis Famagusta FC",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      2,
@@ -1204,7 +1204,7 @@
    "time": "15:00",
    "timezone": "UTC",
    "team1": "AEL Limassol",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      1,
@@ -1281,7 +1281,7 @@
    "date": "2024-12-21",
    "time": "14:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "Aris Limassol",
    "score": {
     "ft": [
@@ -1399,7 +1399,7 @@
    "time": "15:00",
    "timezone": "UTC",
    "team1": "Enosis Neon Paralimniou",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      2,
@@ -1515,7 +1515,7 @@
    "date": "2025-01-08",
    "time": "15:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "Karmiotissa Polemidion",
    "score": {
     "ft": [
@@ -1594,7 +1594,7 @@
    "time": "16:00",
    "timezone": "UTC",
    "team1": "APOEL Nicosia",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      4,
@@ -1724,7 +1724,7 @@
    "time": "17:00",
    "timezone": "UTC",
    "team1": "Omonia Aradippou",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      1,
@@ -1762,7 +1762,7 @@
    "date": "2025-01-25",
    "time": "15:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "Apollon Limassol FC",
    "score": {
     "ft": [
@@ -1893,7 +1893,7 @@
    "time": "15:00",
    "timezone": "UTC",
    "team1": "Pafos FC",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      2,
@@ -1918,7 +1918,7 @@
    "date": "2025-02-07",
    "time": "17:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "Omonia Nicosia FC",
    "score": {
     "ft": [
@@ -2036,7 +2036,7 @@
    "time": "14:00",
    "timezone": "UTC",
    "team1": "Ethnikos Achnas FC",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      1,
@@ -2113,7 +2113,7 @@
    "date": "2025-02-22",
    "time": "17:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "Nea Salamis",
    "score": {
     "ft": [
@@ -2270,7 +2270,7 @@
    "time": "17:00",
    "timezone": "UTC",
    "team1": "AEK Larnaca",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      2,
@@ -2321,7 +2321,7 @@
    "date": "2025-03-08",
    "time": "17:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "Anorthosis Famagusta FC",
    "score": {
     "ft": [
@@ -2374,7 +2374,7 @@
    "time": "17:00",
    "timezone": "UTC",
    "team1": "Anorthosis Famagusta FC",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      4,
@@ -2503,7 +2503,7 @@
    "date": "2025-03-30",
    "time": "13:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "AEL Limassol",
    "score": {
     "ft": [
@@ -2595,7 +2595,7 @@
    "time": "13:30",
    "timezone": "UTC",
    "team1": "Ethnikos Achnas FC",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      3,
@@ -2724,7 +2724,7 @@
    "date": "2025-04-12",
    "time": "16:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "Enosis Neon Paralimniou",
    "score": {
     "ft": [
@@ -2881,7 +2881,7 @@
    "time": "16:00",
    "timezone": "UTC",
    "team1": "Karmiotissa Polemidion",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      2,
@@ -2984,7 +2984,7 @@
    "date": "2025-05-05",
    "time": "16:00",
    "timezone": "UTC",
-   "team1": "Omonia 29is Maiou",
+   "team1": "PAC Omonia 29M",
    "team2": "Nea Salamis",
    "score": {
     "ft": [
@@ -3037,7 +3037,7 @@
    "time": "16:00",
    "timezone": "UTC",
    "team1": "Omonia Aradippou",
-   "team2": "Omonia 29is Maiou",
+   "team2": "PAC Omonia 29M",
    "score": {
     "ft": [
      4,

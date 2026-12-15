@@ -1,7 +1,7 @@
 import unittest
 from datetime import date, timedelta
 
-from learning_engine.europe import Game, fit, probabilities, games
+from learning_engine.europe import Game, fit, probabilities, games, merge_extra
 
 
 def league(prefix, lg, start, scores):
@@ -56,6 +56,22 @@ class EuropeTests(unittest.TestCase):
         done, todo = games(store, [])
         self.assertEqual([(g.home, g.away) for g in todo], [('a', 'b')])
         self.assertEqual([(g.hg, g.ag) for g in done], [(2, 1)])
+
+    def test_qualifiers_inform_the_league_coefficient_but_are_not_a_home_league(self):
+        day = self.asof - timedelta(days=20)
+        extra = [Game(day, 'uefa.champions_qual', 'C0', 'Z', 1, 0, False) for _ in range(50)]
+        r = fit(self.history + extra, self.asof, iters=10)
+        self.assertEqual(r.league('C0'), 'cyp.1')
+        self.assertEqual(r.league('Z'), 'other')
+
+    def test_extra_results_only_fill_after_the_main_source_stops(self):
+        store = {'teams': {'1': 'FC Basel'}, 'events': {'9': ['9', '2025-09-28T14:30Z', 'sui.1', '1', '2', 1, 0, 0, 'post']}}
+        rows = [('sui.1', '2025-09-28T14:30Z', 'Basel', 'Thun', 5, 5), ('sui.1', '2025-10-04T16:00Z', 'Basel', 'New Club', 2, 1)]
+        names = {'sui.1': {'Basel': '1', 'Thun': '2'}}
+        self.assertEqual(merge_extra(store, rows, names), 1)
+        self.assertEqual(merge_extra(store, rows, names), 0)  # idempotent
+        self.assertEqual(store['events']['9'][5:7], [1, 0])
+        self.assertIn(['x:sui.1:2025-10-04:1:x:New Club', '2025-10-04T16:00Z', 'sui.1', '1', 'x:New Club', 2, 1, 0, 'post'], list(store['events'].values()))
 
 
 if __name__ == '__main__':

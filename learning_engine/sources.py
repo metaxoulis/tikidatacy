@@ -11,7 +11,7 @@ from typing import Any
 SEASONS = ('2024-25', '2025-26', '2026-27')
 LEAGUES = ('en.1', 'de.1', 'es.1', 'it.1', 'fr.1')
 DATASETS = tuple((season, league) for season in SEASONS for league in LEAGUES) + (
-    ('2024-25', 'gr.1'), ('2025-26', 'gr.1'))
+    ('2024-25', 'gr.1'),)
 RAW_BASE = 'https://raw.githubusercontent.com/openfootball/football.json/master/'
 MAX_DOWNLOAD = 1_500_000
 
@@ -109,6 +109,9 @@ def dataset_integrity(all_matches: list[Match]) -> None:
 SUPPLEMENT_DIR = Path(__file__).resolve().parent.parent / 'data' / 'supplemental'
 # Seasons with supplemental results but no OpenFootball file yet.
 SUPPLEMENT_ONLY = (('2026-27', 'gr.1'),
+                   # OpenFootball's Greek 2025-26 file stops on 2025-11-03 and lacks the play-offs. Play-offs repeat a
+                   # home/away pairing, so filling by pairing would be wrong: the full season comes from one source.
+                   ('2025-26', 'gr.1'),
                    # Cyprus First Division: penzcentrum.hu results (OpenFootball has no recent Cypriot seasons)
                    ('2024-25', 'cy.1'), ('2025-26', 'cy.1'), ('2026-27', 'cy.1'))
 

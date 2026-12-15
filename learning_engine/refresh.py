@@ -22,14 +22,21 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent / 'data'
 FD_RESULTS = 'https://www.football-data.co.uk/mmz4281/2627/{code}.csv'
+FD_PAST = 'https://www.football-data.co.uk/mmz4281/{yy}/{code}.csv'
+# Finished seasons with results OpenFootball never recorded: fetched once. FC Nantes - Toulouse FC (2026-05-17) was
+# abandoned; football-data.co.uk lists it as 0-0, so French 2025-26 is deliberately not filled from there.
+PAST_GAPS = (('2024-25', 'I1'), ('2025-26', 'G1'))
 FD_FIXTURES = 'https://www.football-data.co.uk/fixtures.csv'
 CY_PAGE = 'https://www.penzcentrum.hu/sporteredmenyek/cypriot-first-division/{slug}'
 FD_LEAGUES = {'E0': 'en.1', 'D1': 'de.1', 'SP1': 'es.1', 'I1': 'it.1', 'F1': 'fr.1', 'G1': 'gr.1'}
 FD_NAMES = {'E0': 'English Premier League 2026/27', 'D1': 'Deutsche Bundesliga 2026/27', 'SP1': 'Spain Primera División 2026/27',
             'I1': 'Italian Serie A 2026/27', 'F1': 'French Ligue 1 2026/27', 'G1': 'Greek Super League 2026/27'}
-# Results where football-data.co.uk and the site's own prediction log disagree: left out, not guessed.
-DISPUTED = {'D1': {('2026-11-07', 'Paderborn', 'Ein Frankfurt'), ('2026-11-07', 'Mainz', 'Bayern Munich')}}
+# Results to leave out because sources disagree: {code: {(day, home, away)}}. The two Bundesliga games of 2026-11-07 that
+# were here are settled: two independent sources agree on them (Paderborn - Frankfurt 2-2, Mainz - Bayern 1-2).
+DISPUTED: dict = {}
 CY_SEASONS = ('2024-25', '2025-26', '2026-27')
+# The same club under an older name in the source's finished seasons.
+CY_RENAMED = {'Omonia 29is Maiou': 'PAC Omonia 29M'}
 HU_MONTHS = {m: i + 1 for i, m in enumerate(('január', 'február', 'március', 'április', 'május', 'június', 'július',
                                                'augusztus', 'szeptember', 'október', 'november', 'december'))}
 MAX_BYTES = 3_000_000
@@ -112,6 +119,26 @@ def refresh_football_data(names_by_league: dict, log: list) -> None:
                           'retrieved': date.today().isoformat(), 'unmapped_clubs': unmapped,
                           'left_out_disputed': [' '.join(x) for x in sorted(DISPUTED.get(code, set()))], 'matches': rows})
         log.append(f'{league}: {len(rows)} results')
+
+
+def refresh_past_gaps(names_by_league: dict, log: list) -> None:
+    for season, code in PAST_GAPS:
+        league = FD_LEAGUES[code]
+        path = ROOT / 'supplemental' / season / f'{league}.json'
+        if path.is_file():
+            continue
+        url = FD_PAST.format(yy=season[2:4] + season[5:7], code=code)
+        try:
+            rows, unmapped = fd_results(code, parse_fd_csv(fetch(url)), names_by_league.get(league, {}))
+        except Exception as exc:
+            log.append(f'{league} {season}: football-data.co.uk unavailable ({exc.__class__.__name__})')
+            continue
+        if len(rows) < 200:
+            log.append(f'{league} {season}: only {len(rows)} results; not used')
+            continue
+        write_json(path, {'name': f'{league} {season}', 'source': f'football-data.co.uk ({url}), results only; club names mapped to OpenFootball names',
+                          'retrieved': date.today().isoformat(), 'unmapped_clubs': unmapped, 'matches': rows})
+        log.append(f'{league} {season}: {len(rows)} results')
 
 
 def apply_fd_fixtures(rows: list[dict], names_by_league: dict, fixtures: dict[str, dict], today: date) -> int:
@@ -212,7 +239,8 @@ def refresh_cyprus(log: list, today: date) -> None:
             if r['hg'] is None:
                 continue
             day, hhmm = utc(r['day'], r['time'], BUDAPEST)
-            played.append({'date': day, 'time': hhmm, 'timezone': 'UTC', 'team1': r['home'], 'team2': r['away'], 'score': {'ft': [r['hg'], r['ag']]}})
+            played.append({'date': day, 'time': hhmm, 'timezone': 'UTC', 'team1': CY_RENAMED.get(r['home'], r['home']),
+                           'team2': CY_RENAMED.get(r['away'], r['away']), 'score': {'ft': [r['hg'], r['ag']]}})
         played.sort(key=lambda m: (m['date'], m['time'], m['team1']))
         if len(played) < 20 or not safe_to_replace(path, len(played)):
             log.append(f'cy.1 {season}: only {len(played)} results parsed; kept existing file')
@@ -236,6 +264,7 @@ def refresh(today: date | None = None) -> list[str]:
     names = json.loads((ROOT / 'names' / 'football-data.json').read_text(encoding='utf-8'))['leagues']
     log: list[str] = []
     refresh_football_data(names, log)
+    refresh_past_gaps(names, log)
     refresh_fd_fixtures(names, log, today)
     refresh_cyprus(log, today)
     return log

@@ -77,3 +77,19 @@ unplayed fixture in the next 21 days with the selected time-decayed Poisson para
   top pick 58.0% (46.4%). Without the league coefficient the same model scored Brier 0.587 on validation.
 - Cup forecasts go into `latest.json` with league `ucl`, `uel` or `uecl` and a `league_factor` field; the fitted
   coefficients are under `europe.league_coefficients`.
+
+## Filling the gaps in the training results (2026-12-15)
+
+An audit of every league and season the engine trains on found results that were never recorded. Added:
+
+- **Greece 2025-26**: the full season (236 games; only 62 were there, none after 2025-11-03). Every score matches a second source.
+- **Serie A 2024-25**: the last round (10 games). **Bundesliga 2026-27**: two games left out on 2026-11-07 because sources disagreed;
+  two independent sources now agree.
+- **European cups model**: qualifying rounds since 2024 (1,160 games decided in 90 minutes), Israel 2025-27, Romania and Switzerland
+  since October 2025. The Cypriot clubs Apollon and Aris are linked to their European games.
+- **Not added**: Nantes - Toulouse (2026-05-17). It was abandoned, although one source lists it as 0-0.
+
+Effect on the same games (positive = better, 95% bootstrap interval): cups 2025/26 N=468, Brier 0.5688 → 0.5642
+(-0.003 to +0.012); cups 2026/27 N=250, 0.5516 → 0.5451 (-0.003 to +0.016); Greece 2026/27 N=71, 0.505 → 0.495
+(-0.012 to +0.032). The direction is consistent, but the samples are too small to prove it. Other leagues are unchanged.
+These results train the model only: no forecast was added to the public log for a game already played.

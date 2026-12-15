@@ -9,7 +9,7 @@ Ridge penalties shrink a/d towards the league and A/D towards the average league
 follow share one 'other' coefficient and are rated from their cup games alone.
 
 Results come from ESPN's public scoreboards (same team ids in domestic and cup games), kept in
-data/europe/results.json; Cyprus comes from the penzcentrum.hu supplements, with the four clubs that play in Europe
+data/europe/results.json; Cyprus comes from the penzcentrum.hu supplements, with the six clubs that play in Europe
 mapped to their ESPN ids. Only games finished in 90 minutes are used (extra time/penalties are left out).
 """
 from __future__ import annotations
@@ -20,16 +20,26 @@ from math import exp, isfinite
 from pathlib import Path
 from urllib.request import Request, urlopen
 from .model import LAG_DAYS, score_probabilities, metrics
+from .refresh import BUDAPEST, UK, fd_date, fetch, parse_cyprus, parse_fd_csv, utc
 from .sources import Match
 
 DATA = Path(__file__).resolve().parent.parent / 'data' / 'europe' / 'results.json'
-ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/scoreboard?dates={ym}'
+ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/scoreboard?dates={ym}&limit=500'
 CUPS = {'uefa.champions': 'ucl', 'uefa.europa': 'uel', 'uefa.europa.conf': 'uecl'}
+# Qualifying rounds teach the league coefficients (cross-league games); they are not forecast or scored themselves.
+QUALIFIERS = ('uefa.champions_qual', 'uefa.europa_qual', 'uefa.europa.conf_qual')
+CROSS_LEAGUE = frozenset(CUPS) | frozenset(QUALIFIERS)
+# Leagues the main source stopped covering: Israel after 2024-25, Romania and Switzerland after September 2025.
+FD_EXTRA = {'rou.1': 'https://www.football-data.co.uk/new/ROU.csv', 'sui.1': 'https://www.football-data.co.uk/new/SWZ.csv'}
+IL_PAGE = 'https://www.penzcentrum.hu/sporteredmenyek/israel-premier-league/{slug}'
+IL_SLUGS = ('2025-2026', '2026-2027')
+NAMES = Path(__file__).resolve().parent.parent / 'data' / 'names' / 'europe.json'
 DOMESTIC = ('eng.1', 'esp.1', 'ger.1', 'ita.1', 'fra.1', 'gre.1', 'por.1', 'ned.1', 'bel.1', 'tur.1', 'sco.1',
             'aut.1', 'sui.1', 'den.1', 'nor.1', 'swe.1', 'isr.1', 'rou.1')
 FIRST_MONTH = (2024, 7)
 FINAL = {'STATUS_FULL_TIME', 'STATUS_FINAL'}
-CYPRUS_ESPN = {'Pafos FC': '22281', 'Omonia Nicosia FC': '617', 'APOEL Nicosia': '2497', 'AEK Larnaca': '4039'}
+CYPRUS_ESPN = {'Pafos FC': '22281', 'Omonia Nicosia FC': '617', 'APOEL Nicosia': '2497', 'AEK Larnaca': '4039',
+                'Apollon Limassol FC': '525', 'Aris Limassol': '21530'}
 # Chosen on 2025-26 cup games (validation), then checked on 2026-27 cup games (holdout); see docs in README.
 DECAY_DAYS, TEAM_RIDGE, LEAGUE_RIDGE = 450.0, 3.0, 1.0
 MIN_GAMES = 5
@@ -84,9 +94,10 @@ def refresh_europe(asof: date, path: Path = DATA) -> list[str]:
     store = load(path)
     nxt = (asof.year + (asof.month == 12), asof.month % 12 + 1)
     prev = (asof.year - (asof.month == 1), (asof.month - 2) % 12 + 1)
-    first = FIRST_MONTH if not store['events'] else prev
+    have = {r[2] for r in store['events'].values()}
     changed = 0
-    for lg in DOMESTIC + tuple(CUPS):
+    for lg in DOMESTIC + tuple(CUPS) + QUALIFIERS:
+        first = prev if lg in have else FIRST_MONTH
         for ym in _months(first, nxt if lg in CUPS else (asof.year, asof.month)):
             payload = _get(ESPN.format(lg=lg, ym=ym))
             if payload is None:
@@ -96,12 +107,67 @@ def refresh_europe(asof: date, path: Path = DATA) -> list[str]:
                 row = r[:9]
                 if store['events'].get(r[0]) != row:
                     store['events'][r[0]] = row; changed += 1
+    extra, notes = _extra_leagues()
+    changed += merge_extra(store, extra)
     path.parent.mkdir(parents=True, exist_ok=True)
     events = sorted(store['events'].values(), key=lambda r: (r[1], r[0]))
-    path.write_text(json.dumps({'source': 'ESPN public scoreboards (site.api.espn.com), finished games and cup fixtures',
+    path.write_text(json.dumps({'source': 'ESPN public scoreboards (site.api.espn.com), finished games and cup fixtures; ids starting '
+                                          '"x:" come from football-data.co.uk (Romania, Switzerland) and penzcentrum.hu (Israel)',
                                 'teams': dict(sorted(store['teams'].items())), 'events': events},
                                ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
-    return [f'europe: {changed} new or changed games, {len(events)} stored']
+    return [f'europe: {changed} new or changed games, {len(events)} stored'] + notes
+
+
+def _extra_leagues() -> tuple[list[tuple], list[str]]:
+    """(league, UTC kick-off, home, away, home goals, away goals) for the leagues the main source stopped covering."""
+    out, notes = [], []
+    for lg, url in FD_EXTRA.items():
+        try:
+            rows = parse_fd_csv(fetch(url).replace(b',Home,Away,', b',HomeTeam,AwayTeam,', 1))
+        except Exception as exc:
+            notes.append(f'{lg}: source unavailable ({exc.__class__.__name__}); kept existing results')
+            continue
+        for r in rows:
+            day = fd_date(r['Date'])
+            if day >= '2024-07-01' and str(r.get('HG', '')).isdigit() and str(r.get('AG', '')).isdigit():
+                d, t = utc(day, r.get('Time') or '12:00', UK)
+                out.append((lg, f'{d}T{t}Z', r['HomeTeam'], r['AwayTeam'], int(r['HG']), int(r['AG'])))
+    for slug in IL_SLUGS:
+        try:
+            rows = parse_cyprus(fetch(IL_PAGE.format(slug=slug)).decode('utf-8', errors='replace'))
+        except Exception as exc:
+            notes.append(f'isr.1 {slug}: source unavailable ({exc.__class__.__name__}); kept existing results')
+            continue
+        for r in rows:
+            if r['hg'] is not None:
+                d, t = utc(r['day'], r['time'], BUDAPEST)
+                out.append(('isr.1', f'{d}T{t}Z', r['home'], r['away'], r['hg'], r['ag']))
+    return out, notes
+
+
+def merge_extra(store: dict, rows: list[tuple], names: dict | None = None) -> int:
+    """Add results newer than the main source's last game in that league, under the same team ids. Never overwrites."""
+    if names is None:
+        names = json.loads(NAMES.read_text(encoding='utf-8'))
+    last: dict[str, str] = {}
+    for eid, when, lg, *_ in store['events'].values():
+        if not eid.startswith('x:'):
+            last[lg] = max(last.get(lg, ''), when[:10])
+    added = 0
+    for lg, when, home, away, hg, ag in rows:
+        if when[:10] <= last.get(lg, ''):
+            continue
+        ids = []
+        for name in (home, away):
+            tid = names.get(lg, {}).get(name, f'x:{name}')
+            store['teams'].setdefault(tid, name)
+            ids.append(tid)
+        eid = f'x:{lg}:{when[:10]}:{ids[0]}:{ids[1]}'
+        row = [eid, when, lg, ids[0], ids[1], hg, ag, 0, 'post']
+        if store['events'].get(eid) != row:
+            store['events'][eid] = row
+            added += 1
+    return added
 
 
 class Game:
@@ -158,7 +224,7 @@ def fit(history: list[Game], asof: date, *, decay: float = DECAY_DAYS, team_ridg
     data = [g for g in history if g.day < cutoff]
     dom = {}
     for g in data:
-        if g.lg not in CUPS:
+        if g.lg not in CROSS_LEAGUE:
             dom.setdefault(g.home, Counter())[g.lg] += 1; dom.setdefault(g.away, Counter())[g.lg] += 1
     league_of = {t: c.most_common(1)[0][0] for t, c in dom.items()}
     counts = Counter()
