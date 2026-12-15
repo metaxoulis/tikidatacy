@@ -69,7 +69,7 @@ unplayed fixture in the next 21 days with the selected time-decayed Poisson para
   decay from a wider grid. On the untouched 2026/27 holdout (N≈700): Brier 0.590 → 0.567, top pick 53.4% → 56.4%.
   The probabilities stay calibrated: confidence rises only as far as the results support it.
 - **UEFA Champions, Europa and Conference League** (`learning_engine/europe.py`): one Poisson rating model over 18
-  domestic leagues plus the three cups (ESPN results since July 2024 in `data/europe/results.json`, Cyprus from the
+  domestic leagues plus the three cups (results since July 2024 in `data/europe/results.json`, Cyprus from the
   penzcentrum.hu supplements). Each club's strength is its league's coefficient plus its own strength inside the
   league. The coefficient is learned only from cross-league cup games, so the champion of a weak league is still
   rated below a good club of a strong league. Cup games, chosen on 2025/26 and checked on 2026/27:

@@ -84,7 +84,7 @@ forecasts logged before kick-off is in the [transparency report](https://tiki-da
 | `learning_engine/` | Data refresh, models, evaluation and forecasts (Python, standard library only) |
 | `tests/` | Unit tests for the engine and the front-end checks |
 | `data/fixtures/`, `data/supplemental/` | Fixture dates and results that fill gaps in OpenFootball |
-| `data/europe/` | ESPN results and cup fixtures for the European model |
+| `data/europe/` | Results and cup fixtures for the European model |
 | `data/predictions/` | `latest.json` and the dated archive of every published forecast |
 | `.github/workflows/learning-engine.yml` | Twice-daily retraining and publishing |
 | `frontend/`, `frontend-v13/`, `matchcenter/`, `workers/` | Earlier Match Center experiments and their workers |
@@ -104,7 +104,7 @@ Python 3.12, no third-party packages and no secrets. Add `--refresh` to download
 - [OpenFootball/football.json](https://github.com/openfootball/football.json) (CC0-1.0): past seasons.
 - [football-data.co.uk](https://www.football-data.co.uk/): 2026/27 results and fixture dates for the top five leagues and Greece.
 - [penzcentrum.hu](https://www.penzcentrum.hu/): Cyprus First Division results and fixtures.
-- ESPN public scoreboards: European cups and the domestic leagues used by the league coefficient.
+- Public scoreboards: European cups and the domestic leagues used by the league coefficient.
 
 ## Safety
 
