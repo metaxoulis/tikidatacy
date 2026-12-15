@@ -1,7 +1,7 @@
 {
  "name": "Cyprus First Division 2026/27",
  "source": "https://www.penzcentrum.hu/sporteredmenyek/cypriot-first-division/2026-2027 (results only; kick-offs converted from Budapest time to UTC)",
- "retrieved": "2026-12-14",
+ "retrieved": "2026-12-15",
  "matches": [
   {
    "date": "2026-08-28",
@@ -1247,6 +1247,19 @@
    "score": {
     "ft": [
      3,
+     1
+    ]
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "time": "17:00",
+   "timezone": "UTC",
+   "team1": "Pafos FC",
+   "team2": "Karmiotissa Polemidion",
+   "score": {
+    "ft": [
+     7,
      1
     ]
    }

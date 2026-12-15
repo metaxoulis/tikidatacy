@@ -1,7 +1,7 @@
 {
  "name": "Spain Primera División 2026/27",
  "source": "football-data.co.uk (https://www.football-data.co.uk/mmz4281/2627/SP1.csv), results only; club names mapped to OpenFootball names",
- "retrieved": "2026-12-14",
+ "retrieved": "2026-12-15",
  "unmapped_clubs": [],
  "left_out_disputed": [],
  "matches": [
@@ -1824,6 +1824,126 @@
    "score": {
     "ft": [
      6,
+     1
+    ]
+   },
+   "time": "20:00"
+  },
+  {
+   "date": "2026-12-11",
+   "team1": "Elche CF",
+   "team2": "Sevilla FC",
+   "score": {
+    "ft": [
+     0,
+     0
+    ]
+   },
+   "time": "20:00"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Levante UD",
+   "team2": "Deportivo Alavés",
+   "score": {
+    "ft": [
+     3,
+     3
+    ]
+   },
+   "time": "13:00"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Villarreal CF",
+   "team2": "Rayo Vallecano de Madrid",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   },
+   "time": "15:15"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Málaga CF",
+   "team2": "FC Barcelona",
+   "score": {
+    "ft": [
+     0,
+     6
+    ]
+   },
+   "time": "17:30"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Real Betis Balompié",
+   "team2": "Real Racing Club de Santander",
+   "score": {
+    "ft": [
+     1,
+     1
+    ]
+   },
+   "time": "20:00"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "Club Atlético de Madrid",
+   "team2": "Valencia CF",
+   "score": {
+    "ft": [
+     2,
+     2
+    ]
+   },
+   "time": "13:00"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "RC Deportivo La Coruña",
+   "team2": "Athletic Club",
+   "score": {
+    "ft": [
+     1,
+     1
+    ]
+   },
+   "time": "15:15"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "Real Sociedad de Fútbol",
+   "team2": "Getafe CF",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   },
+   "time": "17:30"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "Real Madrid CF",
+   "team2": "CA Osasuna",
+   "score": {
+    "ft": [
+     5,
+     0
+    ]
+   },
+   "time": "20:00"
+  },
+  {
+   "date": "2026-12-14",
+   "team1": "RCD Espanyol de Barcelona",
+   "team2": "RC Celta de Vigo",
+   "score": {
+    "ft": [
+     1,
      1
     ]
    },

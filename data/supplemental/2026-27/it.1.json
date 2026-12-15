@@ -1,7 +1,7 @@
 {
  "name": "Italian Serie A 2026/27",
  "source": "football-data.co.uk (https://www.football-data.co.uk/mmz4281/2627/I1.csv), results only; club names mapped to OpenFootball names",
- "retrieved": "2026-12-14",
+ "retrieved": "2026-12-15",
  "unmapped_clubs": [],
  "left_out_disputed": [],
  "matches": [
@@ -1681,6 +1681,126 @@
     "ft": [
      3,
      1
+    ]
+   },
+   "time": "19:45"
+  },
+  {
+   "date": "2026-12-11",
+   "team1": "Udinese Calcio",
+   "team2": "Frosinone Calcio",
+   "score": {
+    "ft": [
+     2,
+     3
+    ]
+   },
+   "time": "19:45"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Cagliari Calcio",
+   "team2": "Venezia FC",
+   "score": {
+    "ft": [
+     0,
+     0
+    ]
+   },
+   "time": "14:00"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "US Lecce",
+   "team2": "US Sassuolo Calcio",
+   "score": {
+    "ft": [
+     0,
+     1
+    ]
+   },
+   "time": "17:00"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Como 1907",
+   "team2": "Bologna FC 1909",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   },
+   "time": "19:45"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "SS Lazio",
+   "team2": "AS Roma",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   },
+   "time": "11:30"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "FC Internazionale Milano",
+   "team2": "Torino FC",
+   "score": {
+    "ft": [
+     3,
+     3
+    ]
+   },
+   "time": "14:00"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "Parma Calcio 1913",
+   "team2": "ACF Fiorentina",
+   "score": {
+    "ft": [
+     1,
+     0
+    ]
+   },
+   "time": "17:00"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "SSC Napoli",
+   "team2": "AC Milan",
+   "score": {
+    "ft": [
+     1,
+     1
+    ]
+   },
+   "time": "19:45"
+  },
+  {
+   "date": "2026-12-14",
+   "team1": "Atalanta BC",
+   "team2": "Genoa CFC",
+   "score": {
+    "ft": [
+     3,
+     0
+    ]
+   },
+   "time": "17:30"
+  },
+  {
+   "date": "2026-12-14",
+   "team1": "Juventus FC",
+   "team2": "AC Monza",
+   "score": {
+    "ft": [
+     1,
+     2
     ]
    },
    "time": "19:45"

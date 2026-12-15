@@ -1,7 +1,7 @@
 {
  "name": "English Premier League 2026/27",
  "source": "football-data.co.uk (https://www.football-data.co.uk/mmz4281/2627/E0.csv), results only; club names mapped to OpenFootball names",
- "retrieved": "2026-12-14",
+ "retrieved": "2026-12-15",
  "unmapped_clubs": [],
  "left_out_disputed": [],
  "matches": [
@@ -1684,6 +1684,126 @@
     ]
    },
    "time": "16:30"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Fulham FC",
+   "team2": "Brentford FC",
+   "score": {
+    "ft": [
+     0,
+     2
+    ]
+   },
+   "time": "15:00"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Ipswich Town FC",
+   "team2": "Newcastle United FC",
+   "score": {
+    "ft": [
+     0,
+     3
+    ]
+   },
+   "time": "15:00"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Liverpool FC",
+   "team2": "Leeds United FC",
+   "score": {
+    "ft": [
+     0,
+     0
+    ]
+   },
+   "time": "15:00"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Manchester City FC",
+   "team2": "Chelsea FC",
+   "score": {
+    "ft": [
+     3,
+     3
+    ]
+   },
+   "time": "17:30"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "Arsenal FC",
+   "team2": "AFC Bournemouth",
+   "score": {
+    "ft": [
+     4,
+     1
+    ]
+   },
+   "time": "14:00"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Everton FC",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   },
+   "time": "14:00"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "Sunderland AFC",
+   "team2": "Nottingham Forest FC",
+   "score": {
+    "ft": [
+     2,
+     2
+    ]
+   },
+   "time": "14:00"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "Coventry City FC",
+   "team2": "Aston Villa FC",
+   "score": {
+    "ft": [
+     0,
+     6
+    ]
+   },
+   "time": "16:30"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "Crystal Palace FC",
+   "team2": "Manchester United FC",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   },
+   "time": "19:00"
+  },
+  {
+   "date": "2026-12-14",
+   "team1": "Hull City AFC",
+   "team2": "Tottenham Hotspur FC",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   },
+   "time": "20:00"
   }
  ]
 }

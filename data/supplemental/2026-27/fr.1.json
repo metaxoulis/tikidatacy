@@ -1,7 +1,7 @@
 {
  "name": "French Ligue 1 2026/27",
  "source": "football-data.co.uk (https://www.football-data.co.uk/mmz4281/2627/F1.csv), results only; club names mapped to OpenFootball names",
- "retrieved": "2026-12-14",
+ "retrieved": "2026-12-15",
  "unmapped_clubs": [],
  "left_out_disputed": [],
  "matches": [
@@ -1405,6 +1405,114 @@
     "ft": [
      1,
      0
+    ]
+   },
+   "time": "19:45"
+  },
+  {
+   "date": "2026-12-11",
+   "team1": "AJ Auxerre",
+   "team2": "Toulouse FC",
+   "score": {
+    "ft": [
+     1,
+     1
+    ]
+   },
+   "time": "19:45"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Paris Saint-Germain FC",
+   "team2": "Paris FC",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   },
+   "time": "16:15"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Angers SCO",
+   "team2": "RC Strasbourg Alsace",
+   "score": {
+    "ft": [
+     1,
+     0
+    ]
+   },
+   "time": "19:45"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Le Havre AC",
+   "team2": "Le Mans FC",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   },
+   "time": "19:45"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "OGC Nice",
+   "team2": "Racing Club de Lens",
+   "score": {
+    "ft": [
+     1,
+     2
+    ]
+   },
+   "time": "19:45"
+  },
+  {
+   "date": "2026-12-12",
+   "team1": "Stade Brestois 29",
+   "team2": "ES Troyes AC",
+   "score": {
+    "ft": [
+     0,
+     1
+    ]
+   },
+   "time": "19:45"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "FC Lorient",
+   "team2": "Lille OSC",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   },
+   "time": "14:00"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "Stade Rennais FC 1901",
+   "team2": "AS Monaco FC",
+   "score": {
+    "ft": [
+     4,
+     2
+    ]
+   },
+   "time": "16:15"
+  },
+  {
+   "date": "2026-12-13",
+   "team1": "Olympique Lyonnais",
+   "team2": "Olympique de Marseille",
+   "score": {
+    "ft": [
+     1,
+     2
     ]
    },
    "time": "19:45"
