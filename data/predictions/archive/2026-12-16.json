@@ -1,6 +1,6 @@
 {
  "candidate_status": "BLOCKED",
- "count": 157,
+ "count": 156,
  "europe": {
   "holdout_2026_27": {
    "baseline": {
@@ -82,24 +82,6 @@
   "prior": 4.0
  },
  "predictions": [
-  {
-   "away": "AEK Athen",
-   "btts": 0.468,
-   "date": "2026-12-16",
-   "home": "Atromitos",
-   "league": "greece",
-   "over25": 0.4491,
-   "p1": 0.2109,
-   "p2": 0.537,
-   "px": 0.252,
-   "samples": {
-    "away_away": 37,
-    "home_at_home": 39,
-    "league": 564
-   },
-   "xg_away": 1.584,
-   "xg_home": 0.889
-  },
   {
    "away": "Apollon Limassol FC",
    "btts": 0.5335,
@@ -768,75 +750,75 @@
   },
   {
    "away": "AEK Athen",
-   "btts": 0.4552,
+   "btts": 0.4469,
    "date": "2026-12-20",
    "home": "Aris Saloniki",
    "league": "greece",
-   "over25": 0.43,
-   "p1": 0.2142,
-   "p2": 0.5275,
-   "px": 0.2583,
+   "over25": 0.4323,
+   "p1": 0.1959,
+   "p2": 0.5518,
+   "px": 0.2523,
    "samples": {
-    "away_away": 37,
+    "away_away": 38,
     "home_at_home": 38,
-    "league": 568
+    "league": 569
    },
-   "xg_away": 1.529,
-   "xg_home": 0.87
+   "xg_away": 1.58,
+   "xg_home": 0.827
   },
   {
    "away": "Kalamata",
-   "btts": 0.6312,
+   "btts": 0.6323,
    "date": "2026-12-20",
    "home": "OFI Heraklion",
    "league": "greece",
-   "over25": 0.6361,
-   "p1": 0.5168,
-   "p2": 0.2628,
-   "px": 0.2205,
+   "over25": 0.6356,
+   "p1": 0.5109,
+   "p2": 0.2677,
+   "px": 0.2215,
    "samples": {
     "away_away": 6,
     "home_at_home": 39,
-    "league": 568
+    "league": 569
    },
-   "xg_away": 1.334,
-   "xg_home": 1.944
+   "xg_away": 1.346,
+   "xg_home": 1.929
   },
   {
    "away": "Panetolikos",
-   "btts": 0.2995,
+   "btts": 0.301,
    "date": "2026-12-20",
    "home": "Olympiakos Piraeus",
    "league": "greece",
-   "over25": 0.5081,
-   "p1": 0.8049,
-   "p2": 0.0501,
-   "px": 0.145,
+   "over25": 0.505,
+   "p1": 0.8018,
+   "p2": 0.0513,
+   "px": 0.147,
    "samples": {
     "away_away": 43,
     "home_at_home": 38,
-    "league": 568
+    "league": 569
    },
-   "xg_away": 0.405,
-   "xg_home": 2.302
+   "xg_away": 0.408,
+   "xg_home": 2.286
   },
   {
    "away": "Iraklis",
-   "btts": 0.4437,
+   "btts": 0.4455,
    "date": "2026-12-20",
    "home": "Panathinaikos",
    "league": "greece",
-   "over25": 0.622,
-   "p1": 0.7839,
-   "p2": 0.0739,
-   "px": 0.1423,
+   "over25": 0.6198,
+   "p1": 0.7806,
+   "p2": 0.0755,
+   "px": 0.144,
    "samples": {
     "away_away": 8,
     "home_at_home": 39,
-    "league": 568
+    "league": 569
    },
-   "xg_away": 0.656,
-   "xg_home": 2.553
+   "xg_away": 0.661,
+   "xg_home": 2.537
   },
   {
    "away": "Como 1907",
@@ -3018,9 +3000,9 @@
   }
  ],
  "prospective_record": {
-  "accuracy": 0.4286,
-  "correct": 3,
-  "evaluated": 7
+  "accuracy": 0.5,
+  "correct": 4,
+  "evaluated": 8
  },
  "skipped_insufficient_history": []
 }
