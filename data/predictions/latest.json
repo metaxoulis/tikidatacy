@@ -1,6 +1,6 @@
 {
  "candidate_status": "BLOCKED",
- "count": 156,
+ "count": 157,
  "europe": {
   "holdout_2026_27": {
    "baseline": {
@@ -17,26 +17,26 @@
    }
   },
   "league_coefficients": {
-   "aut.1": -0.245,
-   "bel.1": 0.32,
-   "cyp.1": -0.752,
-   "den.1": 0.057,
-   "eng.1": 1.183,
-   "esp.1": 0.713,
-   "fra.1": 0.523,
-   "ger.1": 0.701,
-   "gre.1": -0.305,
-   "isr.1": -0.85,
-   "ita.1": 0.686,
-   "ned.1": 0.111,
-   "nor.1": -0.078,
-   "other": -0.697,
-   "por.1": 0.259,
-   "rou.1": -0.673,
-   "sco.1": -0.431,
-   "sui.1": -0.109,
-   "swe.1": -0.375,
-   "tur.1": -0.038
+   "aut.1": -0.239,
+   "bel.1": 0.307,
+   "cyp.1": -0.753,
+   "den.1": 0.056,
+   "eng.1": 1.165,
+   "esp.1": 0.705,
+   "fra.1": 0.532,
+   "ger.1": 0.696,
+   "gre.1": -0.308,
+   "isr.1": -0.847,
+   "ita.1": 0.693,
+   "ned.1": 0.12,
+   "nor.1": -0.068,
+   "other": -0.698,
+   "por.1": 0.263,
+   "rou.1": -0.675,
+   "sco.1": -0.435,
+   "sui.1": -0.106,
+   "swe.1": -0.376,
+   "tur.1": -0.033
   },
   "model": "Poisson ratings over 18 domestic leagues and UEFA cups with a league coefficient",
   "parameters": {
@@ -59,19 +59,19 @@
    }
   }
  },
- "generated_for": "2026-12-16",
+ "generated_for": "2026-12-17",
  "holdout_2026_27": {
   "baseline": {
-   "accuracy": 0.4484,
+   "accuracy": 0.4488,
    "brier": 0.6452,
-   "log_loss": 1.0657,
-   "n": 765
+   "log_loss": 1.0658,
+   "n": 771
   },
   "model": {
-   "accuracy": 0.5542,
-   "brier": 0.5711,
-   "log_loss": 0.9633,
-   "n": 765
+   "accuracy": 0.5538,
+   "brier": 0.5713,
+   "log_loss": 0.9638,
+   "n": 771
   }
  },
  "horizon_days": 21,
@@ -2567,340 +2567,358 @@
    "xg_home": 0.603
   },
   {
+   "away": "Newcastle United FC",
+   "btts": 0.6283,
+   "date": "2027-01-07",
+   "home": "Manchester United FC",
+   "league": "epl",
+   "over25": 0.6092,
+   "p1": 0.3952,
+   "p2": 0.3685,
+   "px": 0.2363,
+   "samples": {
+    "away_away": 45,
+    "home_at_home": 45,
+    "league": 910
+   },
+   "xg_away": 1.543,
+   "xg_home": 1.605
+  },
+  {
    "away": "Mjällby AIF",
-   "btts": 0.4098,
+   "btts": 0.4094,
    "date": "2026-12-17",
    "home": "Atalanta",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "swe.1",
-    "away_coef": -0.375,
+    "away_coef": -0.376,
     "home": "ita.1",
-    "home_coef": 0.686
+    "home_coef": 0.693
    },
-   "over25": 0.6351,
-   "p1": 0.819,
-   "p2": 0.0565,
-   "px": 0.1245,
+   "over25": 0.6367,
+   "p1": 0.8204,
+   "p2": 0.056,
+   "px": 0.1236,
    "samples": {
     "away_games": 88,
     "home_games": 119
    },
-   "xg_away": 0.579,
-   "xg_home": 2.694
+   "xg_away": 0.578,
+   "xg_home": 2.703
   },
   {
    "away": "FC Thun",
-   "btts": 0.6804,
+   "btts": 0.6759,
    "date": "2026-12-17",
    "home": "CSKA Sofia",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "sui.1",
-    "away_coef": -0.109,
+    "away_coef": -0.106,
     "home": "other",
-    "home_coef": -0.697
+    "home_coef": -0.698
    },
-   "over25": 0.6767,
-   "p1": 0.3716,
-   "p2": 0.4053,
-   "px": 0.2231,
+   "over25": 0.6709,
+   "p1": 0.3697,
+   "p2": 0.4061,
+   "px": 0.2242,
    "samples": {
-    "away_games": 64,
+    "away_games": 65,
     "home_games": 12
    },
-   "xg_away": 1.784,
-   "xg_home": 1.702
+   "xg_away": 1.772,
+   "xg_home": 1.684
   },
   {
    "away": "Getafe",
-   "btts": 0.437,
+   "btts": 0.4275,
    "date": "2026-12-17",
    "home": "Ajax Amsterdam",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "esp.1",
-    "away_coef": 0.713,
+    "away_coef": 0.705,
     "home": "ned.1",
-    "home_coef": 0.111
+    "home_coef": 0.12
    },
-   "over25": 0.4185,
-   "p1": 0.5466,
-   "p2": 0.1969,
-   "px": 0.2566,
+   "over25": 0.4122,
+   "p1": 0.5549,
+   "p2": 0.1891,
+   "px": 0.2559,
    "samples": {
-    "away_games": 98,
-    "home_games": 119
+    "away_games": 99,
+    "home_games": 120
    },
-   "xg_away": 0.811,
-   "xg_home": 1.544
+   "xg_away": 0.783,
+   "xg_home": 1.548
   },
   {
    "away": "Kairat Almaty",
-   "btts": 0.3915,
+   "btts": 0.3907,
    "date": "2026-12-17",
    "home": "FC Twente",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "other",
-    "away_coef": -0.697,
+    "away_coef": -0.698,
     "home": "ned.1",
-    "home_coef": 0.111
+    "home_coef": 0.12
    },
-   "over25": 0.5724,
-   "p1": 0.7854,
-   "p2": 0.0675,
-   "px": 0.147,
+   "over25": 0.5736,
+   "p1": 0.787,
+   "p2": 0.0668,
+   "px": 0.1462,
    "samples": {
     "away_games": 26,
     "home_games": 105
    },
-   "xg_away": 0.562,
-   "xg_home": 2.419
+   "xg_away": 0.56,
+   "xg_home": 2.426
   },
   {
    "away": "Lincoln Red Imps",
-   "btts": 0.3868,
+   "btts": 0.3943,
    "date": "2026-12-17",
    "home": "AS Monaco",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "other",
-    "away_coef": -0.697,
+    "away_coef": -0.698,
     "home": "fra.1",
-    "home_coef": 0.523
+    "home_coef": 0.532
    },
-   "over25": 0.8265,
-   "p1": 0.9363,
-   "p2": 0.0163,
-   "px": 0.0473,
+   "over25": 0.828,
+   "p1": 0.935,
+   "p2": 0.017,
+   "px": 0.0481,
    "samples": {
     "away_games": 32,
-    "home_games": 108
+    "home_games": 109
    },
-   "xg_away": 0.501,
+   "xg_away": 0.514,
    "xg_home": 4.0
   },
   {
    "away": "SC Freiburg",
-   "btts": 0.4303,
+   "btts": 0.4312,
    "date": "2026-12-17",
    "home": "Kauno Zalgiris",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "ger.1",
-    "away_coef": 0.701,
+    "away_coef": 0.696,
     "home": "other",
-    "home_coef": -0.697
+    "home_coef": -0.698
    },
-   "over25": 0.658,
-   "p1": 0.0573,
-   "p2": 0.8217,
-   "px": 0.121,
+   "over25": 0.6726,
+   "p1": 0.0537,
+   "p2": 0.8315,
+   "px": 0.1148,
    "samples": {
-    "away_games": 102,
+    "away_games": 103,
     "home_games": 19
    },
-   "xg_away": 2.774,
-   "xg_home": 0.614
+   "xg_away": 2.853,
+   "xg_home": 0.612
   },
   {
    "away": "AGF",
-   "btts": 0.6059,
+   "btts": 0.6061,
    "date": "2026-12-17",
    "home": "Inter D'Escaldes",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "den.1",
-    "away_coef": 0.057,
+    "away_coef": 0.056,
     "home": "other",
-    "home_coef": -0.697
+    "home_coef": -0.698
    },
-   "over25": 0.6604,
-   "p1": 0.1759,
-   "p2": 0.6325,
-   "px": 0.1916,
+   "over25": 0.6611,
+   "p1": 0.1754,
+   "p2": 0.6333,
+   "px": 0.1913,
    "samples": {
     "away_games": 91,
     "home_games": 18
    },
-   "xg_away": 2.276,
+   "xg_away": 2.28,
    "xg_home": 1.124
   },
   {
    "away": "Riga FC",
-   "btts": 0.5462,
+   "btts": 0.5455,
    "date": "2026-12-17",
    "home": "Borac Banja Luka",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "other",
-    "away_coef": -0.697,
+    "away_coef": -0.698,
     "home": "other",
-    "home_coef": -0.697
+    "home_coef": -0.698
    },
-   "over25": 0.5663,
-   "p1": 0.5882,
-   "p2": 0.1939,
-   "px": 0.2179,
+   "over25": 0.5661,
+   "p1": 0.5891,
+   "p2": 0.1931,
+   "px": 0.2177,
    "samples": {
     "away_games": 20,
     "home_games": 28
    },
-   "xg_away": 1.017,
-   "xg_home": 1.937
+   "xg_away": 1.014,
+   "xg_home": 1.938
   },
   {
    "away": "Heart of Midlothian",
-   "btts": 0.5356,
+   "btts": 0.535,
    "date": "2026-12-17",
    "home": "Pafos",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "sco.1",
-    "away_coef": -0.431,
+    "away_coef": -0.435,
     "home": "cyp.1",
-    "home_coef": -0.752
+    "home_coef": -0.753
    },
-   "over25": 0.4957,
-   "p1": 0.4327,
-   "p2": 0.3094,
-   "px": 0.2579,
+   "over25": 0.4935,
+   "p1": 0.4248,
+   "p2": 0.3162,
+   "px": 0.259,
    "samples": {
-    "away_games": 110,
+    "away_games": 111,
     "home_games": 124
    },
-   "xg_away": 1.195,
-   "xg_home": 1.462
+   "xg_away": 1.207,
+   "xg_home": 1.441
   },
   {
    "away": "Trabzonspor",
-   "btts": 0.5115,
+   "btts": 0.5165,
    "date": "2026-12-17",
    "home": "Red Star Belgrade",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "tur.1",
-    "away_coef": -0.038,
+    "away_coef": -0.033,
     "home": "other",
-    "home_coef": -0.697
+    "home_coef": -0.698
    },
-   "over25": 0.4596,
-   "p1": 0.3788,
-   "p2": 0.3521,
-   "px": 0.2691,
+   "over25": 0.4661,
+   "p1": 0.3852,
+   "p2": 0.3474,
+   "px": 0.2674,
    "samples": {
-    "away_games": 96,
+    "away_games": 97,
     "home_games": 35
    },
-   "xg_away": 1.228,
-   "xg_home": 1.285
+   "xg_away": 1.229,
+   "xg_home": 1.309
   },
   {
    "away": "Egnatia",
-   "btts": 0.4666,
+   "btts": 0.465,
    "date": "2026-12-17",
    "home": "Braga",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "other",
-    "away_coef": -0.697,
+    "away_coef": -0.698,
     "home": "por.1",
-    "home_coef": 0.259
+    "home_coef": 0.263
    },
-   "over25": 0.5839,
-   "p1": 0.7275,
-   "p2": 0.1019,
-   "px": 0.1706,
+   "over25": 0.5833,
+   "p1": 0.7287,
+   "p2": 0.1011,
+   "px": 0.1702,
    "samples": {
     "away_games": 19,
     "home_games": 125
    },
-   "xg_away": 0.731,
-   "xg_home": 2.301
+   "xg_away": 0.727,
+   "xg_home": 2.302
   },
   {
    "away": "KuPS Kuopio",
-   "btts": 0.3591,
+   "btts": 0.3588,
    "date": "2026-12-17",
    "home": "FC Nordsjælland",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "other",
-    "away_coef": -0.697,
+    "away_coef": -0.698,
     "home": "den.1",
-    "home_coef": 0.057
+    "home_coef": 0.056
    },
-   "over25": 0.4916,
+   "over25": 0.4913,
    "p1": 0.7455,
    "p2": 0.079,
-   "px": 0.1754,
+   "px": 0.1755,
    "samples": {
     "away_games": 32,
     "home_games": 92
    },
-   "xg_away": 0.525,
-   "xg_home": 2.115
+   "xg_away": 0.524,
+   "xg_home": 2.114
   },
   {
    "away": "SK Brann",
-   "btts": 0.5365,
+   "btts": 0.5343,
    "date": "2026-12-17",
    "home": "KAA Gent",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "nor.1",
-    "away_coef": -0.078,
+    "away_coef": -0.068,
     "home": "bel.1",
-    "home_coef": 0.32
+    "home_coef": 0.307
    },
-   "over25": 0.516,
-   "p1": 0.5032,
-   "p2": 0.252,
-   "px": 0.2448,
+   "over25": 0.5155,
+   "p1": 0.5091,
+   "p2": 0.247,
+   "px": 0.2439,
    "samples": {
-    "away_games": 107,
-    "home_games": 116
+    "away_games": 108,
+    "home_games": 117
    },
-   "xg_away": 1.092,
-   "xg_home": 1.647
+   "xg_away": 1.079,
+   "xg_home": 1.659
   },
   {
    "away": "Brighton & Hove Albion",
-   "btts": 0.4517,
+   "btts": 0.4538,
    "date": "2026-12-17",
    "home": "Panathinaikos",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "eng.1",
-    "away_coef": 1.183,
+    "away_coef": 1.165,
     "home": "gre.1",
-    "home_coef": -0.305
+    "home_coef": -0.308
    },
-   "over25": 0.4993,
-   "p1": 0.1396,
-   "p2": 0.6487,
-   "px": 0.2117,
+   "over25": 0.4958,
+   "p1": 0.1442,
+   "p2": 0.641,
+   "px": 0.2148,
    "samples": {
-    "away_games": 97,
-    "home_games": 117
+    "away_games": 98,
+    "home_games": 118
    },
-   "xg_away": 1.917,
-   "xg_home": 0.754
+   "xg_away": 1.893,
+   "xg_home": 0.764
   },
   {
    "away": "Hajduk Split",
@@ -2911,91 +2929,91 @@
    "league": "uecl",
    "league_factor": {
     "away": "other",
-    "away_coef": -0.697,
+    "away_coef": -0.698,
     "home": "den.1",
-    "home_coef": 0.057
+    "home_coef": 0.056
    },
-   "over25": 0.5883,
-   "p1": 0.7129,
-   "p2": 0.1115,
-   "px": 0.1756,
+   "over25": 0.5887,
+   "p1": 0.7134,
+   "p2": 0.1112,
+   "px": 0.1754,
    "samples": {
     "away_games": 17,
     "home_games": 122
    },
    "xg_away": 0.775,
-   "xg_home": 2.276
+   "xg_home": 2.279
   },
   {
    "away": "Sint-Truidense",
-   "btts": 0.6152,
+   "btts": 0.6164,
    "date": "2026-12-17",
    "home": "FC Lugano",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "bel.1",
-    "away_coef": 0.32,
+    "away_coef": 0.307,
     "home": "sui.1",
-    "home_coef": -0.109
+    "home_coef": -0.106
    },
-   "over25": 0.5919,
-   "p1": 0.3801,
-   "p2": 0.38,
-   "px": 0.2399,
+   "over25": 0.5936,
+   "p1": 0.3857,
+   "p2": 0.3748,
+   "px": 0.2396,
    "samples": {
-    "away_games": 96,
-    "home_games": 118
+    "away_games": 97,
+    "home_games": 119
    },
-   "xg_away": 1.534,
-   "xg_home": 1.534
+   "xg_away": 1.525,
+   "xg_home": 1.55
   },
   {
    "away": "Iberia 1999",
-   "btts": 0.334,
+   "btts": 0.3333,
    "date": "2026-12-17",
    "home": "Jablonec",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "other",
-    "away_coef": -0.697,
+    "away_coef": -0.698,
     "home": "other",
-    "home_coef": -0.697
+    "home_coef": -0.698
    },
    "over25": 0.3718,
-   "p1": 0.6467,
-   "p2": 0.1167,
-   "px": 0.2366,
+   "p1": 0.6477,
+   "p2": 0.1161,
+   "px": 0.2363,
    "samples": {
     "away_games": 19,
     "home_games": 10
    },
-   "xg_away": 0.534,
-   "xg_home": 1.645
+   "xg_away": 0.532,
+   "xg_home": 1.647
   },
   {
    "away": "F.C. København",
-   "btts": 0.5578,
+   "btts": 0.5579,
    "date": "2026-12-17",
    "home": "Universitatea Craiova",
    "kickoff": "2026-12-17T20:00Z",
    "league": "uecl",
    "league_factor": {
     "away": "den.1",
-    "away_coef": 0.057,
+    "away_coef": 0.056,
     "home": "rou.1",
-    "home_coef": -0.673
+    "home_coef": -0.675
    },
    "over25": 0.5189,
-   "p1": 0.3485,
+   "p1": 0.3484,
    "p2": 0.3966,
    "px": 0.255,
    "samples": {
     "away_games": 120,
     "home_games": 124
    },
-   "xg_away": 1.428,
+   "xg_away": 1.429,
    "xg_home": 1.323
   }
  ],
