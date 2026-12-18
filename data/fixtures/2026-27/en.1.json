@@ -85,62 +85,82 @@
   {
    "round": "2026-27",
    "date": "2026-12-19",
-   "team1": "AFC Bournemouth",
-   "team2": "Coventry City FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2026-12-19",
-   "team1": "Arsenal FC",
-   "team2": "Manchester United FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2026-12-19",
    "team1": "Brentford FC",
-   "team2": "Newcastle United FC"
+   "team2": "Newcastle United FC",
+   "time": "12:30",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2026-12-19",
-   "team1": "Brighton & Hove Albion FC",
-   "team2": "Ipswich Town FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2026-12-19",
-   "team1": "Chelsea FC",
-   "team2": "Aston Villa FC"
+   "team1": "AFC Bournemouth",
+   "team2": "Coventry City FC",
+   "time": "15:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2026-12-19",
    "team1": "Leeds United FC",
-   "team2": "Fulham FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2026-12-19",
-   "team1": "Liverpool FC",
-   "team2": "Tottenham Hotspur FC"
+   "team2": "Fulham FC",
+   "time": "15:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2026-12-19",
    "team1": "Manchester City FC",
-   "team2": "Hull City AFC"
+   "team2": "Hull City AFC",
+   "time": "15:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2026-12-19",
+   "team1": "Liverpool FC",
+   "team2": "Tottenham Hotspur FC",
+   "time": "17:30",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-20",
+   "team1": "Brighton & Hove Albion FC",
+   "team2": "Ipswich Town FC",
+   "time": "14:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-20",
    "team1": "Nottingham Forest FC",
-   "team2": "Everton FC"
+   "team2": "Everton FC",
+   "time": "14:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "team1": "Sunderland AFC",
-   "team2": "Crystal Palace FC"
+   "team2": "Crystal Palace FC",
+   "time": "14:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-20",
+   "team1": "Arsenal FC",
+   "team2": "Manchester United FC",
+   "time": "16:30",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-21",
+   "team1": "Chelsea FC",
+   "team2": "Aston Villa FC",
+   "time": "20:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",

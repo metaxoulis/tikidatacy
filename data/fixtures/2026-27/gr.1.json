@@ -93,12 +93,6 @@
   {
    "round": "Super League 2026-27",
    "date": "2026-12-20",
-   "team1": "Aris Saloniki",
-   "team2": "AEK Athen"
-  },
-  {
-   "round": "Super League 2026-27",
-   "date": "2026-12-20",
    "time": "15:00",
    "timezone": "UTC",
    "team1": "Olympiakos Piraeus",
@@ -107,7 +101,7 @@
   {
    "round": "Super League 2026-27",
    "date": "2026-12-20",
-   "time": "17:00",
+   "time": "15:30",
    "timezone": "UTC",
    "team1": "Panathinaikos",
    "team2": "Iraklis"
@@ -115,10 +109,18 @@
   {
    "round": "Super League 2026-27",
    "date": "2026-12-20",
-   "time": "17:30",
+   "time": "16:30",
    "timezone": "UTC",
    "team1": "OFI Heraklion",
    "team2": "Kalamata"
+  },
+  {
+   "round": "Super League 2026-27",
+   "date": "2026-12-20",
+   "team1": "Aris Saloniki",
+   "team2": "AEK Athen",
+   "time": "17:30",
+   "timezone": "UTC"
   },
   {
    "round": "Super League 2026-27",

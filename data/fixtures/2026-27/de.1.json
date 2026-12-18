@@ -68,57 +68,75 @@
   },
   {
    "round": "2026-27",
-   "date": "2026-12-19",
-   "team1": "1. FC Union Berlin",
-   "team2": "TSG 1899 Hoffenheim"
+   "date": "2026-12-18",
+   "team1": "FC Bayern München",
+   "team2": "SV Werder Bremen",
+   "time": "19:30",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2026-12-19",
    "team1": "1. FSV Mainz 05",
-   "team2": "1. FC Köln"
+   "team2": "1. FC Köln",
+   "time": "14:30",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2026-12-19",
    "team1": "Bayer 04 Leverkusen",
-   "team2": "Eintracht Frankfurt"
+   "team2": "Eintracht Frankfurt",
+   "time": "14:30",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2026-12-19",
    "team1": "FC Augsburg",
-   "team2": "SC Paderborn 07"
-  },
-  {
-   "round": "2026-27",
-   "date": "2026-12-19",
-   "team1": "FC Bayern München",
-   "team2": "SV Werder Bremen"
-  },
-  {
-   "round": "2026-27",
-   "date": "2026-12-19",
-   "team1": "FC Schalke 04",
-   "team2": "Borussia Mönchengladbach"
-  },
-  {
-   "round": "2026-27",
-   "date": "2026-12-19",
-   "team1": "RB Leipzig",
-   "team2": "Borussia Dortmund"
-  },
-  {
-   "round": "2026-27",
-   "date": "2026-12-19",
-   "team1": "SC Freiburg",
-   "team2": "VfB Stuttgart"
+   "team2": "SC Paderborn 07",
+   "time": "14:30",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2026-12-19",
    "team1": "SV 07 Elversberg",
-   "team2": "Hamburger SV"
+   "team2": "Hamburger SV",
+   "time": "14:30",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-19",
+   "team1": "RB Leipzig",
+   "team2": "Borussia Dortmund",
+   "time": "17:30",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-20",
+   "team1": "SC Freiburg",
+   "team2": "VfB Stuttgart",
+   "time": "14:30",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-20",
+   "team1": "1. FC Union Berlin",
+   "team2": "TSG 1899 Hoffenheim",
+   "time": "16:30",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2026-12-20",
+   "team1": "FC Schalke 04",
+   "team2": "Borussia Mönchengladbach",
+   "time": "18:30",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
