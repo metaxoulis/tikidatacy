@@ -1276,6 +1276,32 @@
      2
     ]
    }
+  },
+  {
+   "date": "2026-12-19",
+   "time": "15:00",
+   "timezone": "UTC",
+   "team1": "Karmiotissa Polemidion",
+   "team2": "PAC Omonia 29M",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "time": "17:00",
+   "timezone": "UTC",
+   "team1": "Anorthosis Famagusta FC",
+   "team2": "Apollon Limassol FC",
+   "score": {
+    "ft": [
+     1,
+     2
+    ]
+   }
   }
  ]
 }

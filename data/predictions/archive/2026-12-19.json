@@ -1,6 +1,6 @@
 {
  "candidate_status": "BLOCKED",
- "count": 156,
+ "count": 154,
  "europe": {
   "holdout_2026_27": {
    "baseline": {
@@ -61,42 +61,6 @@
   "prior": 4.0
  },
  "predictions": [
-  {
-   "away": "Apollon Limassol FC",
-   "btts": 0.5335,
-   "date": "2026-12-19",
-   "home": "Anorthosis Famagusta FC",
-   "league": "cyprus",
-   "over25": 0.4892,
-   "p1": 0.332,
-   "p2": 0.4069,
-   "px": 0.2611,
-   "samples": {
-    "away_away": 43,
-    "home_at_home": 41,
-    "league": 578
-   },
-   "xg_away": 1.396,
-   "xg_home": 1.235
-  },
-  {
-   "away": "PAC Omonia 29M",
-   "btts": 0.5625,
-   "date": "2026-12-19",
-   "home": "Karmiotissa Polemidion",
-   "league": "cyprus",
-   "over25": 0.5398,
-   "p1": 0.2776,
-   "p2": 0.4787,
-   "px": 0.2437,
-   "samples": {
-    "away_away": 24,
-    "home_at_home": 24,
-    "league": 578
-   },
-   "xg_away": 1.644,
-   "xg_home": 1.195
-  },
   {
    "away": "1. FC Köln",
    "btts": 0.6311,
@@ -1341,57 +1305,57 @@
   },
   {
    "away": "Anorthosis Famagusta FC",
-   "btts": 0.5045,
+   "btts": 0.5052,
    "date": "2027-01-02",
    "home": "APOEL Nicosia",
    "league": "cyprus",
-   "over25": 0.4951,
-   "p1": 0.5445,
-   "p2": 0.2145,
-   "px": 0.241,
+   "over25": 0.5016,
+   "p1": 0.556,
+   "p2": 0.2068,
+   "px": 0.2372,
    "samples": {
     "away_away": 39,
     "home_at_home": 43,
-    "league": 578
+    "league": 580
    },
-   "xg_away": 0.964,
-   "xg_home": 1.69
+   "xg_away": 0.953,
+   "xg_home": 1.727
   },
   {
    "away": "AEL Limassol",
-   "btts": 0.5965,
+   "btts": 0.5968,
    "date": "2027-01-02",
    "home": "Nea Salamis",
    "league": "cyprus",
-   "over25": 0.5702,
-   "p1": 0.4183,
-   "p2": 0.3384,
-   "px": 0.2433,
+   "over25": 0.5706,
+   "p1": 0.4191,
+   "p2": 0.3377,
+   "px": 0.2432,
    "samples": {
     "away_away": 40,
     "home_at_home": 23,
-    "league": 578
+    "league": 580
    },
-   "xg_away": 1.395,
-   "xg_home": 1.576
+   "xg_away": 1.394,
+   "xg_home": 1.579
   },
   {
    "away": "AEK Larnaca",
-   "btts": 0.4754,
+   "btts": 0.4756,
    "date": "2027-01-02",
    "home": "Pafos FC",
    "league": "cyprus",
-   "over25": 0.4202,
-   "p1": 0.4224,
-   "p2": 0.3011,
-   "px": 0.2766,
+   "over25": 0.4206,
+   "p1": 0.4231,
+   "p2": 0.3005,
+   "px": 0.2764,
    "samples": {
     "away_away": 43,
     "home_at_home": 43,
-    "league": 578
+    "league": 580
    },
    "xg_away": 1.056,
-   "xg_home": 1.305
+   "xg_home": 1.307
   },
   {
    "away": "Aston Villa FC",
@@ -1665,57 +1629,57 @@
   },
   {
    "away": "Omonia Nicosia FC",
-   "btts": 0.5226,
+   "btts": 0.5248,
    "date": "2027-01-03",
    "home": "Apollon Limassol FC",
    "league": "cyprus",
-   "over25": 0.5098,
-   "p1": 0.229,
-   "p2": 0.5298,
-   "px": 0.2412,
+   "over25": 0.5097,
+   "p1": 0.2344,
+   "p2": 0.5231,
+   "px": 0.2425,
    "samples": {
     "away_away": 43,
     "home_at_home": 43,
-    "league": 578
+    "league": 580
    },
-   "xg_away": 1.69,
-   "xg_home": 1.024
+   "xg_away": 1.676,
+   "xg_home": 1.037
   },
   {
    "away": "Karmiotissa Polemidion",
-   "btts": 0.4637,
+   "btts": 0.476,
    "date": "2027-01-03",
    "home": "Omonia Aradippou",
    "league": "cyprus",
-   "over25": 0.4714,
-   "p1": 0.5879,
-   "p2": 0.1771,
-   "px": 0.235,
+   "over25": 0.4663,
+   "p1": 0.5531,
+   "p2": 0.2021,
+   "px": 0.2448,
    "samples": {
     "away_away": 23,
     "home_at_home": 41,
-    "league": 578
+    "league": 580
    },
-   "xg_away": 0.829,
-   "xg_home": 1.731
+   "xg_away": 0.89,
+   "xg_home": 1.65
   },
   {
    "away": "Olympiakos Nicosia FC",
-   "btts": 0.515,
+   "btts": 0.5022,
    "date": "2027-01-03",
    "home": "PAC Omonia 29M",
    "league": "cyprus",
-   "over25": 0.4636,
-   "p1": 0.3603,
-   "p2": 0.3715,
-   "px": 0.2682,
+   "over25": 0.4481,
+   "p1": 0.3449,
+   "p2": 0.3833,
+   "px": 0.2718,
    "samples": {
     "away_away": 24,
     "home_at_home": 23,
-    "league": 578
+    "league": 580
    },
-   "xg_away": 1.276,
-   "xg_home": 1.253
+   "xg_away": 1.274,
+   "xg_home": 1.194
   },
   {
    "away": "Newcastle United FC",
@@ -2133,21 +2097,21 @@
   },
   {
    "away": "Krasava ENY Ypsonas FC",
-   "btts": 0.4877,
+   "btts": 0.4878,
    "date": "2027-01-04",
    "home": "Aris Limassol",
    "league": "cyprus",
-   "over25": 0.5634,
-   "p1": 0.6799,
-   "p2": 0.1291,
-   "px": 0.1911,
+   "over25": 0.5641,
+   "p1": 0.6807,
+   "p2": 0.1286,
+   "px": 0.1907,
    "samples": {
     "away_away": 23,
     "home_at_home": 43,
-    "league": 578
+    "league": 580
    },
    "xg_away": 0.805,
-   "xg_home": 2.135
+   "xg_home": 2.139
   },
   {
    "away": "Brentford FC",
@@ -2511,129 +2475,129 @@
   },
   {
    "away": "PAC Omonia 29M",
-   "btts": 0.4565,
+   "btts": 0.4408,
    "date": "2027-01-09",
    "home": "AEK Larnaca",
    "league": "cyprus",
-   "over25": 0.6224,
-   "p1": 0.7735,
-   "p2": 0.0797,
-   "px": 0.1468,
+   "over25": 0.6158,
+   "p1": 0.7811,
+   "p2": 0.0747,
+   "px": 0.1442,
    "samples": {
-    "away_away": 24,
+    "away_away": 25,
     "home_at_home": 43,
-    "league": 578
+    "league": 580
    },
-   "xg_away": 0.686,
-   "xg_home": 2.526
+   "xg_away": 0.652,
+   "xg_home": 2.527
   },
   {
    "away": "Pafos FC",
-   "btts": 0.4858,
+   "btts": 0.4862,
    "date": "2027-01-09",
    "home": "AEL Limassol",
    "league": "cyprus",
-   "over25": 0.4598,
-   "p1": 0.2314,
-   "p2": 0.5141,
+   "over25": 0.46,
+   "p1": 0.232,
+   "p2": 0.5135,
    "px": 0.2545,
    "samples": {
     "away_away": 43,
     "home_at_home": 40,
-    "league": 578
+    "league": 580
    },
-   "xg_away": 1.559,
-   "xg_home": 0.955
+   "xg_away": 1.558,
+   "xg_home": 0.957
   },
   {
    "away": "Apollon Limassol FC",
-   "btts": 0.537,
+   "btts": 0.5387,
    "date": "2027-01-09",
    "home": "APOEL Nicosia",
    "league": "cyprus",
-   "over25": 0.5017,
-   "p1": 0.4533,
-   "p2": 0.2921,
-   "px": 0.2546,
+   "over25": 0.5025,
+   "p1": 0.448,
+   "p2": 0.297,
+   "px": 0.255,
    "samples": {
-    "away_away": 43,
+    "away_away": 44,
     "home_at_home": 43,
-    "league": 578
+    "league": 580
    },
-   "xg_away": 1.165,
-   "xg_home": 1.516
+   "xg_away": 1.178,
+   "xg_home": 1.506
   },
   {
    "away": "Nea Salamis",
-   "btts": 0.5954,
+   "btts": 0.5988,
    "date": "2027-01-09",
    "home": "Anorthosis Famagusta FC",
    "league": "cyprus",
-   "over25": 0.5766,
-   "p1": 0.4635,
-   "p2": 0.2981,
-   "px": 0.2384,
+   "over25": 0.5789,
+   "p1": 0.4542,
+   "p2": 0.3069,
+   "px": 0.2389,
    "samples": {
     "away_away": 24,
-    "home_at_home": 41,
-    "league": 578
+    "home_at_home": 42,
+    "league": 580
    },
-   "xg_away": 1.311,
-   "xg_home": 1.688
+   "xg_away": 1.336,
+   "xg_home": 1.673
   },
   {
    "away": "Aris Limassol",
-   "btts": 0.488,
+   "btts": 0.5053,
    "date": "2027-01-09",
    "home": "Karmiotissa Polemidion",
    "league": "cyprus",
-   "over25": 0.6167,
-   "p1": 0.0995,
-   "p2": 0.7383,
-   "px": 0.1621,
+   "over25": 0.6039,
+   "p1": 0.1184,
+   "p2": 0.7052,
+   "px": 0.1764,
    "samples": {
     "away_away": 43,
-    "home_at_home": 24,
-    "league": 578
+    "home_at_home": 25,
+    "league": 580
    },
-   "xg_away": 2.416,
-   "xg_home": 0.767
+   "xg_away": 2.299,
+   "xg_home": 0.825
   },
   {
    "away": "Omonia Nicosia FC",
-   "btts": 0.4369,
+   "btts": 0.4374,
    "date": "2027-01-09",
    "home": "Krasava ENY Ypsonas FC",
    "league": "cyprus",
    "over25": 0.5801,
-   "p1": 0.0862,
-   "p2": 0.7533,
-   "px": 0.1604,
+   "p1": 0.0865,
+   "p2": 0.7529,
+   "px": 0.1606,
    "samples": {
     "away_away": 43,
     "home_at_home": 24,
-    "league": 578
+    "league": 580
    },
-   "xg_away": 2.355,
-   "xg_home": 0.659
+   "xg_away": 2.354,
+   "xg_home": 0.66
   },
   {
    "away": "Omonia Aradippou",
-   "btts": 0.4326,
+   "btts": 0.4328,
    "date": "2027-01-09",
    "home": "Olympiakos Nicosia FC",
    "league": "cyprus",
-   "over25": 0.3735,
-   "p1": 0.4401,
-   "p2": 0.2728,
-   "px": 0.2871,
+   "over25": 0.374,
+   "p1": 0.4409,
+   "p2": 0.2723,
+   "px": 0.2869,
    "samples": {
     "away_away": 39,
     "home_at_home": 23,
-    "league": 578
+    "league": 580
    },
    "xg_away": 0.926,
-   "xg_home": 1.26
+   "xg_home": 1.262
   },
   {
    "away": "SC Freiburg",
@@ -2871,9 +2835,9 @@
   }
  ],
  "prospective_record": {
-  "accuracy": 0.5,
+  "accuracy": 0.4,
   "correct": 4,
-  "evaluated": 8
+  "evaluated": 10
  },
  "skipped_insufficient_history": []
 }
