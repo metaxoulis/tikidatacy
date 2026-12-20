@@ -1302,6 +1302,45 @@
      2
     ]
    }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "13:00",
+   "timezone": "UTC",
+   "team1": "AEK Larnaca",
+   "team2": "Nea Salamis",
+   "score": {
+    "ft": [
+     5,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "15:00",
+   "timezone": "UTC",
+   "team1": "Omonia Nicosia FC",
+   "team2": "Aris Limassol",
+   "score": {
+    "ft": [
+     4,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "17:00",
+   "timezone": "UTC",
+   "team1": "AEL Limassol",
+   "team2": "APOEL Nicosia",
+   "score": {
+    "ft": [
+     4,
+     2
+    ]
+   }
   }
  ]
 }
