@@ -1341,6 +1341,32 @@
      2
     ]
    }
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:00",
+   "timezone": "UTC",
+   "team1": "Krasava ENY Ypsonas FC",
+   "team2": "Omonia Aradippou",
+   "score": {
+    "ft": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:00",
+   "timezone": "UTC",
+   "team1": "Olympiakos Nicosia FC",
+   "team2": "Pafos FC",
+   "score": {
+    "ft": [
+     1,
+     1
+    ]
+   }
   }
  ]
 }
