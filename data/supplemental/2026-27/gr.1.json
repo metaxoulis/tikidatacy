@@ -1,7 +1,7 @@
 {
  "name": "Greek Super League 2026/27",
  "source": "football-data.co.uk (https://www.football-data.co.uk/mmz4281/2627/G1.csv), results only; club names mapped to OpenFootball names",
- "retrieved": "2026-12-21",
+ "retrieved": "2026-12-22",
  "unmapped_clubs": [
   "Iraklis",
   "Kalamata"
@@ -1171,6 +1171,90 @@
     ]
    },
    "time": "17:00"
+  },
+  {
+   "date": "2026-12-19",
+   "team1": "Volos NFC",
+   "team2": "Levadiakos",
+   "score": {
+    "ft": [
+     2,
+     2
+    ]
+   },
+   "time": "15:00"
+  },
+  {
+   "date": "2026-12-19",
+   "team1": "Asteras Tripolis",
+   "team2": "PAOK Saloniki",
+   "score": {
+    "ft": [
+     1,
+     2
+    ]
+   },
+   "time": "17:30"
+  },
+  {
+   "date": "2026-12-19",
+   "team1": "AE Kifisias",
+   "team2": "Atromitos",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   },
+   "time": "18:00"
+  },
+  {
+   "date": "2026-12-20",
+   "team1": "Olympiakos Piraeus",
+   "team2": "Panetolikos",
+   "score": {
+    "ft": [
+     4,
+     0
+    ]
+   },
+   "time": "15:00"
+  },
+  {
+   "date": "2026-12-20",
+   "team1": "Panathinaikos",
+   "team2": "Iraklis",
+   "score": {
+    "ft": [
+     3,
+     1
+    ]
+   },
+   "time": "15:30"
+  },
+  {
+   "date": "2026-12-20",
+   "team1": "OFI Heraklion",
+   "team2": "Kalamata",
+   "score": {
+    "ft": [
+     1,
+     0
+    ]
+   },
+   "time": "16:30"
+  },
+  {
+   "date": "2026-12-20",
+   "team1": "Aris Saloniki",
+   "team2": "AEK Athen",
+   "score": {
+    "ft": [
+     0,
+     0
+    ]
+   },
+   "time": "17:30"
   }
  ]
 }

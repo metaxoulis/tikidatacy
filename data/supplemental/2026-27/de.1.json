@@ -1,7 +1,7 @@
 {
  "name": "Deutsche Bundesliga 2026/27",
  "source": "football-data.co.uk (https://www.football-data.co.uk/mmz4281/2627/D1.csv), results only; club names mapped to OpenFootball names",
- "retrieved": "2026-12-21",
+ "retrieved": "2026-12-22",
  "unmapped_clubs": [],
  "left_out_disputed": [],
  "matches": [
@@ -1405,6 +1405,114 @@
     "ft": [
      0,
      3
+    ]
+   },
+   "time": "18:30"
+  },
+  {
+   "date": "2026-12-18",
+   "team1": "FC Bayern München",
+   "team2": "SV Werder Bremen",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   },
+   "time": "19:30"
+  },
+  {
+   "date": "2026-12-19",
+   "team1": "1. FSV Mainz 05",
+   "team2": "1. FC Köln",
+   "score": {
+    "ft": [
+     2,
+     2
+    ]
+   },
+   "time": "14:30"
+  },
+  {
+   "date": "2026-12-19",
+   "team1": "Bayer 04 Leverkusen",
+   "team2": "Eintracht Frankfurt",
+   "score": {
+    "ft": [
+     4,
+     1
+    ]
+   },
+   "time": "14:30"
+  },
+  {
+   "date": "2026-12-19",
+   "team1": "FC Augsburg",
+   "team2": "SC Paderborn 07",
+   "score": {
+    "ft": [
+     3,
+     2
+    ]
+   },
+   "time": "14:30"
+  },
+  {
+   "date": "2026-12-19",
+   "team1": "SV 07 Elversberg",
+   "team2": "Hamburger SV",
+   "score": {
+    "ft": [
+     1,
+     1
+    ]
+   },
+   "time": "14:30"
+  },
+  {
+   "date": "2026-12-19",
+   "team1": "RB Leipzig",
+   "team2": "Borussia Dortmund",
+   "score": {
+    "ft": [
+     2,
+     0
+    ]
+   },
+   "time": "17:30"
+  },
+  {
+   "date": "2026-12-20",
+   "team1": "SC Freiburg",
+   "team2": "VfB Stuttgart",
+   "score": {
+    "ft": [
+     2,
+     1
+    ]
+   },
+   "time": "14:30"
+  },
+  {
+   "date": "2026-12-20",
+   "team1": "1. FC Union Berlin",
+   "team2": "TSG 1899 Hoffenheim",
+   "score": {
+    "ft": [
+     1,
+     5
+    ]
+   },
+   "time": "16:30"
+  },
+  {
+   "date": "2026-12-20",
+   "team1": "FC Schalke 04",
+   "team2": "Borussia Mönchengladbach",
+   "score": {
+    "ft": [
+     2,
+     1
     ]
    },
    "time": "18:30"

@@ -123,6 +123,14 @@
    "timezone": "UTC"
   },
   {
+   "round": "2026-27",
+   "team1": "Olympiakos Piraeus",
+   "team2": "AEK Athen",
+   "date": "2026-12-23",
+   "time": "18:00",
+   "timezone": "UTC"
+  },
+  {
    "round": "Super League 2026-27",
    "date": "2027-01-09",
    "time": "15:00",
