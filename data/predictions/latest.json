@@ -1,6 +1,6 @@
 {
  "candidate_status": "BLOCKED",
- "count": 137,
+ "count": 146,
  "europe": {
   "holdout_2026_27": {
    "baseline": {
@@ -38,19 +38,19 @@
    }
   }
  },
- "generated_for": "2026-12-22",
+ "generated_for": "2026-12-23",
  "holdout_2026_27": {
   "baseline": {
-   "accuracy": 0.4486,
-   "brier": 0.6452,
-   "log_loss": 1.0659,
-   "n": 798
+   "accuracy": 0.4538,
+   "brier": 0.6435,
+   "log_loss": 1.0634,
+   "n": 822
   },
   "model": {
-   "accuracy": 0.5551,
-   "brier": 0.5709,
-   "log_loss": 0.9628,
-   "n": 798
+   "accuracy": 0.5596,
+   "brier": 0.5668,
+   "log_loss": 0.957,
+   "n": 822
   }
  },
  "horizon_days": 21,
@@ -2526,6 +2526,168 @@
    },
    "xg_away": 0.778,
    "xg_home": 1.894
+  },
+  {
+   "away": "Borussia Dortmund",
+   "btts": 0.5464,
+   "date": "2027-01-13",
+   "home": "1. FC Köln",
+   "league": "bundesliga",
+   "over25": 0.5203,
+   "p1": 0.2727,
+   "p2": 0.4798,
+   "px": 0.2475,
+   "samples": {
+    "away_away": 41,
+    "home_at_home": 24,
+    "league": 738
+   },
+   "xg_away": 1.607,
+   "xg_home": 1.15
+  },
+  {
+   "away": "SC Paderborn 07",
+   "btts": 0.5894,
+   "date": "2027-01-13",
+   "home": "1. FC Union Berlin",
+   "league": "bundesliga",
+   "over25": 0.5633,
+   "p1": 0.3226,
+   "p2": 0.4337,
+   "px": 0.2437,
+   "samples": {
+    "away_away": 7,
+    "home_at_home": 42,
+    "league": 738
+   },
+   "xg_away": 1.596,
+   "xg_home": 1.345
+  },
+  {
+   "away": "TSG 1899 Hoffenheim",
+   "btts": 0.6843,
+   "date": "2027-01-13",
+   "home": "1. FSV Mainz 05",
+   "league": "bundesliga",
+   "over25": 0.6841,
+   "p1": 0.4362,
+   "p2": 0.3433,
+   "px": 0.2205,
+   "samples": {
+    "away_away": 41,
+    "home_at_home": 42,
+    "league": 738
+   },
+   "xg_away": 1.65,
+   "xg_home": 1.877
+  },
+  {
+   "away": "Borussia Mönchengladbach",
+   "btts": 0.6573,
+   "date": "2027-01-13",
+   "home": "FC Augsburg",
+   "league": "bundesliga",
+   "over25": 0.7012,
+   "p1": 0.6,
+   "p2": 0.2063,
+   "px": 0.1937,
+   "samples": {
+    "away_away": 42,
+    "home_at_home": 42,
+    "league": 738
+   },
+   "xg_away": 1.307,
+   "xg_home": 2.316
+  },
+  {
+   "away": "Bayer 04 Leverkusen",
+   "btts": 0.6624,
+   "date": "2027-01-13",
+   "home": "FC Bayern München",
+   "league": "bundesliga",
+   "over25": 0.746,
+   "p1": 0.6722,
+   "p2": 0.1595,
+   "px": 0.1683,
+   "samples": {
+    "away_away": 41,
+    "home_at_home": 41,
+    "league": 738
+   },
+   "xg_away": 1.248,
+   "xg_home": 2.646
+  },
+  {
+   "away": "SV Werder Bremen",
+   "btts": 0.4803,
+   "date": "2027-01-13",
+   "home": "FC Schalke 04",
+   "league": "bundesliga",
+   "over25": 0.421,
+   "p1": 0.3397,
+   "p2": 0.3816,
+   "px": 0.2787,
+   "samples": {
+    "away_away": 41,
+    "home_at_home": 7,
+    "league": 738
+   },
+   "xg_away": 1.225,
+   "xg_home": 1.139
+  },
+  {
+   "away": "VfB Stuttgart",
+   "btts": 0.7057,
+   "date": "2027-01-13",
+   "home": "RB Leipzig",
+   "league": "bundesliga",
+   "over25": 0.7438,
+   "p1": 0.5691,
+   "p2": 0.2374,
+   "px": 0.1934,
+   "samples": {
+    "away_away": 42,
+    "home_at_home": 41,
+    "league": 738
+   },
+   "xg_away": 1.505,
+   "xg_home": 2.374
+  },
+  {
+   "away": "Hamburger SV",
+   "btts": 0.5165,
+   "date": "2027-01-13",
+   "home": "SC Freiburg",
+   "league": "bundesliga",
+   "over25": 0.5757,
+   "p1": 0.6551,
+   "p2": 0.1474,
+   "px": 0.1975,
+   "samples": {
+    "away_away": 25,
+    "home_at_home": 42,
+    "league": 738
+   },
+   "xg_away": 0.886,
+   "xg_home": 2.109
+  },
+  {
+   "away": "Eintracht Frankfurt",
+   "btts": 0.7439,
+   "date": "2027-01-13",
+   "home": "SV 07 Elversberg",
+   "league": "bundesliga",
+   "over25": 0.7735,
+   "p1": 0.5209,
+   "p2": 0.2829,
+   "px": 0.1963,
+   "samples": {
+    "away_away": 42,
+    "home_at_home": 7,
+    "league": 738
+   },
+   "xg_away": 1.725,
+   "xg_home": 2.355
   }
  ],
  "prospective_record": {
