@@ -1,7 +1,7 @@
 {
  "name": "English Premier League 2026/27",
  "source": "football-data.co.uk (https://www.football-data.co.uk/mmz4281/2627/E0.csv), results only; club names mapped to OpenFootball names",
- "retrieved": "2026-12-23",
+ "retrieved": "2026-12-24",
  "unmapped_clubs": [],
  "left_out_disputed": [],
  "matches": [
