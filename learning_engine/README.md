@@ -116,3 +116,17 @@ figures are stored (`data/market/expected.json`), not the odds. Cyprus and the E
 - Six leagues: the 2025/26 gain is beyond chance (95% interval +0.007 to +0.017); the 2026/27 gain is not proven (-0.006 to +0.010).
 - On 2026/27 the top pick was right slightly less often (55.3% against 55.9%), while the probabilities were better.
 - Tried and rejected: shots on target. They helped on 2025/26 but made 2026/27 worse.
+
+## Picks of the day (2026-12-26)
+
+`learning_engine/picks.py` takes, for each category, the outcome with the highest model probability: 1X2 (`std`), over 2.5,
+both teams to score, draw, exact score, and the two and three likeliest 1X2 outcomes together (`double`, `triple`).
+No person chooses. `std`, `over` and `gg` are skipped when nothing is above 50%, and a day with under three matches has none.
+
+- **Locked:** `data/picks/days/<date>.json` is written once, the day before, and never rewritten. Git shows when.
+  If that run was missed, the day's own run may write it, only from matches starting at least 30 minutes later.
+- **Scored in public:** `data/picks/latest.json` has every pick with its result and the totals of each category next to the
+  number the probabilities promised. A match with no 90-minute result within a week is void. The record starts empty;
+  days already played are never added.
+- **Not a way to beat a bookmaker:** see the benchmark above. In a back-test (205 match days, average odds) no category had
+  a return distinguishable from zero except under 2.5, which clearly lost and is therefore not offered.
