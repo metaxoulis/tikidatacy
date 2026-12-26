@@ -11,7 +11,7 @@ from .advanced import evaluate_dc, RHO_RIDGE
 from math import exp
 from .refresh import refresh
 from .forecast import load_fixtures, upcoming, forecast, write_predictions, prospective_record, PREDICTION_DIR
-from . import europe, market, picks
+from . import analysis, europe, market, odds, picks
 
 VERSION = 'learning-engine-v1.0.0'
 CURRENT_SEASON = '2026-27'
@@ -200,7 +200,7 @@ def main() -> int:
             print('refresh: europe failed:',exc)
         try:
             names=json.loads((Path(__file__).resolve().parent.parent/'data'/'names'/'football-data.json').read_text(encoding='utf-8'))['leagues']
-            for line in market.refresh_market(names):
+            for line in market.refresh_market(names)+odds.refresh_odds(names,a.asof):
                 print('refresh:',line)
         except Exception as exc:
             print('refresh: market failed:',exc)
@@ -252,6 +252,9 @@ def main() -> int:
         out['prospective_record']=record
         write_predictions(out,a.predictions)
         for line in picks.run(out['predictions'],games,eu_store,europe.CUPS,base=a.predictions.parent/'picks'):
+            print(line)
+        results=picks.results_by_competition(games,eu_store,europe.CUPS)
+        for line in analysis.write(analysis.build(out['predictions'],games,results,odds.load()),a.asof,a.predictions.parent/'analysis'/'latest.json'):
             print(line)
         print(f"Pre-match forecasts: {out['count']} upcoming fixtures ({len(out['skipped_insufficient_history'])} skipped, too little history)")
     print(f"Candidate: {report['candidate_status']}; {len(report['blockers'])} release blockers")

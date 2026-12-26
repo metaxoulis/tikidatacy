@@ -130,3 +130,12 @@ No person chooses. `std`, `over` and `gg` are skipped when nothing is above 50%,
   days already played are never added.
 - **Not a way to beat a bookmaker:** see the benchmark above. In a back-test (205 match days, average odds) no category had
   a return distinguishable from zero except under 2.5, which clearly lost and is therefore not offered.
+
+## Match analysis and bookmaker odds (2026-12-26)
+
+- `learning_engine/analysis.py` writes `data/analysis/latest.json`: for every coming match the league position, home and away
+  records, last five games, how often the last ten had over 2.5 goals or both teams scoring, and head to head since 2024.
+  The site turns these into sentences. Injuries, suspensions and line-ups are not in the sources, and the site says so.
+- `learning_engine/odds.py` writes `data/odds/latest.json`: Bet365, bwin, the market average and the market's highest price
+  for the coming matches of the top five leagues and Greece, from football-data.co.uk (updated about twice a week, each row
+  with its time). They are shown for comparison, without links, and never feed the forecast of their own match.
