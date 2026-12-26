@@ -2,6 +2,7 @@
 from __future__ import annotations
 import hashlib
 import json
+import time
 from dataclasses import dataclass
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -80,10 +81,17 @@ def download_dataset(season: str, league: str, *, timeout: int = 20) -> tuple[li
     path = f'{season}/{league}.json'
     url = RAW_BASE + path
     req = Request(url, headers={'Accept': 'application/json', 'User-Agent': 'Tiki-Data-Learning-Engine/1.0'})
-    with urlopen(req, timeout=timeout) as reply:
-        if reply.status != 200:
-            raise OSError(f'OpenFootball source HTTP {reply.status}')
-        data = reply.read(MAX_DOWNLOAD + 1)
+    for attempt in range(4):  # one dropped connection must not cancel a whole run (and its pre-match forecasts)
+        try:
+            with urlopen(req, timeout=timeout) as reply:
+                if reply.status != 200:
+                    raise OSError(f'OpenFootball source HTTP {reply.status}')
+                data = reply.read(MAX_DOWNLOAD + 1)
+            break
+        except OSError:
+            if attempt == 3:
+                raise
+            time.sleep(2 ** attempt * 3)
     if len(data) > MAX_DOWNLOAD:
         raise ValueError('Unexpectedly large source dataset')
     matches = parse_dataset(data, season, league)

@@ -1,9 +1,11 @@
 import unittest
 from datetime import date, timedelta
-from learning_engine.sources import Match, parse_dataset, read_scores
+from learning_engine.sources import Match, download_dataset, parse_dataset, read_scores
 from learning_engine.model import score_probabilities, predict, baseline, eligible_history, metrics
 from learning_engine.pipeline import quality_gates, fit_profiles, train, write_reports
 import json
+from io import BytesIO
+from unittest.mock import patch
 from tempfile import TemporaryDirectory
 from pathlib import Path
 
@@ -85,5 +87,15 @@ class ModelTests(unittest.TestCase):
         self.assertEqual(z['n'],1)
         self.assertEqual(z['accuracy'],1)
         self.assertAlmostEqual(z['brier'],.14)
+
+    def test_a_dropped_connection_is_retried(self):
+        class Reply(BytesIO):
+            status=200
+        body=json.dumps({'matches':[{'date':'2024-08-16','team1':'A','team2':'B','score':{'ft':[1,0]}}]}).encode()
+        with patch('learning_engine.sources.urlopen',side_effect=[TimeoutError(),Reply(body)]),patch('learning_engine.sources.time.sleep'):
+            matches,meta=download_dataset('2024-25','en.1')
+        self.assertEqual((len(matches),meta['finished']),(1,1))
+        with patch('learning_engine.sources.urlopen',side_effect=TimeoutError()),patch('learning_engine.sources.time.sleep'),self.assertRaises(OSError):
+            download_dataset('2024-25','en.1')
 
 if __name__=='__main__':unittest.main()
