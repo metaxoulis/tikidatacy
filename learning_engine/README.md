@@ -93,3 +93,26 @@ Effect on the same games (positive = better, 95% bootstrap interval): cups 2025/
 (-0.003 to +0.012); cups 2026/27 N=250, 0.5516 → 0.5451 (-0.003 to +0.016); Greece 2026/27 N=71, 0.505 → 0.495
 (-0.012 to +0.032). The direction is consistent, but the samples are too small to prove it. Other leagues are unchanged.
 These results train the model only: no forecast was added to the public log for a game already played.
+
+## Compared with bookmaker odds, and learning from past ones (2026-12-26)
+
+**Benchmark.** Six leagues with odds (top five and Greece), margin removed, same matches:
+
+| Season | N | Model before | Model now | Average closing odds |
+|---|---|---|---|---|
+| 2025/26 | 1,837 | Brier 0.595 | 0.583 | 0.577 |
+| 2026/27 | 722 | 0.569 | 0.566 | 0.552 |
+
+The odds forecast better than the model, before and after this change. Backing every outcome where the new model saw at
+least 5% "value" at average odds would have lost 16% (2025/26, 966 bets) and 21% (2026/27, 449 bets). **The forecasts are
+not a way to beat a bookmaker, and nothing here may claim that.**
+
+**What changed** (`learning_engine/market.py`). Goals are a noisy measure of strength. For past matches the closing odds
+are turned into the expected goals they imply, and attack and defence are learned from those (prior 0.5, 180-day decay,
+chosen on 2025/26). The odds of the match being forecast are never used, and the three-day buffer applies. Only the derived
+figures are stored (`data/market/expected.json`), not the odds. Cyprus and the European cups still learn from goals.
+
+- All leagues incl. Cyprus: 2025/26 N=2048, Brier 0.591 → 0.580; 2026/27 N=827, 0.5675 → 0.5652.
+- Six leagues: the 2025/26 gain is beyond chance (95% interval +0.007 to +0.017); the 2026/27 gain is not proven (-0.006 to +0.010).
+- On 2026/27 the top pick was right slightly less often (55.3% against 55.9%), while the probabilities were better.
+- Tried and rejected: shots on target. They helped on 2025/26 but made 2026/27 worse.

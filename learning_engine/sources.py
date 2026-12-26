@@ -26,6 +26,9 @@ class Match:
     home_goals: int | None
     away_goals: int | None
     dataset: str
+    # Expected goals the betting market implied before kick-off (learning_engine/market.py); finished matches only.
+    market_home: float | None = None
+    market_away: float | None = None
 
     @property
     def finished(self) -> bool:

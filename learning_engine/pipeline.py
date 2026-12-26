@@ -11,7 +11,7 @@ from .advanced import evaluate_dc, RHO_RIDGE
 from math import exp
 from .refresh import refresh
 from .forecast import load_fixtures, upcoming, forecast, write_predictions, prospective_record, PREDICTION_DIR
-from . import europe
+from . import europe, market
 
 VERSION = 'learning-engine-v1.0.0'
 CURRENT_SEASON = '2026-27'
@@ -78,18 +78,23 @@ def train(fixtures:list[Match], *,asof: date, manifest:list[dict],prospective_ve
     dataset_integrity(fixtures)
     quality=quality_gates(fixtures,asof)
     finished_known=[m for m in fixtures if m.day <= asof-timedelta(days=3)]
+    plain=market.strip(finished_known)  # goals only: prior and decay are chosen for leagues without market figures
     validation=[]
     for prior,decay in PARAMETERS:
-        v,base=evaluate(finished_known,'2025-26',prior,decay)
+        v,base=evaluate(plain,'2025-26',prior,decay)
         validation.append({'prior':prior,'decay_days':decay,'model':v,'baseline':base})
     qualified=[v for v in validation if v['model']['n']>=250]
     selected=min(qualified,key=lambda x:(x['model']['brier'],x['model']['log_loss'])) if qualified else None
     holdout=None
     advanced_validation=None
     advanced_holdout=None
+    past_odds=None
     if selected:
         trial,base=evaluate(finished_known,CURRENT_SEASON,selected['prior'],selected['decay_days'])
         holdout={'model':trial,'baseline':base}
+        past_odds={label:{'goals_only':evaluate(plain,season,selected['prior'],selected['decay_days'])[0],
+                          'with_past_odds':evaluate(finished_known,season,selected['prior'],selected['decay_days'])[0]}
+                   for label,season in (('validation_2025_26','2025-26'),('holdout_2026_27',CURRENT_SEASON))}
         advanced_validation=evaluate_dc(finished_known,'2025-26',selected['prior'],selected['decay_days'],RHO_RIDGE)
         advanced_holdout=evaluate_dc(finished_known,CURRENT_SEASON,selected['prior'],selected['decay_days'],RHO_RIDGE)
     blockers=list(quality['reasons'])
@@ -127,6 +132,7 @@ def train(fixtures:list[Match], *,asof: date, manifest:list[dict],prospective_ve
             'feature_cutoff_policy':f'Exclude results within {LAG_DAYS} calendar days of fixture date',
             'source_manifest':manifest,'datasets':len(manifest),'fixtures':len(fixtures),
             'validation_2025_26':validation,'holdout_2026_27':holdout,
+            'strength_from_past_odds':past_odds,
             'selection':{'prior':selected['prior'],'decay_days':selected['decay_days']} if selected else None,
             'data_quality':quality,
             'prospective_verified_predictions':prospective_verified,
@@ -165,6 +171,9 @@ def write_reports(result:dict,output:Path) -> None:
     if result['holdout_2026_27']:
         h=result['holdout_2026_27']
         lines += ['',f"## Holdout 2026/27: N={h['model']['n']}, model Brier={h['model']['brier']}, baseline={h['baseline']['brier']}"]
+    if result.get('strength_from_past_odds'):
+        for label,c in result['strength_from_past_odds'].items():
+            lines+=['',f"## Team strength from past closing odds — {label}: N={c['with_past_odds']['n']}, Brier={c['with_past_odds']['brier']} (goals only {c['goals_only']['brier']}), top pick={c['with_past_odds']['accuracy']} ({c['goals_only']['accuracy']})"]
     if result.get('europe'):
         e=result['europe']
         for label,key in (('validation 2025/26','validation_2025_26'),('holdout 2026/27','holdout_2026_27')):
@@ -189,6 +198,12 @@ def main() -> int:
                 print('refresh:',line)
         except Exception as exc:  # ESPN down: keep the stored results, forecast from them
             print('refresh: europe failed:',exc)
+        try:
+            names=json.loads((Path(__file__).resolve().parent.parent/'data'/'names'/'football-data.json').read_text(encoding='utf-8'))['leagues']
+            for line in market.refresh_market(names):
+                print('refresh:',line)
+        except Exception as exc:
+            print('refresh: market failed:',exc)
     games=[]; sources=[]
     for season,league in DATASETS:
         matches,info=download_dataset(season,league)
@@ -205,6 +220,8 @@ def main() -> int:
         if extra_info:
             games.extend(extra); sources.append(extra_info)
             print(f"supplemental only {season}/{league}: {len(extra)} results")
+    games=market.attach(games,market.load())
+    print(f"Matches with market expectations: {sum(m.market_home is not None for m in games)}")
     record=prospective_record(games,a.predictions or PREDICTION_DIR)
     print(f"Logged pre-match forecasts scored so far: {record['evaluated']} (correct {record['correct']})")
     report=train(games,asof=a.asof,manifest=sources,prospective_verified=record['evaluated'])

@@ -60,7 +60,7 @@ def forecast(games: list[Match], fixtures: list[Match], *, asof: date, prior: fl
                      'over25': round(p['over25'], 4), 'btts': round(p['btts'], 4),
                      'xg_home': round(r['xg']['home'], 3), 'xg_away': round(r['xg']['away'], 3),
                      'samples': r['history']})
-    return {'model': 'Tiki-Data learning engine — time-decayed Poisson with empirical-Bayes shrinkage (leagues); Poisson ratings with a league coefficient (European cups)',
+    return {'model': 'Tiki-Data learning engine — time-decayed Poisson; team strength from the expected goals implied by past closing odds, or from goals where there are none (Cyprus); Poisson ratings with a league coefficient (European cups)',
             'generated_for': asof.isoformat(), 'horizon_days': HORIZON_DAYS,
             'parameters': {'prior': prior, 'decay_days': decay},
             'kind': 'pre-match only; not updated during matches',

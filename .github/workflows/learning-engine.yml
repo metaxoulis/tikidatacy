@@ -69,7 +69,7 @@ jobs:
         run: |
           git config user.name 'tiki-data-learning-engine'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add data/predictions data/supplemental data/fixtures data/europe
+          git add data/predictions data/supplemental data/fixtures data/europe data/market
           if git diff --cached --quiet; then echo 'No change in forecasts'; exit 0; fi
           git commit -m "Results, fixtures and pre-match forecasts $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done

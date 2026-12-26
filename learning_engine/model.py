@@ -9,6 +9,10 @@ from .sources import Match
 # team's games (not only same-venue ones): on the 2026-27 holdout that moved Brier 0.590 -> 0.568, top pick 53.4% -> 56.4%.
 PARAMETERS = ((6.0, 180.0), (4.0, 300.0), (6.0, 300.0), (4.0, 400.0))
 LAG_DAYS = 3
+# (prior, decay_days) when past matches carry the market's expected goals. Those are far less noisy than goals, so they
+# need less shrinkage. Chosen on 2025-26 (six leagues): Brier 0.595 -> 0.583; 2026-27 check: 0.569 -> 0.566.
+MARKET_PARAMETERS = (.5, 180.0)
+MARKET_COVERAGE = .8  # share of a league's past matches that must have the figures, else goals are used
 
 
 def clip(v: float, low: float, high: float) -> float:
@@ -52,20 +56,25 @@ def predict(history: list[Match], target: Match, prior: float = 6.0, decay_days:
     if min(len(home), len(away)) < 5:
         return None
     cutoff = target.day - timedelta(days=LAG_DAYS)
+    market = sum(m.market_home is not None for m in past) >= MARKET_COVERAGE * len(past)
+    if market:
+        prior, decay_days = MARKET_PARAMETERS
+    hg = lambda m: m.market_home if market and m.market_home is not None else m.home_goals
+    ag = lambda m: m.market_away if market and m.market_away is not None else m.away_goals
     def weight(m: Match) -> float:
         return exp(-(cutoff - m.day).days / decay_days)
     wtotal = sum(weight(m) for m in past)
-    league_home = clip(sum(weight(m)*m.home_goals for m in past)/wtotal, .5, 2.7)
-    league_away = clip(sum(weight(m)*m.away_goals for m in past)/wtotal, .5, 2.7)
+    league_home = clip(sum(weight(m)*hg(m) for m in past)/wtotal, .5, 2.7)
+    league_away = clip(sum(weight(m)*ag(m) for m in past)/wtotal, .5, 2.7)
     def strength(team):
         # Attack and defence as ratios to the league's venue averages, from ALL of the team's games,
         # shrunk towards 1 (league average) by `prior` goals of pseudo-evidence.
         gf = ga = exp_for = exp_ag = 0.
         for m in past:
             if m.home == team:
-                w = weight(m); gf += w*m.home_goals; ga += w*m.away_goals; exp_for += w*league_home; exp_ag += w*league_away
+                w = weight(m); gf += w*hg(m); ga += w*ag(m); exp_for += w*league_home; exp_ag += w*league_away
             elif m.away == team:
-                w = weight(m); gf += w*m.away_goals; ga += w*m.home_goals; exp_for += w*league_away; exp_ag += w*league_home
+                w = weight(m); gf += w*ag(m); ga += w*hg(m); exp_for += w*league_away; exp_ag += w*league_home
         return (gf + prior)/(exp_for + prior), (ga + prior)/(exp_ag + prior)
     h_att, h_def = strength(target.home)
     a_att, a_def = strength(target.away)
