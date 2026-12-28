@@ -11,7 +11,7 @@ from .advanced import evaluate_dc, RHO_RIDGE
 from math import exp
 from .refresh import refresh
 from .forecast import load_fixtures, upcoming, forecast, write_predictions, prospective_record, PREDICTION_DIR
-from . import analysis, europe, market, odds, picks
+from . import analysis, europe, market, odds, picks, season as season_results
 
 VERSION = 'learning-engine-v1.0.0'
 CURRENT_SEASON = '2026-27'
@@ -255,6 +255,8 @@ def main() -> int:
             print(line)
         results=picks.results_by_competition(games,eu_store,europe.CUPS)
         for line in analysis.write(analysis.build(out['predictions'],games,results,odds.load()),a.asof,a.predictions.parent/'analysis'/'latest.json'):
+            print(line)
+        for line in season_results.write(games,a.asof,a.predictions.parent/'season'/'latest.json'):
             print(line)
         print(f"Pre-match forecasts: {out['count']} upcoming fixtures ({len(out['skipped_insufficient_history'])} skipped, too little history)")
     print(f"Candidate: {report['candidate_status']}; {len(report['blockers'])} release blockers")
