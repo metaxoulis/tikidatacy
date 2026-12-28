@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-29",
+ "locked_at": "2026-12-28T16:56:10+00:00",
+ "matches_considered": 3,
+ "picks": [
+  {
+   "cat": "std",
+   "p": 0.5693,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-29",
+     "home": "Everton FC",
+     "away": "Manchester City FC",
+     "sel": "2",
+     "p": 0.5693,
+     "xg_home": 1.073,
+     "xg_away": 1.912,
+     "home_form": {
+      "form": "DLDLL",
+      "games": 10,
+      "scored": 1.0,
+      "conceded": 1.8
+     },
+     "away_form": {
+      "form": "DWDDW",
+      "games": 10,
+      "scored": 1.6,
+      "conceded": 1.6
+     }
+    }
+   ]
+  },
+  {
+   "cat": "over",
+   "p": 0.5734,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-29",
+     "home": "Everton FC",
+     "away": "Manchester City FC",
+     "sel": "O",
+     "p": 0.5734,
+     "xg_home": 1.073,
+     "xg_away": 1.912,
+     "home_form": {
+      "form": "DLDLL",
+      "games": 10,
+      "scored": 1.0,
+      "conceded": 1.8
+     },
+     "away_form": {
+      "form": "DWDDW",
+      "games": 10,
+      "scored": 1.6,
+      "conceded": 1.6
+     }
+    }
+   ]
+  },
+  {
+   "cat": "gg",
+   "p": 0.5843,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-29",
+     "home": "Tottenham Hotspur FC",
+     "away": "Brighton & Hove Albion FC",
+     "sel": "GG",
+     "p": 0.5843,
+     "xg_home": 1.482,
+     "xg_away": 1.411,
+     "home_form": {
+      "form": "WDDLL",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 0.8
+     },
+     "away_form": {
+      "form": "LDDWW",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "cat": "draw",
+   "p": 0.249,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-29",
+     "home": "Hull City AFC",
+     "away": "Leeds United FC",
+     "sel": "X",
+     "p": 0.249,
+     "xg_home": 1.013,
+     "xg_away": 1.609,
+     "home_form": {
+      "form": "WDWWL",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 1.0
+     },
+     "away_form": {
+      "form": "WLWDW",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "cat": "score",
+   "p": 0.1184,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-29",
+     "home": "Hull City AFC",
+     "away": "Leeds United FC",
+     "sel": "1-1",
+     "p": 0.1184,
+     "xg_home": 1.013,
+     "xg_away": 1.609,
+     "home_form": {
+      "form": "WDWWL",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 1.0
+     },
+     "away_form": {
+      "form": "WLWDW",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "cat": "double",
+   "p": 0.2918,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-29",
+     "home": "Everton FC",
+     "away": "Manchester City FC",
+     "sel": "2",
+     "p": 0.5693,
+     "xg_home": 1.073,
+     "xg_away": 1.912,
+     "home_form": {
+      "form": "DLDLL",
+      "games": 10,
+      "scored": 1.0,
+      "conceded": 1.8
+     },
+     "away_form": {
+      "form": "DWDDW",
+      "games": 10,
+      "scored": 1.6,
+      "conceded": 1.6
+     }
+    },
+    {
+     "league": "epl",
+     "date": "2026-12-29",
+     "home": "Hull City AFC",
+     "away": "Leeds United FC",
+     "sel": "2",
+     "p": 0.5125,
+     "xg_home": 1.013,
+     "xg_away": 1.609,
+     "home_form": {
+      "form": "WDWWL",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 1.0
+     },
+     "away_form": {
+      "form": "WLWDW",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "cat": "triple",
+   "p": 0.1144,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-29",
+     "home": "Everton FC",
+     "away": "Manchester City FC",
+     "sel": "2",
+     "p": 0.5693,
+     "xg_home": 1.073,
+     "xg_away": 1.912,
+     "home_form": {
+      "form": "DLDLL",
+      "games": 10,
+      "scored": 1.0,
+      "conceded": 1.8
+     },
+     "away_form": {
+      "form": "DWDDW",
+      "games": 10,
+      "scored": 1.6,
+      "conceded": 1.6
+     }
+    },
+    {
+     "league": "epl",
+     "date": "2026-12-29",
+     "home": "Hull City AFC",
+     "away": "Leeds United FC",
+     "sel": "2",
+     "p": 0.5125,
+     "xg_home": 1.013,
+     "xg_away": 1.609,
+     "home_form": {
+      "form": "WDWWL",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 1.0
+     },
+     "away_form": {
+      "form": "WLWDW",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 0.7
+     }
+    },
+    {
+     "league": "epl",
+     "date": "2026-12-29",
+     "home": "Tottenham Hotspur FC",
+     "away": "Brighton & Hove Albion FC",
+     "sel": "1",
+     "p": 0.3921,
+     "xg_home": 1.482,
+     "xg_away": 1.411,
+     "home_form": {
+      "form": "WDDLL",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 0.8
+     },
+     "away_form": {
+      "form": "LDDWW",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 0.6
+     }
+    }
+   ]
+  }
+ ]
+}
