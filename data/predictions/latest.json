@@ -1,6 +1,6 @@
 {
  "candidate_status": "BLOCKED",
- "count": 197,
+ "count": 206,
  "europe": {
   "holdout_2026_27": {
    "baseline": {
@@ -16,7 +16,28 @@
     "n": 319
    }
   },
-  "league_coefficients": {},
+  "league_coefficients": {
+   "aut.1": -0.237,
+   "bel.1": 0.295,
+   "cyp.1": -0.798,
+   "den.1": 0.091,
+   "eng.1": 1.164,
+   "esp.1": 0.713,
+   "fra.1": 0.556,
+   "ger.1": 0.708,
+   "gre.1": -0.309,
+   "isr.1": -0.791,
+   "ita.1": 0.7,
+   "ned.1": 0.102,
+   "nor.1": -0.083,
+   "other": -0.687,
+   "por.1": 0.268,
+   "rou.1": -0.749,
+   "sco.1": -0.408,
+   "sui.1": -0.101,
+   "swe.1": -0.406,
+   "tur.1": -0.027
+  },
   "model": "Poisson ratings over 18 domestic leagues and UEFA cups with a league coefficient",
   "parameters": {
    "decay_days": 450.0,
@@ -38,19 +59,19 @@
    }
   }
  },
- "generated_for": "2026-12-28",
+ "generated_for": "2026-12-29",
  "holdout_2026_27": {
   "baseline": {
-   "accuracy": 0.4534,
-   "brier": 0.6437,
-   "log_loss": 1.0638,
-   "n": 827
+   "accuracy": 0.452,
+   "brier": 0.6441,
+   "log_loss": 1.0643,
+   "n": 834
   },
   "model": {
-   "accuracy": 0.5526,
-   "brier": 0.5652,
-   "log_loss": 0.9555,
-   "n": 827
+   "accuracy": 0.5528,
+   "brier": 0.566,
+   "log_loss": 0.9566,
+   "n": 834
   }
  },
  "horizon_days": 21,
@@ -117,93 +138,93 @@
   },
   {
    "away": "Liverpool FC",
-   "btts": 0.6227,
+   "btts": 0.6206,
    "date": "2026-12-30",
    "home": "Aston Villa FC",
    "league": "epl",
-   "over25": 0.6046,
-   "p1": 0.3373,
-   "p2": 0.4267,
-   "px": 0.236,
+   "over25": 0.6037,
+   "p1": 0.325,
+   "p2": 0.4397,
+   "px": 0.2353,
    "samples": {
-    "away_away": 45,
-    "home_at_home": 46,
-    "league": 920
+    "away_away": 46,
+    "home_at_home": 47,
+    "league": 927
    },
-   "xg_away": 1.667,
-   "xg_home": 1.46
+   "xg_away": 1.694,
+   "xg_home": 1.428
   },
   {
    "away": "Brentford FC",
-   "btts": 0.5898,
+   "btts": 0.59,
    "date": "2026-12-30",
    "home": "Coventry City FC",
    "league": "epl",
-   "over25": 0.569,
-   "p1": 0.2994,
-   "p2": 0.4604,
-   "px": 0.2402,
+   "over25": 0.574,
+   "p1": 0.2834,
+   "p2": 0.4796,
+   "px": 0.237,
    "samples": {
-    "away_away": 45,
+    "away_away": 46,
     "home_at_home": 8,
-    "league": 920
+    "league": 927
    },
-   "xg_away": 1.666,
-   "xg_home": 1.3
+   "xg_away": 1.718,
+   "xg_home": 1.269
   },
   {
    "away": "AFC Bournemouth",
-   "btts": 0.5747,
+   "btts": 0.5753,
    "date": "2026-12-30",
    "home": "Crystal Palace FC",
    "league": "epl",
-   "over25": 0.5405,
-   "p1": 0.3504,
-   "p2": 0.3994,
-   "px": 0.2502,
-   "samples": {
-    "away_away": 45,
-    "home_at_home": 45,
-    "league": 920
-   },
-   "xg_away": 1.475,
-   "xg_home": 1.367
-  },
-  {
-   "away": "Arsenal FC",
-   "btts": 0.5073,
-   "date": "2026-12-30",
-   "home": "Fulham FC",
-   "league": "epl",
-   "over25": 0.5157,
-   "p1": 0.1925,
-   "p2": 0.5782,
-   "px": 0.2293,
+   "over25": 0.5417,
+   "p1": 0.3464,
+   "p2": 0.4038,
+   "px": 0.2498,
    "samples": {
     "away_away": 46,
     "home_at_home": 45,
-    "league": 920
+    "league": 927
    },
-   "xg_away": 1.803,
-   "xg_home": 0.935
+   "xg_away": 1.487,
+   "xg_home": 1.36
+  },
+  {
+   "away": "Arsenal FC",
+   "btts": 0.5044,
+   "date": "2026-12-30",
+   "home": "Fulham FC",
+   "league": "epl",
+   "over25": 0.5213,
+   "p1": 0.1819,
+   "p2": 0.5938,
+   "px": 0.2242,
+   "samples": {
+    "away_away": 46,
+    "home_at_home": 46,
+    "league": 927
+   },
+   "xg_away": 1.848,
+   "xg_home": 0.913
   },
   {
    "away": "Chelsea FC",
-   "btts": 0.5902,
+   "btts": 0.5901,
    "date": "2026-12-30",
    "home": "Ipswich Town FC",
    "league": "epl",
-   "over25": 0.591,
-   "p1": 0.244,
-   "p2": 0.5298,
-   "px": 0.2262,
+   "over25": 0.5964,
+   "p1": 0.2338,
+   "p2": 0.5435,
+   "px": 0.2227,
    "samples": {
     "away_away": 45,
-    "home_at_home": 26,
-    "league": 920
+    "home_at_home": 27,
+    "league": 927
    },
-   "xg_away": 1.866,
-   "xg_home": 1.198
+   "xg_away": 1.908,
+   "xg_home": 1.18
   },
   {
    "away": "Sunderland AFC",
@@ -211,53 +232,53 @@
    "date": "2026-12-30",
    "home": "Manchester United FC",
    "league": "epl",
-   "over25": 0.5568,
-   "p1": 0.6096,
-   "p2": 0.1765,
-   "px": 0.2139,
+   "over25": 0.5535,
+   "p1": 0.604,
+   "p2": 0.18,
+   "px": 0.216,
    "samples": {
-    "away_away": 27,
+    "away_away": 28,
     "home_at_home": 45,
-    "league": 920
+    "league": 927
    },
-   "xg_away": 0.95,
-   "xg_home": 1.962
+   "xg_away": 0.955,
+   "xg_home": 1.942
   },
   {
    "away": "Nottingham Forest FC",
-   "btts": 0.5521,
+   "btts": 0.5551,
    "date": "2026-12-30",
    "home": "Newcastle United FC",
    "league": "epl",
-   "over25": 0.5294,
-   "p1": 0.4866,
-   "p2": 0.2687,
-   "px": 0.2447,
+   "over25": 0.5286,
+   "p1": 0.4716,
+   "p2": 0.2816,
+   "px": 0.2469,
    "samples": {
     "away_away": 46,
-    "home_at_home": 46,
-    "league": 920
+    "home_at_home": 47,
+    "league": 927
    },
-   "xg_away": 1.155,
-   "xg_home": 1.64
+   "xg_away": 1.185,
+   "xg_home": 1.607
   },
   {
    "away": "Everton FC",
-   "btts": 0.5129,
+   "btts": 0.5136,
    "date": "2027-01-01",
    "home": "Leeds United FC",
    "league": "epl",
-   "over25": 0.4731,
-   "p1": 0.457,
-   "p2": 0.2826,
-   "px": 0.2604,
+   "over25": 0.4705,
+   "p1": 0.4421,
+   "p2": 0.2953,
+   "px": 0.2627,
    "samples": {
     "away_away": 47,
     "home_at_home": 27,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 1.097,
-   "xg_home": 1.469
+   "xg_away": 1.122,
+   "xg_home": 1.434
   },
   {
    "away": "Anorthosis Famagusta FC",
@@ -315,129 +336,129 @@
   },
   {
    "away": "Aston Villa FC",
-   "btts": 0.5932,
+   "btts": 0.593,
    "date": "2027-01-02",
    "home": "AFC Bournemouth",
    "league": "epl",
-   "over25": 0.569,
-   "p1": 0.4397,
-   "p2": 0.3182,
-   "px": 0.2421,
+   "over25": 0.5673,
+   "p1": 0.4308,
+   "p2": 0.3261,
+   "px": 0.2431,
    "samples": {
     "away_away": 46,
     "home_at_home": 47,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 1.345,
-   "xg_home": 1.621
+   "xg_away": 1.36,
+   "xg_home": 1.597
   },
   {
    "away": "Ipswich Town FC",
-   "btts": 0.4561,
+   "btts": 0.4557,
    "date": "2027-01-02",
    "home": "Arsenal FC",
    "league": "epl",
-   "over25": 0.6586,
-   "p1": 0.8039,
-   "p2": 0.0668,
-   "px": 0.1293,
+   "over25": 0.6646,
+   "p1": 0.8089,
+   "p2": 0.0647,
+   "px": 0.1264,
    "samples": {
     "away_away": 28,
     "home_at_home": 46,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 0.67,
-   "xg_home": 2.722
+   "xg_away": 0.667,
+   "xg_home": 2.756
   },
   {
    "away": "Crystal Palace FC",
-   "btts": 0.5678,
+   "btts": 0.5667,
    "date": "2027-01-02",
    "home": "Brentford FC",
    "league": "epl",
-   "over25": 0.5612,
-   "p1": 0.523,
-   "p2": 0.2443,
-   "px": 0.2328,
+   "over25": 0.5688,
+   "p1": 0.5445,
+   "p2": 0.2282,
+   "px": 0.2273,
    "samples": {
     "away_away": 47,
     "home_at_home": 47,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 1.147,
-   "xg_home": 1.784
+   "xg_away": 1.117,
+   "xg_home": 1.847
   },
   {
    "away": "Manchester United FC",
-   "btts": 0.6151,
+   "btts": 0.6134,
    "date": "2027-01-02",
    "home": "Brighton & Hove Albion FC",
    "league": "epl",
-   "over25": 0.604,
-   "p1": 0.4752,
-   "p2": 0.2929,
-   "px": 0.2319,
+   "over25": 0.6022,
+   "p1": 0.4765,
+   "p2": 0.2914,
+   "px": 0.2321,
    "samples": {
     "away_away": 47,
     "home_at_home": 46,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 1.35,
-   "xg_home": 1.775
+   "xg_away": 1.342,
+   "xg_home": 1.774
   },
   {
    "away": "Coventry City FC",
-   "btts": 0.5527,
+   "btts": 0.5486,
    "date": "2027-01-02",
    "home": "Liverpool FC",
    "league": "epl",
-   "over25": 0.6855,
-   "p1": 0.7415,
-   "p2": 0.1058,
-   "px": 0.1527,
+   "over25": 0.6898,
+   "p1": 0.7506,
+   "p2": 0.1007,
+   "px": 0.1487,
    "samples": {
     "away_away": 8,
     "home_at_home": 47,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 0.906,
-   "xg_home": 2.629
+   "xg_away": 0.89,
+   "xg_home": 2.668
   },
   {
    "away": "Fulham FC",
-   "btts": 0.5215,
+   "btts": 0.5251,
    "date": "2027-01-02",
    "home": "Nottingham Forest FC",
    "league": "epl",
-   "over25": 0.48,
-   "p1": 0.4414,
-   "p2": 0.298,
-   "px": 0.2606,
+   "over25": 0.485,
+   "p1": 0.4441,
+   "p2": 0.2967,
+   "px": 0.2592,
    "samples": {
     "away_away": 47,
     "home_at_home": 46,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 1.144,
-   "xg_home": 1.45
+   "xg_away": 1.148,
+   "xg_home": 1.465
   },
   {
    "away": "Hull City AFC",
-   "btts": 0.4766,
+   "btts": 0.4807,
    "date": "2027-01-02",
    "home": "Sunderland AFC",
    "league": "epl",
-   "over25": 0.4601,
-   "p1": 0.5392,
-   "p2": 0.2116,
-   "px": 0.2493,
+   "over25": 0.4626,
+   "p1": 0.5344,
+   "p2": 0.2159,
+   "px": 0.2498,
    "samples": {
     "away_away": 8,
     "home_at_home": 27,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 0.906,
-   "xg_home": 1.61
+   "xg_away": 0.92,
+   "xg_home": 1.605
   },
   {
    "away": "OGC Nice",
@@ -639,39 +660,39 @@
   },
   {
    "away": "Newcastle United FC",
-   "btts": 0.6089,
+   "btts": 0.6076,
    "date": "2027-01-03",
    "home": "Chelsea FC",
    "league": "epl",
-   "over25": 0.6032,
-   "p1": 0.4998,
-   "p2": 0.2714,
-   "px": 0.2288,
+   "over25": 0.6068,
+   "p1": 0.5156,
+   "p2": 0.2586,
+   "px": 0.2258,
    "samples": {
     "away_away": 46,
     "home_at_home": 47,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 1.293,
-   "xg_home": 1.827
+   "xg_away": 1.266,
+   "xg_home": 1.871
   },
   {
    "away": "Tottenham Hotspur FC",
-   "btts": 0.5759,
+   "btts": 0.5789,
    "date": "2027-01-03",
    "home": "Manchester City FC",
    "league": "epl",
-   "over25": 0.6354,
-   "p1": 0.646,
-   "p2": 0.1625,
-   "px": 0.1914,
+   "over25": 0.6337,
+   "p1": 0.6382,
+   "p2": 0.1678,
+   "px": 0.194,
    "samples": {
     "away_away": 46,
     "home_at_home": 47,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 1.034,
-   "xg_home": 2.24
+   "xg_away": 1.049,
+   "xg_home": 2.217
   },
   {
    "away": "Valencia CF",
@@ -1071,165 +1092,165 @@
   },
   {
    "away": "Brentford FC",
-   "btts": 0.51,
+   "btts": 0.516,
    "date": "2027-01-05",
    "home": "Arsenal FC",
    "league": "epl",
-   "over25": 0.5857,
-   "p1": 0.6775,
-   "p2": 0.1338,
-   "px": 0.1887,
+   "over25": 0.5819,
+   "p1": 0.6642,
+   "p2": 0.1421,
+   "px": 0.1936,
    "samples": {
-    "away_away": 45,
+    "away_away": 46,
     "home_at_home": 46,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 0.855,
-   "xg_home": 2.185
+   "xg_away": 0.878,
+   "xg_home": 2.145
   },
   {
    "away": "AFC Bournemouth",
-   "btts": 0.5792,
+   "btts": 0.5786,
    "date": "2027-01-05",
    "home": "Brighton & Hove Albion FC",
    "league": "epl",
-   "over25": 0.5687,
-   "p1": 0.5057,
-   "p2": 0.2601,
-   "px": 0.2343,
+   "over25": 0.5685,
+   "p1": 0.5071,
+   "p2": 0.2588,
+   "px": 0.2341,
    "samples": {
-    "away_away": 45,
+    "away_away": 46,
     "home_at_home": 46,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 1.201,
-   "xg_home": 1.763
+   "xg_away": 1.197,
+   "xg_home": 1.766
   },
   {
    "away": "Aston Villa FC",
-   "btts": 0.5603,
+   "btts": 0.5575,
    "date": "2027-01-05",
    "home": "Everton FC",
    "league": "epl",
-   "over25": 0.5211,
-   "p1": 0.3697,
-   "p2": 0.3754,
-   "px": 0.2549,
+   "over25": 0.5176,
+   "p1": 0.3687,
+   "p2": 0.3756,
+   "px": 0.2556,
    "samples": {
     "away_away": 46,
-    "home_at_home": 45,
-    "league": 920
+    "home_at_home": 46,
+    "league": 930
    },
-   "xg_away": 1.387,
-   "xg_home": 1.374
+   "xg_away": 1.381,
+   "xg_home": 1.366
   },
   {
    "away": "Hull City AFC",
-   "btts": 0.4824,
+   "btts": 0.4916,
    "date": "2027-01-05",
    "home": "Nottingham Forest FC",
    "league": "epl",
-   "over25": 0.5199,
-   "p1": 0.6304,
-   "p2": 0.1556,
-   "px": 0.214,
+   "over25": 0.5276,
+   "p1": 0.6266,
+   "p2": 0.1595,
+   "px": 0.2139,
    "samples": {
     "away_away": 8,
     "home_at_home": 46,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 0.832,
-   "xg_home": 1.924
+   "xg_away": 0.855,
+   "xg_home": 1.933
   },
   {
    "away": "Liverpool FC",
-   "btts": 0.5347,
+   "btts": 0.5305,
    "date": "2027-01-05",
    "home": "Sunderland AFC",
    "league": "epl",
-   "over25": 0.5354,
-   "p1": 0.2143,
-   "p2": 0.5545,
-   "px": 0.2313,
+   "over25": 0.5382,
+   "p1": 0.203,
+   "p2": 0.5698,
+   "px": 0.2273,
    "samples": {
-    "away_away": 45,
+    "away_away": 46,
     "home_at_home": 27,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 1.796,
-   "xg_home": 1.025
+   "xg_away": 1.834,
+   "xg_home": 0.998
   },
   {
    "away": "Chelsea FC",
-   "btts": 0.5879,
+   "btts": 0.5843,
    "date": "2027-01-06",
    "home": "Crystal Palace FC",
    "league": "epl",
-   "over25": 0.564,
-   "p1": 0.3093,
-   "p2": 0.4484,
-   "px": 0.2423,
+   "over25": 0.5684,
+   "p1": 0.2779,
+   "p2": 0.4847,
+   "px": 0.2374,
    "samples": {
-    "away_away": 45,
-    "home_at_home": 45,
-    "league": 920
+    "away_away": 46,
+    "home_at_home": 46,
+    "league": 930
    },
-   "xg_away": 1.629,
-   "xg_home": 1.314
+   "xg_away": 1.717,
+   "xg_home": 1.246
   },
   {
    "away": "Tottenham Hotspur FC",
-   "btts": 0.5628,
+   "btts": 0.5635,
    "date": "2027-01-06",
    "home": "Fulham FC",
    "league": "epl",
-   "over25": 0.5244,
-   "p1": 0.3754,
-   "p2": 0.3705,
-   "px": 0.2542,
+   "over25": 0.5256,
+   "p1": 0.3578,
+   "p2": 0.3884,
+   "px": 0.2537,
    "samples": {
     "away_away": 46,
-    "home_at_home": 45,
-    "league": 920
+    "home_at_home": 46,
+    "league": 930
    },
-   "xg_away": 1.382,
-   "xg_home": 1.392
+   "xg_away": 1.423,
+   "xg_home": 1.356
   },
   {
    "away": "Coventry City FC",
-   "btts": 0.5849,
+   "btts": 0.5865,
    "date": "2027-01-06",
    "home": "Ipswich Town FC",
    "league": "epl",
-   "over25": 0.5589,
-   "p1": 0.4417,
-   "p2": 0.3144,
-   "px": 0.2439,
+   "over25": 0.5601,
+   "p1": 0.4372,
+   "p2": 0.3188,
+   "px": 0.2441,
    "samples": {
     "away_away": 8,
-    "home_at_home": 26,
-    "league": 920
+    "home_at_home": 27,
+    "league": 930
    },
-   "xg_away": 1.317,
-   "xg_home": 1.604
+   "xg_away": 1.33,
+   "xg_home": 1.597
   },
   {
    "away": "Manchester City FC",
-   "btts": 0.5639,
+   "btts": 0.5637,
    "date": "2027-01-06",
    "home": "Leeds United FC",
    "league": "epl",
-   "over25": 0.5632,
-   "p1": 0.2313,
-   "p2": 0.5393,
-   "px": 0.2294,
+   "over25": 0.5664,
+   "p1": 0.2255,
+   "p2": 0.5473,
+   "px": 0.2272,
    "samples": {
-    "away_away": 45,
+    "away_away": 46,
     "home_at_home": 27,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 1.824,
-   "xg_home": 1.116
+   "xg_away": 1.848,
+   "xg_home": 1.106
   },
   {
    "away": "ACF Fiorentina",
@@ -1413,21 +1434,21 @@
   },
   {
    "away": "Newcastle United FC",
-   "btts": 0.6261,
+   "btts": 0.6267,
    "date": "2027-01-07",
    "home": "Manchester United FC",
    "league": "epl",
-   "over25": 0.6228,
-   "p1": 0.4938,
-   "p2": 0.2801,
-   "px": 0.2262,
+   "over25": 0.624,
+   "p1": 0.4957,
+   "p2": 0.2786,
+   "px": 0.2257,
    "samples": {
     "away_away": 46,
-    "home_at_home": 45,
-    "league": 920
+    "home_at_home": 46,
+    "league": 930
    },
-   "xg_away": 1.353,
-   "xg_home": 1.859
+   "xg_away": 1.352,
+   "xg_home": 1.867
   },
   {
    "away": "PAC Omonia 29M",
@@ -2781,183 +2802,183 @@
   },
   {
    "away": "Ipswich Town FC",
-   "btts": 0.5575,
+   "btts": 0.5602,
    "date": "2027-01-16",
    "home": "AFC Bournemouth",
    "league": "epl",
-   "over25": 0.5967,
-   "p1": 0.6178,
-   "p2": 0.1769,
-   "px": 0.2053,
+   "over25": 0.5994,
+   "p1": 0.6174,
+   "p2": 0.1776,
+   "px": 0.205,
    "samples": {
     "away_away": 28,
     "home_at_home": 47,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 1.015,
-   "xg_home": 2.075
+   "xg_away": 1.022,
+   "xg_home": 2.081
   },
   {
    "away": "Manchester United FC",
-   "btts": 0.6263,
+   "btts": 0.6247,
    "date": "2027-01-16",
    "home": "Aston Villa FC",
    "league": "epl",
-   "over25": 0.6085,
-   "p1": 0.4213,
-   "p2": 0.3432,
-   "px": 0.2356,
+   "over25": 0.6057,
+   "p1": 0.4133,
+   "p2": 0.3502,
+   "px": 0.2365,
    "samples": {
     "away_away": 47,
-    "home_at_home": 46,
-    "league": 920
+    "home_at_home": 47,
+    "league": 930
    },
-   "xg_away": 1.482,
-   "xg_home": 1.663
+   "xg_away": 1.493,
+   "xg_home": 1.639
   },
   {
    "away": "Brighton & Hove Albion FC",
-   "btts": 0.5916,
+   "btts": 0.5923,
    "date": "2027-01-16",
    "home": "Brentford FC",
    "league": "epl",
-   "over25": 0.5614,
-   "p1": 0.3709,
-   "p2": 0.3829,
-   "px": 0.2462,
+   "over25": 0.5624,
+   "p1": 0.3677,
+   "p2": 0.3863,
+   "px": 0.2459,
    "samples": {
-    "away_away": 46,
+    "away_away": 47,
     "home_at_home": 47,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 1.48,
-   "xg_home": 1.453
+   "xg_away": 1.489,
+   "xg_home": 1.447
   },
   {
    "away": "Sunderland AFC",
-   "btts": 0.51,
+   "btts": 0.5073,
    "date": "2027-01-16",
    "home": "Chelsea FC",
    "league": "epl",
-   "over25": 0.5391,
-   "p1": 0.6123,
-   "p2": 0.1715,
-   "px": 0.2161,
+   "over25": 0.5382,
+   "p1": 0.6159,
+   "p2": 0.1689,
+   "px": 0.2153,
    "samples": {
-    "away_away": 27,
+    "away_away": 28,
     "home_at_home": 47,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 0.908,
-   "xg_home": 1.927
+   "xg_away": 0.899,
+   "xg_home": 1.933
   },
   {
    "away": "Everton FC",
-   "btts": 0.5542,
+   "btts": 0.5512,
    "date": "2027-01-16",
    "home": "Coventry City FC",
    "league": "epl",
-   "over25": 0.5149,
-   "p1": 0.3414,
-   "p2": 0.403,
-   "px": 0.2556,
+   "over25": 0.5143,
+   "p1": 0.3178,
+   "p2": 0.4279,
+   "px": 0.2543,
    "samples": {
     "away_away": 47,
-    "home_at_home": 8,
-    "league": 920
+    "home_at_home": 9,
+    "league": 930
    },
-   "xg_away": 1.435,
-   "xg_home": 1.3
+   "xg_away": 1.487,
+   "xg_home": 1.246
   },
   {
    "away": "Arsenal FC",
-   "btts": 0.449,
+   "btts": 0.4479,
    "date": "2027-01-16",
    "home": "Hull City AFC",
    "league": "epl",
-   "over25": 0.5926,
-   "p1": 0.0876,
-   "p2": 0.7536,
-   "px": 0.1588,
+   "over25": 0.6082,
+   "p1": 0.0809,
+   "p2": 0.7686,
+   "px": 0.1506,
    "samples": {
-    "away_away": 46,
-    "home_at_home": 8,
-    "league": 920
+    "away_away": 47,
+    "home_at_home": 9,
+    "league": 930
    },
-   "xg_away": 2.39,
-   "xg_home": 0.682
+   "xg_away": 2.472,
+   "xg_home": 0.672
   },
   {
    "away": "Crystal Palace FC",
-   "btts": 0.5624,
+   "btts": 0.5584,
    "date": "2027-01-16",
    "home": "Liverpool FC",
    "league": "epl",
-   "over25": 0.6352,
-   "p1": 0.6674,
-   "p2": 0.1476,
-   "px": 0.185,
+   "over25": 0.6415,
+   "p1": 0.6818,
+   "p2": 0.1388,
+   "px": 0.1795,
    "samples": {
     "away_away": 47,
     "home_at_home": 47,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 0.983,
-   "xg_home": 2.291
+   "xg_away": 0.961,
+   "xg_home": 2.343
   },
   {
    "away": "Nottingham Forest FC",
-   "btts": 0.5256,
+   "btts": 0.5312,
    "date": "2027-01-16",
    "home": "Manchester City FC",
    "league": "epl",
-   "over25": 0.6083,
-   "p1": 0.6845,
-   "p2": 0.1324,
-   "px": 0.1831,
+   "over25": 0.6101,
+   "p1": 0.6791,
+   "p2": 0.1362,
+   "px": 0.1847,
    "samples": {
-    "away_away": 46,
+    "away_away": 47,
     "home_at_home": 47,
-    "league": 920
+    "league": 930
    },
-   "xg_away": 0.884,
-   "xg_home": 2.26
+   "xg_away": 0.901,
+   "xg_home": 2.252
   },
   {
    "away": "Fulham FC",
-   "btts": 0.5697,
+   "btts": 0.572,
    "date": "2027-01-16",
    "home": "Newcastle United FC",
    "league": "epl",
-   "over25": 0.556,
-   "p1": 0.5022,
-   "p2": 0.2606,
-   "px": 0.2372,
+   "over25": 0.5564,
+   "p1": 0.4953,
+   "p2": 0.2665,
+   "px": 0.2382,
    "samples": {
     "away_away": 47,
-    "home_at_home": 46,
-    "league": 920
+    "home_at_home": 47,
+    "league": 930
    },
-   "xg_away": 1.18,
-   "xg_home": 1.728
+   "xg_away": 1.196,
+   "xg_home": 1.714
   },
   {
    "away": "Leeds United FC",
-   "btts": 0.5426,
+   "btts": 0.5449,
    "date": "2027-01-16",
    "home": "Tottenham Hotspur FC",
    "league": "epl",
-   "over25": 0.5156,
-   "p1": 0.4795,
-   "p2": 0.272,
-   "px": 0.2485,
+   "over25": 0.5161,
+   "p1": 0.4715,
+   "p2": 0.2791,
+   "px": 0.2495,
    "samples": {
-    "away_away": 27,
-    "home_at_home": 46,
-    "league": 920
+    "away_away": 28,
+    "home_at_home": 47,
+    "league": 930
    },
-   "xg_away": 1.14,
-   "xg_home": 1.597
+   "xg_away": 1.158,
+   "xg_home": 1.582
   },
   {
    "away": "ES Troyes AC",
@@ -3606,12 +3627,228 @@
    },
    "xg_away": 1.756,
    "xg_home": 1.717
+  },
+  {
+   "away": "Atlético Madrid",
+   "btts": 0.6135,
+   "date": "2027-01-19",
+   "home": "Bodo/Glimt",
+   "kickoff": "2027-01-19T17:45Z",
+   "league": "ucl",
+   "league_factor": {
+    "away": "esp.1",
+    "away_coef": 0.713,
+    "home": "nor.1",
+    "home_coef": -0.083
+   },
+   "over25": 0.5955,
+   "p1": 0.3193,
+   "p2": 0.4442,
+   "px": 0.2366,
+   "samples": {
+    "away_games": 125,
+    "home_games": 119
+   },
+   "xg_away": 1.687,
+   "xg_home": 1.398
+  },
+  {
+   "away": "Feyenoord Rotterdam",
+   "btts": 0.7059,
+   "date": "2027-01-19",
+   "home": "Galatasaray",
+   "kickoff": "2027-01-19T17:45Z",
+   "league": "ucl",
+   "league_factor": {
+    "away": "ned.1",
+    "away_coef": 0.102,
+    "home": "tur.1",
+    "home_coef": -0.027
+   },
+   "over25": 0.7495,
+   "p1": 0.5833,
+   "p2": 0.2269,
+   "px": 0.1898,
+   "samples": {
+    "away_games": 113,
+    "home_games": 115
+   },
+   "xg_away": 1.488,
+   "xg_home": 2.429
+  },
+  {
+   "away": "Liverpool",
+   "btts": 0.6803,
+   "date": "2027-01-19",
+   "home": "Internazionale",
+   "kickoff": "2027-01-19T20:00Z",
+   "league": "ucl",
+   "league_factor": {
+    "away": "eng.1",
+    "away_coef": 1.164,
+    "home": "ita.1",
+    "home_coef": 0.7
+   },
+   "over25": 0.6785,
+   "p1": 0.4312,
+   "p2": 0.347,
+   "px": 0.2218,
+   "samples": {
+    "away_games": 119,
+    "home_games": 122
+   },
+   "xg_away": 1.646,
+   "xg_home": 1.851
+  },
+  {
+   "away": "Club Brugge",
+   "btts": 0.6895,
+   "date": "2027-01-19",
+   "home": "VfB Stuttgart",
+   "kickoff": "2027-01-19T20:00Z",
+   "league": "ucl",
+   "league_factor": {
+    "away": "bel.1",
+    "away_coef": 0.295,
+    "home": "ger.1",
+    "home_coef": 0.708
+   },
+   "over25": 0.6882,
+   "p1": 0.402,
+   "p2": 0.377,
+   "px": 0.221,
+   "samples": {
+    "away_games": 127,
+    "home_games": 108
+   },
+   "xg_away": 1.744,
+   "xg_home": 1.805
+  },
+  {
+   "away": "Slovan Bratislava",
+   "btts": 0.3692,
+   "date": "2027-01-19",
+   "home": "Lille",
+   "kickoff": "2027-01-19T20:00Z",
+   "league": "ucl",
+   "league_factor": {
+    "away": "other",
+    "away_coef": -0.687,
+    "home": "fra.1",
+    "home_coef": 0.556
+   },
+   "over25": 0.5729,
+   "p1": 0.8024,
+   "p2": 0.0587,
+   "px": 0.1389,
+   "samples": {
+    "away_games": 38,
+    "home_games": 112
+   },
+   "xg_away": 0.517,
+   "xg_home": 2.466
+  },
+  {
+   "away": "Borussia Dortmund",
+   "btts": 0.5629,
+   "date": "2027-01-19",
+   "home": "Aston Villa",
+   "kickoff": "2027-01-19T20:00Z",
+   "league": "ucl",
+   "league_factor": {
+    "away": "ger.1",
+    "away_coef": 0.708,
+    "home": "eng.1",
+    "home_coef": 1.164
+   },
+   "over25": 0.5507,
+   "p1": 0.5108,
+   "p2": 0.2523,
+   "px": 0.2368,
+   "samples": {
+    "away_games": 112,
+    "home_games": 125
+   },
+   "xg_away": 1.15,
+   "xg_home": 1.736
+  },
+  {
+   "away": "Slavia Prague",
+   "btts": 0.4714,
+   "date": "2027-01-19",
+   "home": "FC Porto",
+   "kickoff": "2027-01-19T20:00Z",
+   "league": "ucl",
+   "league_factor": {
+    "away": "other",
+    "away_coef": -0.687,
+    "home": "por.1",
+    "home_coef": 0.268
+   },
+   "over25": 0.5884,
+   "p1": 0.727,
+   "p2": 0.1028,
+   "px": 0.1702,
+   "samples": {
+    "away_games": 26,
+    "home_games": 111
+   },
+   "xg_away": 0.741,
+   "xg_home": 2.311
+  },
+  {
+   "away": "LASK Linz",
+   "btts": 0.5194,
+   "date": "2027-01-19",
+   "home": "Real Madrid",
+   "kickoff": "2027-01-19T20:00Z",
+   "league": "ucl",
+   "league_factor": {
+    "away": "aut.1",
+    "away_coef": -0.237,
+    "home": "esp.1",
+    "home_coef": 0.713
+   },
+   "over25": 0.83,
+   "p1": 0.8919,
+   "p2": 0.0361,
+   "px": 0.072,
+   "samples": {
+    "away_games": 98,
+    "home_games": 127
+   },
+   "xg_away": 0.759,
+   "xg_home": 3.774
+  },
+  {
+   "away": "AS Roma",
+   "btts": 0.5161,
+   "date": "2027-01-19",
+   "home": "AEK Athens",
+   "kickoff": "2027-01-19T20:00Z",
+   "league": "ucl",
+   "league_factor": {
+    "away": "ita.1",
+    "away_coef": 0.7,
+    "home": "gre.1",
+    "home_coef": -0.309
+   },
+   "over25": 0.4979,
+   "p1": 0.2346,
+   "p2": 0.5199,
+   "px": 0.2455,
+   "samples": {
+    "away_games": 119,
+    "home_games": 106
+   },
+   "xg_away": 1.646,
+   "xg_home": 1.02
   }
  ],
  "prospective_record": {
-  "accuracy": 0.629,
-  "correct": 39,
-  "evaluated": 62
+  "accuracy": 0.5972,
+  "correct": 43,
+  "evaluated": 72
  },
  "skipped_insufficient_history": []
 }

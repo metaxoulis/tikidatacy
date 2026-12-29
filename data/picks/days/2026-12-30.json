@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-30",
+ "locked_at": "2026-12-29T00:44:26+00:00",
+ "matches_considered": 7,
+ "picks": [
+  {
+   "cat": "std",
+   "p": 0.604,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-30",
+     "home": "Manchester United FC",
+     "away": "Sunderland AFC",
+     "sel": "1",
+     "p": 0.604,
+     "xg_home": 1.942,
+     "xg_away": 0.955,
+     "home_form": {
+      "form": "LWLLW",
+      "games": 10,
+      "scored": 1.3,
+      "conceded": 2.5
+     },
+     "away_form": {
+      "form": "LWDDW",
+      "games": 10,
+      "scored": 1.0,
+      "conceded": 1.1
+     }
+    }
+   ]
+  },
+  {
+   "cat": "over",
+   "p": 0.6037,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-30",
+     "home": "Aston Villa FC",
+     "away": "Liverpool FC",
+     "sel": "O",
+     "p": 0.6037,
+     "xg_home": 1.428,
+     "xg_away": 1.694,
+     "home_form": {
+      "form": "WDWWW",
+      "games": 10,
+      "scored": 2.4,
+      "conceded": 1.2
+     },
+     "away_form": {
+      "form": "WLDWD",
+      "games": 10,
+      "scored": 1.5,
+      "conceded": 0.9
+     }
+    }
+   ]
+  },
+  {
+   "cat": "gg",
+   "p": 0.6206,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-30",
+     "home": "Aston Villa FC",
+     "away": "Liverpool FC",
+     "sel": "GG",
+     "p": 0.6206,
+     "xg_home": 1.428,
+     "xg_away": 1.694,
+     "home_form": {
+      "form": "WDWWW",
+      "games": 10,
+      "scored": 2.4,
+      "conceded": 1.2
+     },
+     "away_form": {
+      "form": "WLDWD",
+      "games": 10,
+      "scored": 1.5,
+      "conceded": 0.9
+     }
+    }
+   ]
+  },
+  {
+   "cat": "draw",
+   "p": 0.2498,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-30",
+     "home": "Crystal Palace FC",
+     "away": "AFC Bournemouth",
+     "sel": "X",
+     "p": 0.2498,
+     "xg_home": 1.36,
+     "xg_away": 1.487,
+     "home_form": {
+      "form": "LDWDD",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 2.2
+     },
+     "away_form": {
+      "form": "DLLDL",
+      "games": 10,
+      "scored": 1.3,
+      "conceded": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "cat": "score",
+   "p": 0.1173,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-30",
+     "home": "Crystal Palace FC",
+     "away": "AFC Bournemouth",
+     "sel": "1-1",
+     "p": 0.1173,
+     "xg_home": 1.36,
+     "xg_away": 1.487,
+     "home_form": {
+      "form": "LDWDD",
+      "games": 10,
+      "scored": 1.4,
+      "conceded": 2.2
+     },
+     "away_form": {
+      "form": "DLLDL",
+      "games": 10,
+      "scored": 1.3,
+      "conceded": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "cat": "double",
+   "p": 0.3587,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-30",
+     "home": "Manchester United FC",
+     "away": "Sunderland AFC",
+     "sel": "1",
+     "p": 0.604,
+     "xg_home": 1.942,
+     "xg_away": 0.955,
+     "home_form": {
+      "form": "LWLLW",
+      "games": 10,
+      "scored": 1.3,
+      "conceded": 2.5
+     },
+     "away_form": {
+      "form": "LWDDW",
+      "games": 10,
+      "scored": 1.0,
+      "conceded": 1.1
+     }
+    },
+    {
+     "league": "epl",
+     "date": "2026-12-30",
+     "home": "Fulham FC",
+     "away": "Arsenal FC",
+     "sel": "2",
+     "p": 0.5938,
+     "xg_home": 0.913,
+     "xg_away": 1.848,
+     "home_form": {
+      "form": "DDLLL",
+      "games": 10,
+      "scored": 0.8,
+      "conceded": 1.7
+     },
+     "away_form": {
+      "form": "DDWWD",
+      "games": 10,
+      "scored": 1.8,
+      "conceded": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "cat": "triple",
+   "p": 0.1949,
+   "legs": [
+    {
+     "league": "epl",
+     "date": "2026-12-30",
+     "home": "Manchester United FC",
+     "away": "Sunderland AFC",
+     "sel": "1",
+     "p": 0.604,
+     "xg_home": 1.942,
+     "xg_away": 0.955,
+     "home_form": {
+      "form": "LWLLW",
+      "games": 10,
+      "scored": 1.3,
+      "conceded": 2.5
+     },
+     "away_form": {
+      "form": "LWDDW",
+      "games": 10,
+      "scored": 1.0,
+      "conceded": 1.1
+     }
+    },
+    {
+     "league": "epl",
+     "date": "2026-12-30",
+     "home": "Fulham FC",
+     "away": "Arsenal FC",
+     "sel": "2",
+     "p": 0.5938,
+     "xg_home": 0.913,
+     "xg_away": 1.848,
+     "home_form": {
+      "form": "DDLLL",
+      "games": 10,
+      "scored": 0.8,
+      "conceded": 1.7
+     },
+     "away_form": {
+      "form": "DDWWD",
+      "games": 10,
+      "scored": 1.8,
+      "conceded": 1.0
+     }
+    },
+    {
+     "league": "epl",
+     "date": "2026-12-30",
+     "home": "Ipswich Town FC",
+     "away": "Chelsea FC",
+     "sel": "2",
+     "p": 0.5435,
+     "xg_home": 1.18,
+     "xg_away": 1.908,
+     "home_form": {
+      "form": "LLLLD",
+      "games": 10,
+      "scored": 0.7,
+      "conceded": 2.0
+     },
+     "away_form": {
+      "form": "WWDLW",
+      "games": 10,
+      "scored": 1.6,
+      "conceded": 1.7
+     }
+    }
+   ]
+  }
+ ]
+}
