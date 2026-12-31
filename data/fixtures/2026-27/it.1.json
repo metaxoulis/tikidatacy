@@ -156,63 +156,83 @@
   },
   {
    "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "AC Monza",
-   "team2": "AC Milan"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "ACF Fiorentina",
-   "team2": "SS Lazio"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "AS Roma",
-   "team2": "Frosinone Calcio"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "Bologna FC 1909",
-   "team2": "Juventus FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
+   "date": "2027-01-02",
    "team1": "Cagliari Calcio",
-   "team2": "Genoa CFC"
+   "team2": "Genoa CFC",
+   "time": "11:30",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "Como 1907",
-   "team2": "US Lecce"
+   "date": "2027-01-02",
+   "team1": "ACF Fiorentina",
+   "team2": "SS Lazio",
+   "time": "14:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Torino FC",
+   "team2": "Venezia FC",
+   "time": "14:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "AS Roma",
+   "team2": "Frosinone Calcio",
+   "time": "17:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "AC Monza",
+   "team2": "AC Milan",
+   "time": "19:45",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-03",
    "team1": "FC Internazionale Milano",
-   "team2": "US Sassuolo Calcio"
+   "team2": "US Sassuolo Calcio",
+   "time": "11:30",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-03",
-   "team1": "Parma Calcio 1913",
-   "team2": "SSC Napoli"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "Torino FC",
-   "team2": "Venezia FC"
+   "team1": "Como 1907",
+   "team2": "US Lecce",
+   "time": "14:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-03",
    "team1": "Udinese Calcio",
-   "team2": "Atalanta BC"
+   "team2": "Atalanta BC",
+   "time": "14:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Parma Calcio 1913",
+   "team2": "SSC Napoli",
+   "time": "17:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Bologna FC 1909",
+   "team2": "Juventus FC",
+   "time": "19:45",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",

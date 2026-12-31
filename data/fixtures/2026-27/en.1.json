@@ -326,61 +326,81 @@
    "round": "2026-27",
    "date": "2027-01-01",
    "team1": "Leeds United FC",
-   "team2": "Everton FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-02",
-   "team1": "AFC Bournemouth",
-   "team2": "Aston Villa FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-02",
-   "team1": "Arsenal FC",
-   "team2": "Ipswich Town FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-02",
-   "team1": "Brentford FC",
-   "team2": "Crystal Palace FC"
+   "team2": "Everton FC",
+   "time": "20:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-02",
    "team1": "Brighton & Hove Albion FC",
-   "team2": "Manchester United FC"
+   "team2": "Manchester United FC",
+   "time": "12:30",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Arsenal FC",
+   "team2": "Ipswich Town FC",
+   "time": "15:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "Brentford FC",
+   "team2": "Crystal Palace FC",
+   "time": "15:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-02",
    "team1": "Liverpool FC",
-   "team2": "Coventry City FC"
+   "team2": "Coventry City FC",
+   "time": "15:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-02",
    "team1": "Nottingham Forest FC",
-   "team2": "Fulham FC"
+   "team2": "Fulham FC",
+   "time": "15:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-02",
    "team1": "Sunderland AFC",
-   "team2": "Hull City AFC"
+   "team2": "Hull City AFC",
+   "time": "15:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "AFC Bournemouth",
+   "team2": "Aston Villa FC",
+   "time": "17:30",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-03",
    "team1": "Chelsea FC",
-   "team2": "Newcastle United FC"
+   "team2": "Newcastle United FC",
+   "time": "14:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-03",
    "team1": "Manchester City FC",
-   "team2": "Tottenham Hotspur FC"
+   "team2": "Tottenham Hotspur FC",
+   "time": "16:30",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",

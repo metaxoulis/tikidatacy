@@ -156,63 +156,83 @@
   },
   {
    "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "Levante UD",
-   "team2": "Valencia CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "Málaga CF",
-   "team2": "Elche CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "RC Celta de Vigo",
-   "team2": "RC Deportivo La Coruña"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "RCD Espanyol de Barcelona",
-   "team2": "FC Barcelona"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
+   "date": "2027-01-02",
    "team1": "Rayo Vallecano de Madrid",
-   "team2": "Club Atlético de Madrid"
+   "team2": "Club Atlético de Madrid",
+   "time": "13:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "Real Betis Balompié",
-   "team2": "Deportivo Alavés"
+   "date": "2027-01-02",
+   "team1": "Levante UD",
+   "team2": "Valencia CF",
+   "time": "15:15",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "Real Madrid CF",
-   "team2": "Getafe CF"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
-   "team1": "Real Racing Club de Santander",
-   "team2": "Athletic Club"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-03",
+   "date": "2027-01-02",
    "team1": "Real Sociedad de Fútbol",
-   "team2": "CA Osasuna"
+   "team2": "CA Osasuna",
+   "time": "17:30",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
+   "team1": "RCD Espanyol de Barcelona",
+   "team2": "FC Barcelona",
+   "time": "20:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-03",
    "team1": "Villarreal CF",
-   "team2": "Sevilla FC"
+   "team2": "Sevilla FC",
+   "time": "13:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Real Madrid CF",
+   "team2": "Getafe CF",
+   "time": "15:15",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Málaga CF",
+   "team2": "Elche CF",
+   "time": "17:30",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Real Racing Club de Santander",
+   "team2": "Athletic Club",
+   "time": "17:30",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "RC Celta de Vigo",
+   "team2": "RC Deportivo La Coruña",
+   "time": "20:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-04",
+   "team1": "Real Betis Balompié",
+   "team2": "Deportivo Alavés",
+   "time": "20:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",

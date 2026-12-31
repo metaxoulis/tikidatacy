@@ -69,56 +69,74 @@
   {
    "round": "2026-27",
    "date": "2027-01-02",
+   "team1": "Stade Brestois 29",
+   "team2": "Olympique de Marseille",
+   "time": "16:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-02",
    "team1": "AS Monaco FC",
-   "team2": "OGC Nice"
+   "team2": "OGC Nice",
+   "time": "20:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-02",
    "team1": "ES Troyes AC",
-   "team2": "Stade Rennais FC 1901"
+   "team2": "Stade Rennais FC 1901",
+   "time": "20:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-02",
    "team1": "FC Lorient",
-   "team2": "AJ Auxerre"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-02",
-   "team1": "Le Mans FC",
-   "team2": "Olympique Lyonnais"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-02",
-   "team1": "Lille OSC",
-   "team2": "RC Strasbourg Alsace"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-02",
-   "team1": "Paris FC",
-   "team2": "Le Havre AC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-02",
-   "team1": "Stade Brestois 29",
-   "team2": "Olympique de Marseille"
+   "team2": "AJ Auxerre",
+   "time": "20:00",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-02",
    "team1": "Toulouse FC",
-   "team2": "Angers SCO"
+   "team2": "Angers SCO",
+   "time": "20:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Le Mans FC",
+   "team2": "Olympique Lyonnais",
+   "time": "14:00",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Lille OSC",
+   "team2": "RC Strasbourg Alsace",
+   "time": "16:15",
+   "timezone": "UTC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-03",
+   "team1": "Paris FC",
+   "team2": "Le Havre AC",
+   "time": "16:15",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
    "date": "2027-01-03",
    "team1": "Racing Club de Lens",
-   "team2": "Paris Saint-Germain FC"
+   "team2": "Paris Saint-Germain FC",
+   "time": "19:45",
+   "timezone": "UTC"
   },
   {
    "round": "2026-27",
