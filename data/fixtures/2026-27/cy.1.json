@@ -46,6 +46,18 @@
   },
   {
    "round": "2026-27",
+   "date": "2027-01-08",
+   "team1": "AEL Limassol",
+   "team2": "Pafos FC"
+  },
+  {
+   "round": "2026-27",
+   "date": "2027-01-08",
+   "team1": "Anorthosis Famagusta FC",
+   "team2": "Nea Salamis"
+  },
+  {
+   "round": "2026-27",
    "date": "2027-01-09",
    "team1": "AEK Larnaca",
    "team2": "PAC Omonia 29M"
@@ -53,20 +65,8 @@
   {
    "round": "2026-27",
    "date": "2027-01-09",
-   "team1": "AEL Limassol",
-   "team2": "Pafos FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-09",
    "team1": "APOEL Nicosia",
    "team2": "Apollon Limassol FC"
-  },
-  {
-   "round": "2026-27",
-   "date": "2027-01-09",
-   "team1": "Anorthosis Famagusta FC",
-   "team2": "Nea Salamis"
   },
   {
    "round": "2026-27",

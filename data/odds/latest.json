@@ -3,55 +3,6 @@
  "matches": [
   {
    "league": "epl",
-   "date": "2027-01-01",
-   "home": "Leeds United FC",
-   "away": "Everton FC",
-   "as_of": "2026-12-31T20:54Z",
-   "books": {
-    "bet365": {
-     "1x2": [
-      1.8,
-      3.5,
-      4.75
-     ],
-     "ou25": [
-      2.0,
-      1.8
-     ]
-    },
-    "bwin": {
-     "1x2": [
-      1.82,
-      3.5,
-      4.4
-     ]
-    },
-    "average": {
-     "1x2": [
-      1.79,
-      3.5,
-      4.5
-     ],
-     "ou25": [
-      2.01,
-      1.75
-     ]
-    },
-    "highest": {
-     "1x2": [
-      1.83,
-      3.6,
-      4.9
-     ],
-     "ou25": [
-      2.05,
-      1.8
-     ]
-    }
-   }
-  },
-  {
-   "league": "epl",
    "date": "2027-01-02",
    "home": "AFC Bournemouth",
    "away": "Aston Villa FC",
